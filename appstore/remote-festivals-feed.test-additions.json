@@ -13550,6 +13550,214 @@
         }
       ],
       "revision": "919e56defe68b2918ae257c3773a5109f2113951"
+    },
+    {
+      "festival": {
+        "id": "festial-2027",
+        "chatChannelID": "festial-2027",
+        "name": "Festial!",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/festial_logo.png",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-05-20"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.festial-lamancha.com",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.festial-lamancha.com/entradas",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Complejo+Polideportivo+Municipal+Alc%C3%A1zar+de+San+Juan",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "festial-2027-events",
+        "stageColorsFile": "festial-2027-stage-colors",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/festial-2027.jpg"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#C9A44C"
+      },
+      "events": [
+        {
+          "id": "festial-2027-la-moda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA M.O.D.A.",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-leire-martinez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LEIRE MARTÍNEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-alcala-norte",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALCALÁ NORTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-mala-gestion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Mala Gestión",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-rata",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Rata",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-ruth",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Ruth",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-tenda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Tenda",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-alex-curreya",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Alex Curreya",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-carencias-afectivas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Carencias Afectivas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-chica-sobresalto",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Chica Sobresalto",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-chinches-djs",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Chinches Dj's",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-embusteros",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Embusteros",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-emilia-pardo-y-bazan",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Emilia, Pardo y Bazán",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-green-silly-parrots",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Green Silly Parrots",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-la-126",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La 126",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-palo-domado",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Palo Domado",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-popi-sito",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Popi&Sito",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-rocio-saiz-dj-set",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Rocío Saiz Dj Set",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-stanz-dj",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Stanz Dj",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festial-2027-vangoura",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Vangoura",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "839641295b16d6f1ab79fa985b780acc37ae50a2"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
