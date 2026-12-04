@@ -13758,6 +13758,206 @@
         }
       ],
       "revision": "839641295b16d6f1ab79fa985b780acc37ae50a2"
+    },
+    {
+      "festival": {
+        "id": "mallorca-live-2027",
+        "chatChannelID": "mallorca-live-2027",
+        "name": "Mallorca Live Occident",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/mallorca_live_logo.png",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-06-11"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://mallorcalivefestival.com",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://landing.vivaticket.es/mallorca-live-occident/sale/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Es+Bosq%2C+Cam%C3%AD+de+Cala+Figuera%2C+Calvi%C3%A0%2C+Mallorca",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "mallorca-live-2027-events",
+        "stageColorsFile": "mallorca-live-2027-stage-colors",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mallorca-live-2027.jpg"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#C9A44C"
+      },
+      "events": [
+        {
+          "id": "mallorca-live-2027-kygo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KYGO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-morat",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MORAT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-la-oreja-de-van-gogh",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA OREJA DE VAN GOGH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-vetusta-morla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VETUSTA MORLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-foals",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FOALS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-hot-chip",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HOT CHIP",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sfdk",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SFDK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-the-fratellis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE FRATELLIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sanguijuelas-del-guadiana",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SANGUIJUELAS DEL GUADIANA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-marina-reche",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARINA RECHE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-veintiuno",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VEINTIUNO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-the-royston-club",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE ROYSTON CLUB",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-cala-vento",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CALA VENTO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-gara-duran",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GARA DURÁN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-supercremalleras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SUPERCREMALLERAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-tiburona",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TIBURONA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-nepal-nepal",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NEPAL NEPAL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-paco-te-quiero",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PACO TE QUIERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-pau-vizcaino",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PAU VIZCAINO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "55a9366d9c3cc2f1810fe58b1aa16c5c3727fcac"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
