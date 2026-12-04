@@ -20,7 +20,7 @@
         "id": "b-side-2026",
         "chatChannelID": "b-side-2026",
         "name": "B-Side",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/b_side_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/b_side_logo.png",
         "year": 2026,
         "days": [
           {
@@ -211,14 +211,14 @@
           "escenario": "Escenario Estrella de Levante"
         }
       ],
-      "revision": "ca8cb398828125a90bfd362b7c1a3313baa8ffce"
+      "revision": "0703e4b5cd882761c2ad8efead1f2d1d1750444d"
     },
     {
       "festival": {
         "id": "caudal-fest-2026",
         "chatChannelID": "caudal-fest-2026",
         "name": "Caudal Fest",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/caudal_fest_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/caudal_fest_logo.png",
         "year": 2026,
         "days": [
           {
@@ -417,7 +417,7 @@
           "escenario": "Escenario Cutty Sark"
         }
       ],
-      "revision": "4dd7a55547e9539d23555b16859d462bc6b5a77f"
+      "revision": "b699fc52af8785ce62709ce2cd89d52f0678a643"
     },
     {
       "festival": {
@@ -463,7 +463,7 @@
         ],
         "eventsFile": "coca-cola-flow-fest-2026-events",
         "stageColorsFile": "coca-cola-flow-fest-2026-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/coca-cola-flow-fest-2026.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/coca-cola-flow-fest-2026.jpg"
       },
       "stageColors": {
         "ESCENARIO COCA-COLA": "#E60023",
@@ -1138,7 +1138,7 @@
           "escenario": "ESCENARIO DEMBOW VICKY'S"
         }
       ],
-      "revision": "f8168ac7bc21bf06d9f556ae8486057f9aa6dbd9"
+      "revision": "098add72ca55a6bbdd0189daef0896d444ed9b05"
     },
     {
       "festival": {
@@ -1389,7 +1389,7 @@
         "id": "cooltural-fest-2026",
         "chatChannelID": "cooltural-fest-2026",
         "name": "Cooltural Fest",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/cooltural_fest_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/cooltural_fest_logo.png",
         "year": 2026,
         "days": [
           {
@@ -2098,7 +2098,7 @@
           "escenario": "Faluca Almariya"
         }
       ],
-      "revision": "2a0affecea6d37cf93f6f77df0bd14ce093de926"
+      "revision": "ec96b8631fc5fd2817e6a4aefea65484e6195dea"
     },
     {
       "festival": {
@@ -2150,7 +2150,7 @@
         ],
         "eventsFile": "cosquin-rock-valladolid-2026-events",
         "stageColorsFile": "cosquin-rock-valladolid-2026-stage-colors",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/cosquin_rock_logo.png"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/cosquin_rock_logo.png"
       },
       "stageColors": {
         "": "#F6D74A"
@@ -2277,7 +2277,7 @@
           "escenario": ""
         }
       ],
-      "revision": "45394d5d71a3aa8dae1dd246f615745084b3b603"
+      "revision": "65b1db6ee20e214af1e305dafa67e83f8557a912"
     },
     {
       "festival": {
@@ -2331,7 +2331,7 @@
         ],
         "eventsFile": "ebrovision-2026-events",
         "stageColorsFile": "ebrovision-2026-stage-colors",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/ebrovision_logo.png"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/ebrovision_logo.png"
       },
       "stageColors": {
         "Concierto 400 Aniversario Fundacion Caja de Burgos": "#F6D74A",
@@ -2773,7 +2773,7 @@
           "escenario": "Escenario Miranda de Ebro"
         }
       ],
-      "revision": "eb2c21ab26603dc10f05a4eb24afc47409affcd5"
+      "revision": "de47461728d7115588f2e275c68be893a0f2862c"
     },
     {
       "festival": {
@@ -2822,7 +2822,7 @@
         ],
         "eventsFile": "festival-de-la-luz-2026-events",
         "stageColorsFile": "festival-de-la-luz-2026-stage-colors",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/festivalluz_logo.png"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/festivalluz_logo.png"
       },
       "stageColors": {
         "Escenario Conciertos do Xacobeo": "#F6D74A",
@@ -3338,7 +3338,7 @@
           "escenario": "Escenario Conciertos do Xacobeo"
         }
       ],
-      "revision": "2fb906e88a16879d00123780b3fdaa197eb110a7"
+      "revision": "5a42de213d608e1fc5ee9d723767fe6214fc3fab"
     },
     {
       "festival": {
@@ -3387,7 +3387,7 @@
         ],
         "eventsFile": "gigante-festival-2026-events",
         "stageColorsFile": "gigante-festival-2026-stage-colors",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/gigante_logo.png"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/gigante_logo.png"
       },
       "stageColors": {
         "Escenario Gigante": "#F6D74A",
@@ -3742,13 +3742,13 @@
           "escenario": "Escenario Guadalajara (Plaza Mayor)"
         }
       ],
-      "revision": "21802aec7eb482482f2783adf6be016e7748855a"
+      "revision": "9effa9477722444e26b41458a83dbc50f7bd93ff"
     },
     {
       "festival": {
         "id": "granada-sound-2026",
         "chatChannelID": "granada-sound-2026",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/granada_sound_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/granada_sound_logo.png",
         "name": "Granada Sound",
         "year": 2026,
         "days": [
@@ -3989,7 +3989,7 @@
           "escenario": "La Placeta by Cacique"
         }
       ],
-      "revision": "ee3f9ad12d033d36561cd55d9e3cbffc9c2c8c67"
+      "revision": "54083cc648dae33d4527595f97cf20bc5216e211"
     },
     {
       "festival": {
@@ -4035,7 +4035,7 @@
         ],
         "eventsFile": "jardin-delicias-madrid-2026-events",
         "stageColorsFile": "jardin-delicias-madrid-2026-stage-colors",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/jardindelicias_logo.png"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/jardindelicias_logo.png"
       },
       "stageColors": {
         "Escenario Bosque": "#F6D74A",
@@ -4347,7 +4347,7 @@
           "escenario": "Escenario Bosque"
         }
       ],
-      "revision": "ebeb47a2738203ab76a122a583125f88c9e86192"
+      "revision": "b49d5382fecd9bcebf52a132fe877924a306d5ad"
     },
     {
       "festival": {
@@ -4387,7 +4387,7 @@
         ],
         "eventsFile": "jardin-delicias-sevilla-2026-events",
         "stageColorsFile": "jardin-delicias-sevilla-2026-stage-colors",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/jardindelicias_logo.png"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/jardindelicias_logo.png"
       },
       "stageColors": {
         "Escenario Endesa": "#FF8A00"
@@ -4466,7 +4466,7 @@
           "escenario": "Escenario Endesa"
         }
       ],
-      "revision": "508d976bfd9a21ba6d294f13587f5ca582b4608c"
+      "revision": "468f196d8ffe26b2df07f973198de41059cfc138"
     },
     {
       "festival": {
@@ -4526,7 +4526,7 @@
         "regionGeoJSONFile": "leyendas-del-rock-2026-region",
         "eventsFile": "leyendas-del-rock-2026-events",
         "stageColorsFile": "leyendas-del-rock-2026-stage-colors",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/leyendasrock_logo.png"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/leyendasrock_logo.png"
       },
       "stageColors": {
         "Dave Mustaine Stage": "#F6D74A",
@@ -5007,14 +5007,14 @@
           "escenario": "Dave Mustaine Stage"
         }
       ],
-      "revision": "75d8874b7269762b0cc638e8d1ae086b266c3d1a"
+      "revision": "815b6ebb8d9acd0e1a623aa5cbf953feb751372f"
     },
     {
       "festival": {
         "id": "muralla-indie-2026",
         "chatChannelID": "muralla-indie-2026",
         "name": "Muralla Indie",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/muralla_indie_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/muralla_indie_logo.png",
         "year": 2026,
         "days": [
           {
@@ -5156,13 +5156,13 @@
           "escenario": "Escenario Principal"
         }
       ],
-      "revision": "610b6898dc81b1e0f6d962943e1b9435c355702c"
+      "revision": "9891fb5c7a813b9a584d1bafe9c35fc1e9da9ac0"
     },
     {
       "festival": {
         "id": "vive-latino-2026",
         "chatChannelID": "vive-latino-2026",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/vivelatino_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/vivelatino_logo.png",
         "name": "Vive Latino",
         "year": 2026,
         "days": [
@@ -5475,7 +5475,7 @@
           "escenario": "Escena VL"
         }
       ],
-      "revision": "40e65d69795b8582c7310f47eff55f1d1d41d02c"
+      "revision": "6f5215644d66b57cf9e5ed4b4360b9b07371a7eb"
     },
     {
       "festival": {
@@ -5870,7 +5870,7 @@
           "escenario": "RA●B x Jägermusic"
         }
       ],
-      "revision": "376b3ab5132b5d970812e37465e7c2a8202e2d53"
+      "revision": "a3004d59dd26c402fadfdeed390067f464847fa1"
     },
     {
       "festival": {
@@ -6265,14 +6265,14 @@
           "escenario": "Escenario I Love Breakbeat"
         }
       ],
-      "revision": "d14ba56b67ee17d03a80cbacefe1605474cb26e7"
+      "revision": "6a03c3067810cd3379ca45b33ddc4510688766d1"
     },
     {
       "festival": {
         "id": "madrid-salvaje-2026",
         "chatChannelID": "madrid-salvaje-2026",
         "name": "Madrid Salvaje",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/madrid_salvaje_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/madrid_salvaje_logo.png",
         "year": 2026,
         "days": [
           {
@@ -6545,14 +6545,14 @@
           "escenario": "Escenario Salvaje"
         }
       ],
-      "revision": "c2fc153a57b5ca0039d124b5fe3c880aded48614"
+      "revision": "384342894c4c2e661bab50bdd171eeccab3bd04d51e00a8264fdc0736b811f88"
     },
     {
       "festival": {
         "id": "gran-canaria-sum-festival-2026",
         "chatChannelID": "gran-canaria-sum-festival-2026",
         "name": "Gran Canaria SUM Festival",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/gran_canaria_sum_festival_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/gran_canaria_sum_festival_logo.png",
         "year": 2026,
         "days": [
           {
@@ -6735,14 +6735,14 @@
           "escenario": "Escenario Ron Aldea"
         }
       ],
-      "revision": "efc1581dc8d2740f6e146a718d25a05b7501b241"
+      "revision": "abca8232a7a99700ee5ff70f5d86fd7675ee855668c66a7ef7d9cf45c8392975"
     },
     {
       "festival": {
         "id": "sonorama-ibiza-2026",
         "chatChannelID": "sonorama-ibiza-2026",
         "name": "Sonorama Ibiza",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/sonorama_ibiza_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/sonorama_ibiza_logo.png",
         "year": 2026,
         "days": [
           {
@@ -6894,14 +6894,14 @@
           "escenario": "Escenario Venice Bay"
         }
       ],
-      "revision": "ac2dd80d1af1efde805af96d03a5be618d21acc3"
+      "revision": "62f5ac2012fd2a0d1e91d4818e221a76f8f2802e6334ac67a6d2c220df8f50fc"
     },
     {
       "festival": {
         "id": "oasis-elche-music-fest-2026",
         "chatChannelID": "oasis-elche-music-fest-2026",
         "name": "Oasis Elche Music Fest",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/oasis_elche_music_fest_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/oasis_elche_music_fest_logo.png",
         "year": 2026,
         "days": [
           {
@@ -7092,14 +7092,14 @@
           "escenario": "Escenario Estrella de Levante"
         }
       ],
-      "revision": "e0782be09cf64b99bf9a1dd80869688acc50a8e0"
+      "revision": "5051f8f18cf91e3e78009569b4626f9f54c85ecf3418e48623323024c6326f3d"
     },
     {
       "festival": {
         "id": "contempopranea-2026",
         "chatChannelID": "contempopranea-2026",
         "name": "Contempopranea",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/contempopranea_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/contempopranea_logo.png",
         "year": 2026,
         "days": [
           {
@@ -7283,14 +7283,14 @@
           "escenario": "Escenario Interior"
         }
       ],
-      "revision": "63fd426b6e7dd2c3f225aef95c6fcb5eadff57c5"
+      "revision": "30c64869221cfaa3b0d257552ecb118b28dcbff6b76cb425f4fa46db17b00fb7"
     },
     {
       "festival": {
         "id": "bime-live-2026",
         "chatChannelID": "bime-live-2026",
         "name": "BIME Live",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/bime_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/bime_logo.png",
         "year": 2026,
         "days": [
           {
@@ -7994,14 +7994,14 @@
           "escenario": "OMODA 1"
         }
       ],
-      "revision": "a42bb8fc286253c3f868fd82ad4230f4024aea1b"
+      "revision": "470493c45ff8a595e3f93fe76c8392604711a015823df2a26e0878791bb72ac6"
     },
     {
       "festival": {
         "id": "pintor-rock-2026",
         "chatChannelID": "pintor-rock-2026",
         "name": "Pintor Rock",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/pintor_rock_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/pintor_rock_logo.png",
         "year": 2026,
         "days": [
           {
@@ -8293,15 +8293,15 @@
           "escenario": "Escenario Principal"
         }
       ],
-      "revision": "6f3976394be69f6493d28ebf7c0228c3444356d0"
+      "revision": "230fc501106488baa22cbc6faadb0ec3dfa1aba4434f9be640eef9c3981306ec"
     },
     {
       "festival": {
         "id": "atrapa-fest-2026",
         "chatChannelID": "atrapa-fest-2026",
         "name": "Atrapa Fest",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/atrapa_fest_logo.png",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/atrapa-fest-2026.jpg",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/atrapa_fest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/atrapa-fest-2026.jpg",
         "year": 2026,
         "days": [
           {
@@ -8641,14 +8641,14 @@
           "escenario": "Escenario Principal"
         }
       ],
-      "revision": "ca3a030b9a1dddf2a5c23f9449f99b19b9528f20"
+      "revision": "f56586ad17b1cfb81798684df1be2502df28a1ba7dc9de1145adb37763b9dcf9"
     },
     {
       "festival": {
         "id": "azkena-rock-festival-2027",
         "chatChannelID": "azkena-rock-festival-2027",
         "name": "Azkena Rock Festival",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/azkena_rock_festival_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/azkena_rock_festival_logo.png",
         "year": 2027,
         "days": [
           {
@@ -8694,7 +8694,7 @@
         ],
         "eventsFile": "azkena-rock-festival-2027-events",
         "stageColorsFile": "azkena-rock-festival-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/azkena-rock-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/azkena-rock-festival-2027.jpg?v=2"
       },
       "stageColors": {
         "GOD · RESPECT · LOVE": "#F26A21",
@@ -9167,14 +9167,14 @@
           "escenario": "STRAWHOUSE"
         }
       ],
-      "revision": "a76ec34cf893a1d834d2507a692c253587b037cd"
+      "revision": "5c208abf764c910e0a1d1815194498eec7ecf41a"
     },
     {
       "festival": {
         "id": "resurrection-fest-2027",
         "chatChannelID": "resurrection-fest-2027",
         "name": "Resurrection Fest",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/resurrection_fest_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/resurrection_fest_logo.png",
         "year": 2027,
         "days": [
           {
@@ -9208,7 +9208,7 @@
         ],
         "eventsFile": "resurrection-fest-2027-events",
         "stageColorsFile": "resurrection-fest-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/resurrection-fest-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/resurrection-fest-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -9791,14 +9791,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "98806b0eec0d042e08bca95d0ccb1146575dd3f9"
+      "revision": "6c3d383ba86d894baefbaf6b657ec349089008b5"
     },
     {
       "festival": {
         "id": "sansan-festival-2027",
         "chatChannelID": "sansan-festival-2027",
         "name": "SanSan Festival",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/sansan_festival_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/sansan_festival_logo.png",
         "year": 2027,
         "days": [
           {
@@ -9832,7 +9832,7 @@
         ],
         "eventsFile": "sansan-festival-2027-events",
         "stageColorsFile": "sansan-festival-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/sansan-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sansan-festival-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -10255,14 +10255,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "bf1b7f32caa6b7692030578267a169aa6bdbb2bc"
+      "revision": "7e9aa78bf6d09eac9ba2013682874032093a73ef"
     },
     {
       "festival": {
         "id": "bilbao-bbk-live-2027",
         "chatChannelID": "bilbao-bbk-live-2027",
         "name": "Bilbao BBK Live",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/bilbao_bbk_live_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/bilbao_bbk_live_logo.png",
         "year": 2027,
         "days": [
           {
@@ -10296,7 +10296,7 @@
         ],
         "eventsFile": "bilbao-bbk-live-2027-events",
         "stageColorsFile": "bilbao-bbk-live-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/bilbao-bbk-live-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/bilbao-bbk-live-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -10671,14 +10671,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "fbdc90d9aabd906a43be890bfbaa0ab1451c1aa9"
+      "revision": "7c0300ae012ccb21bd70d45882fc39013ddab2d9"
     },
     {
       "festival": {
         "id": "mad-cool-festival-2027",
         "chatChannelID": "mad-cool-festival-2027",
         "name": "Mad Cool Festival",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/mad_cool_festival_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/mad_cool_festival_logo.png",
         "year": 2027,
         "days": [
           {
@@ -10730,7 +10730,7 @@
         ],
         "eventsFile": "mad-cool-festival-2027-events",
         "stageColorsFile": "mad-cool-festival-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/mad-cool-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mad-cool-festival-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -11305,14 +11305,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "5d28a6d2a5105da10826509d06b947b5554171ae"
+      "revision": "6b5da095e8604c125166b586e1c637f55bf15aa0"
     },
     {
       "festival": {
         "id": "sonorama-ribera-2027",
         "chatChannelID": "sonorama-ribera-2027",
         "name": "Sonorama Ribera",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/sonorama_ribera_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/sonorama_ribera_logo.png",
         "year": 2027,
         "days": [
           {
@@ -11346,7 +11346,7 @@
         ],
         "eventsFile": "sonorama-ribera-2027-events",
         "stageColorsFile": "sonorama-ribera-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/sonorama-ribera-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sonorama-ribera-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -12425,14 +12425,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "c1d4d5c310b1386fe939ac16e754a00f65e8d31a"
+      "revision": "e394675f6d95a1a12d8b85c3b772517fe56b3a19"
     },
     {
       "festival": {
         "id": "vida-festival-2027",
         "chatChannelID": "vida-festival-2027",
         "name": "Vida Festival",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/vida_festival_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/vida_festival_logo.png",
         "year": 2027,
         "days": [
           {
@@ -12478,7 +12478,7 @@
         ],
         "eventsFile": "vida-festival-2027-events",
         "stageColorsFile": "vida-festival-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/vida-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/vida-festival-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -12845,14 +12845,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "813fe2bdf3830cacd64d4c586dd669be33bfe5bf"
+      "revision": "ed90a26b903a1b1c9a1f42f170dc731dc8d29e00"
     },
     {
       "festival": {
         "id": "vive-linares-2027",
         "chatChannelID": "vive-linares-2027",
         "name": "Vive Linares",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/vive_linares_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/vive_linares_logo.png",
         "year": 2027,
         "days": [
           {
@@ -12886,7 +12886,7 @@
         ],
         "eventsFile": "vive-linares-2027-events",
         "stageColorsFile": "vive-linares-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/vive-linares-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/vive-linares-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -12973,14 +12973,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "e3356e1b91066efe7d9bc9d9a595f8e438ea16dd"
+      "revision": "fdd336e66d93b188ae758aecb011aa5a1e05bbfc"
     },
     {
       "festival": {
         "id": "polar-sound-2027",
         "chatChannelID": "polar-sound-2027",
         "name": "Polar Sound",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/polar_sound_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/polar_sound_logo.png",
         "year": 2027,
         "days": [
           {
@@ -13014,7 +13014,7 @@
         ],
         "eventsFile": "polar-sound-2027-events",
         "stageColorsFile": "polar-sound-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/polar-sound-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/polar-sound-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13045,14 +13045,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "19c59f806dbc5e7af8b2aa4dc62dd1e84a030757"
+      "revision": "ef71e1f7a9e52921be23aab83128194583980da3"
     },
     {
       "festival": {
         "id": "fib-benicassim-2027",
         "chatChannelID": "fib-benicassim-2027",
         "name": "FIB",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/fib_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/fib_logo.png",
         "year": 2027,
         "days": [
           {
@@ -13086,7 +13086,7 @@
         ],
         "eventsFile": "fib-benicassim-2027-events",
         "stageColorsFile": "fib-benicassim-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/fib-benicassim-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/fib-benicassim-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13221,14 +13221,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "1a4b31bb4494424d65110fd9e8b42567cc6a5a97"
+      "revision": "a97317b698382754a405e25d1d34c68fad12d0b3"
     },
     {
       "festival": {
         "id": "antorchas-festival-2027",
         "chatChannelID": "antorchas-festival-2027",
         "name": "Antorchas Festival",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/antorchas_festival_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/antorchas_festival_logo.png",
         "year": 2027,
         "days": [
           {
@@ -13262,7 +13262,7 @@
         ],
         "eventsFile": "antorchas-festival-2027-events",
         "stageColorsFile": "antorchas-festival-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/antorchas-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/antorchas-festival-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13397,14 +13397,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "2182752dee3bf1a11d5de2f17937667c386de272"
+      "revision": "650142c9901ec9a343dcdc51d5fe98ce44289afa"
     },
     {
       "festival": {
         "id": "arenal-sound-2027",
         "chatChannelID": "arenal-sound-2027",
         "name": "Arenal Sound",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/arenal_sound_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/arenal_sound_logo.png",
         "year": 2027,
         "days": [
           {
@@ -13438,7 +13438,7 @@
         ],
         "eventsFile": "arenal-sound-2027-events",
         "stageColorsFile": "arenal-sound-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/arenal-sound-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/arenal-sound-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13549,14 +13549,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "4040baf72b980fa9a7867a637848e273638d6f3a"
+      "revision": "919e56defe68b2918ae257c3773a5109f2113951"
     },
     {
       "festival": {
         "id": "festial-2027",
         "chatChannelID": "festial-2027",
         "name": "Festial!",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/festial_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/festial_logo.png",
         "year": 2027,
         "days": [
           {
@@ -13590,7 +13590,7 @@
         ],
         "eventsFile": "festial-2027-events",
         "stageColorsFile": "festial-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/festial-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/festial-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13757,14 +13757,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "25634aa647423ca7416855c60e21141bed4ad662"
+      "revision": "839641295b16d6f1ab79fa985b780acc37ae50a2"
     },
     {
       "festival": {
         "id": "mallorca-live-2027",
         "chatChannelID": "mallorca-live-2027",
         "name": "Mallorca Live Occident",
-        "festivalLogoURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/logos/mallorca_live_logo.png",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/mallorca_live_logo.png",
         "year": 2027,
         "days": [
           {
@@ -13798,7 +13798,7 @@
         ],
         "eventsFile": "mallorca-live-2027-events",
         "stageColorsFile": "mallorca-live-2027-stage-colors",
-        "festivalPosterURL": "https://raw.githubusercontent.com/bladepeich/festtime-privacy/main/media/festivals/posters/mallorca-live-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mallorca-live-2027.jpg"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13957,7 +13957,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "fdd1bcb9987230ba530daca292a6ca7ced0d377a"
+      "revision": "55a9366d9c3cc2f1810fe58b1aa16c5c3727fcac"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
