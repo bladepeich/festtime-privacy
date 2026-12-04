@@ -13958,6 +13958,174 @@
         }
       ],
       "revision": "55a9366d9c3cc2f1810fe58b1aa16c5c3727fcac"
+    },
+    {
+      "festival": {
+        "id": "el-milanito-2027",
+        "chatChannelID": "el-milanito-2027",
+        "name": "El Milanito",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/el_milanito_logo.png",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-07-09"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.cervezamilana.com/el-milanito-original",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://elmilanito.cervezamilana.com/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Zona+Fun%2C+Zarat%C3%A1n%2C+Valladolid",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "el-milanito-2027-events",
+        "stageColorsFile": "el-milanito-2027-stage-colors",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/el-milanito-2027.jpg"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#C9A44C"
+      },
+      "events": [
+        {
+          "id": "el-milanito-2027-puno-dragon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PUÑO DRAGÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-modelo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MODELO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-miss-caffeina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MISS CAFFEINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-santero-los-muchachos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SANTERO LOS MUCHACHOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-amatria",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AMATRIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-la-azotea",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA AZOTEA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-drugos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DRUGOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-mairena",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAIRENA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-levitants",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LEVITANTS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-chinches-djs",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CHINCHES DJ'S",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-la-liga-rural-pride",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA LIGA RURAL PRIDE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-david-van-bylen",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DAVID VAN BYLEN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-tere",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TERE!",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-dj-s-fran-tapias-alberto-villa",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ'S FRAN TAPIAS & ALBERTO VILLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-mr-kitos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MR.KITOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "7fd42b736f4976dac1be9ca189a76e7bcb60a1d4"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
