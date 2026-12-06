@@ -463,7 +463,7 @@
         ],
         "eventsFile": "coca-cola-flow-fest-2026-events",
         "stageColorsFile": "coca-cola-flow-fest-2026-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/coca-cola-flow-fest-2026.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/coca-cola-flow-fest-2026.webp"
       },
       "stageColors": {
         "ESCENARIO COCA-COLA": "#E60023",
@@ -1138,7 +1138,7 @@
           "escenario": "ESCENARIO DEMBOW VICKY'S"
         }
       ],
-      "revision": "098add72ca55a6bbdd0189daef0896d444ed9b05"
+      "revision": "c8ba18ea0e263daa870fc364625cb4080439f972"
     },
     {
       "festival": {
@@ -7760,7 +7760,7 @@
         "chatChannelID": "atrapa-fest-2026",
         "name": "Atrapa Fest",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/atrapa_fest_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/atrapa-fest-2026.jpg",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/atrapa-fest-2026.webp",
         "year": 2026,
         "days": [
           {
@@ -8100,7 +8100,7 @@
           "escenario": "Escenario Principal"
         }
       ],
-      "revision": "f56586ad17b1cfb81798684df1be2502df28a1ba7dc9de1145adb37763b9dcf9"
+      "revision": "89095eeee03360db611a7a0de6abb8441f948f6a"
     },
     {
       "festival": {
@@ -8153,7 +8153,7 @@
         ],
         "eventsFile": "azkena-rock-festival-2027-events",
         "stageColorsFile": "azkena-rock-festival-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/azkena-rock-festival-2027.jpg?v=2"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/azkena-rock-festival-2027.webp"
       },
       "stageColors": {
         "GOD · RESPECT · LOVE": "#F26A21",
@@ -8626,7 +8626,7 @@
           "escenario": "STRAWHOUSE"
         }
       ],
-      "revision": "5c208abf764c910e0a1d1815194498eec7ecf41a"
+      "revision": "7131e83298d7e9862e9c7220864b37aa1ac80f8d"
     },
     {
       "festival": {
@@ -8667,7 +8667,7 @@
         ],
         "eventsFile": "resurrection-fest-2027-events",
         "stageColorsFile": "resurrection-fest-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/resurrection-fest-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/resurrection-fest-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -9250,7 +9250,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "6c3d383ba86d894baefbaf6b657ec349089008b5"
+      "revision": "9d85c70dc43b26479f03149c761846c3e97797c0"
     },
     {
       "festival": {
@@ -9291,7 +9291,7 @@
         ],
         "eventsFile": "sansan-festival-2027-events",
         "stageColorsFile": "sansan-festival-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sansan-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sansan-festival-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -9714,7 +9714,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "7e9aa78bf6d09eac9ba2013682874032093a73ef"
+      "revision": "6af79d5861e62335cc7637f2c4a64deaae1258ca"
     },
     {
       "festival": {
@@ -9755,7 +9755,7 @@
         ],
         "eventsFile": "bilbao-bbk-live-2027-events",
         "stageColorsFile": "bilbao-bbk-live-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/bilbao-bbk-live-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/bilbao-bbk-live-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -10130,7 +10130,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "7c0300ae012ccb21bd70d45882fc39013ddab2d9"
+      "revision": "40ea8ae6be53e25133858ccdd5589256c8e9626c"
     },
     {
       "festival": {
@@ -10189,7 +10189,7 @@
         ],
         "eventsFile": "mad-cool-festival-2027-events",
         "stageColorsFile": "mad-cool-festival-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mad-cool-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mad-cool-festival-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -10764,7 +10764,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "6b5da095e8604c125166b586e1c637f55bf15aa0"
+      "revision": "f3db989d25711bb18825a503e9e5d8bfac3da786"
     },
     {
       "festival": {
@@ -10805,7 +10805,7 @@
         ],
         "eventsFile": "sonorama-ribera-2027-events",
         "stageColorsFile": "sonorama-ribera-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sonorama-ribera-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sonorama-ribera-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -11884,7 +11884,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "e394675f6d95a1a12d8b85c3b772517fe56b3a19"
+      "revision": "8f5a4d5ecbf13f2f71851c18f09fca2fb16f4a41"
     },
     {
       "festival": {
@@ -11937,7 +11937,7 @@
         ],
         "eventsFile": "vida-festival-2027-events",
         "stageColorsFile": "vida-festival-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/vida-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/vida-festival-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -12304,7 +12304,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "ed90a26b903a1b1c9a1f42f170dc731dc8d29e00"
+      "revision": "35799cf04e4499b295feacffc1bf41c24587a11c"
     },
     {
       "festival": {
@@ -12345,7 +12345,7 @@
         ],
         "eventsFile": "vive-linares-2027-events",
         "stageColorsFile": "vive-linares-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/vive-linares-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/vive-linares-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -12432,7 +12432,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "fdd336e66d93b188ae758aecb011aa5a1e05bbfc"
+      "revision": "e568034164904fd41407bb693d98f0fef62f5fc3"
     },
     {
       "festival": {
@@ -12473,7 +12473,7 @@
         ],
         "eventsFile": "polar-sound-2027-events",
         "stageColorsFile": "polar-sound-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/polar-sound-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/polar-sound-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -12504,7 +12504,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "ef71e1f7a9e52921be23aab83128194583980da3"
+      "revision": "6e75283a2daf686620a867da0d81ae394e17b658"
     },
     {
       "festival": {
@@ -12545,7 +12545,7 @@
         ],
         "eventsFile": "fib-benicassim-2027-events",
         "stageColorsFile": "fib-benicassim-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/fib-benicassim-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/fib-benicassim-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -12680,7 +12680,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "a97317b698382754a405e25d1d34c68fad12d0b3"
+      "revision": "c9683063aa7d49dba6ccd94e178f64c7c17816f1"
     },
     {
       "festival": {
@@ -12721,7 +12721,7 @@
         ],
         "eventsFile": "antorchas-festival-2027-events",
         "stageColorsFile": "antorchas-festival-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/antorchas-festival-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/antorchas-festival-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -12856,7 +12856,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "650142c9901ec9a343dcdc51d5fe98ce44289afa"
+      "revision": "b6c7de58e255f17141d8e4c5813c90a1d484fbbf"
     },
     {
       "festival": {
@@ -12897,7 +12897,7 @@
         ],
         "eventsFile": "arenal-sound-2027-events",
         "stageColorsFile": "arenal-sound-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/arenal-sound-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/arenal-sound-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13008,7 +13008,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "919e56defe68b2918ae257c3773a5109f2113951"
+      "revision": "772d043473800ae2695ec6c5c9ecd65299a6d82f"
     },
     {
       "festival": {
@@ -13049,7 +13049,7 @@
         ],
         "eventsFile": "festial-2027-events",
         "stageColorsFile": "festial-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/festial-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/festial-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13216,7 +13216,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "839641295b16d6f1ab79fa985b780acc37ae50a2"
+      "revision": "67308cfb10bcbec56e536883aa3811376615b5ed"
     },
     {
       "festival": {
@@ -13257,7 +13257,7 @@
         ],
         "eventsFile": "mallorca-live-2027-events",
         "stageColorsFile": "mallorca-live-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mallorca-live-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mallorca-live-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13416,7 +13416,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "55a9366d9c3cc2f1810fe58b1aa16c5c3727fcac"
+      "revision": "b22836dcc7292bfab10facfed74e3723e0602dc5"
     },
     {
       "festival": {
@@ -13457,7 +13457,7 @@
         ],
         "eventsFile": "el-milanito-2027-events",
         "stageColorsFile": "el-milanito-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/el-milanito-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/el-milanito-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
@@ -13584,7 +13584,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "7fd42b736f4976dac1be9ca189a76e7bcb60a1d4"
+      "revision": "1d915673e1ed11012a3235de16f8e7239992ede6"
     },
     {
       "festival": {
@@ -13626,7 +13626,7 @@
         "eventsFile": "la-chula-2027-events",
         "stageColorsFile": "la-chula-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/la_chula_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/la-chula-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/la-chula-2027.webp"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C8102E",
@@ -13786,7 +13786,7 @@
           "escenario": "FASCINADO CLUB"
         }
       ],
-      "revision": "8e05ea749bc5c6a711e6b9fca76fff74e3d4ed91"
+      "revision": "1227808e4b6294ed31675c254a0920dfcd7a81f3"
     },
     {
       "festival": {
@@ -13847,7 +13847,7 @@
         "eventsFile": "leyendas-del-rock-2027-events",
         "stageColorsFile": "leyendas-del-rock-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/leyendasrock_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/leyendas-del-rock-2027.jpg"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/leyendas-del-rock-2027.webp"
       },
       "stageColors": {
         "ESCENARIO PRINCIPAL": "#F6D74A",
@@ -14335,7 +14335,7 @@
           "escenario": "New Rock Stage"
         }
       ],
-      "revision": "10ec9f400a644452b8e4b023456d7e0d1ad6967e"
+      "revision": "ea3907b1e5384e73ac29c6e1043c6f5852371659"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
