@@ -4470,547 +4470,6 @@
     },
     {
       "festival": {
-        "id": "leyendas-del-rock-2026",
-        "chatChannelID": "leyendas-del-rock-2026",
-        "legacyIDs": [],
-        "name": "Leyendas del Rock",
-        "year": 2026,
-        "days": [
-          {
-            "id": "miercoles",
-            "displayName": "Mie 05",
-            "calendarDate": "2026-08-05"
-          },
-          {
-            "id": "jueves",
-            "displayName": "Jue 06",
-            "calendarDate": "2026-08-06"
-          },
-          {
-            "id": "viernes",
-            "displayName": "Vie 07",
-            "calendarDate": "2026-08-07"
-          },
-          {
-            "id": "sabado",
-            "displayName": "Sab 08",
-            "calendarDate": "2026-08-08"
-          }
-        ],
-        "defaultDayID": "miercoles",
-        "defaultShift": "dia",
-        "forcedShiftByDay": {},
-        "favoriteIDAliases": {},
-        "menuOptions": [
-          {
-            "title": "Plano del Recinto",
-            "inAppImageURL": "https://www.leyendasdelrockfestival.com/wp-content/uploads/2022/07/Plano-Leyendas-2022-recinto-2048x1362.jpg",
-            "systemImage": "map"
-          },
-          {
-            "title": "Web Oficial",
-            "url": "https://www.leyendasdelrockfestival.com",
-            "systemImage": "safari"
-          },
-          {
-            "title": "Entradas",
-            "url": "https://www.leyendasdelrockfestival.com/tickets/",
-            "systemImage": "ticket"
-          },
-          {
-            "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=leyendas+del+rock+villena",
-            "systemImage": "location"
-          }
-        ],
-        "regionGeoJSONFile": "leyendas-del-rock-2026-region",
-        "eventsFile": "leyendas-del-rock-2026-events",
-        "stageColorsFile": "leyendas-del-rock-2026-stage-colors",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/leyendasrock_logo.png"
-      },
-      "stageColors": {
-        "Dave Mustaine Stage": "#F6D74A",
-        "Doro Pesch Stage": "#FF8A00",
-        "New Rock Stage": "#E6006F"
-      },
-      "events": [
-        {
-          "id": "leyendas-2026-mie-1650-tailgunner",
-          "dia": "miercoles",
-          "turno": "dia",
-          "hora": "16:50 - 17:40",
-          "artista": "TAILGUNNER",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-1705-heleven",
-          "dia": "miercoles",
-          "turno": "dia",
-          "hora": "17:05 - 17:55",
-          "artista": "HELEVEN",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-1750-thundermother",
-          "dia": "miercoles",
-          "turno": "dia",
-          "hora": "17:50 - 18:50",
-          "artista": "THUNDERMOTHER",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-1820-killus",
-          "dia": "miercoles",
-          "turno": "dia",
-          "hora": "18:20 - 19:10",
-          "artista": "KILLUS",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-1900-orbit-culture",
-          "dia": "miercoles",
-          "turno": "dia",
-          "hora": "19:00 - 20:00",
-          "artista": "ORBIT CULTURE",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-1935-hadadanza",
-          "dia": "miercoles",
-          "turno": "dia",
-          "hora": "19:35 - 20:25",
-          "artista": "HADADANZA",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-2010-black-label-society",
-          "dia": "miercoles",
-          "turno": "dia",
-          "hora": "20:10 - 21:10",
-          "artista": "BLACK LABEL SOCIETY",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-2050-signs-of-the-swarm",
-          "dia": "miercoles",
-          "turno": "dia",
-          "hora": "20:50 - 21:40",
-          "artista": "SIGNS OF THE SWARM",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-2120-savatage",
-          "dia": "miercoles",
-          "turno": "noche",
-          "hora": "21:20 - 22:40",
-          "artista": "SAVATAGE",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-2205-deathbats",
-          "dia": "miercoles",
-          "turno": "noche",
-          "hora": "22:05 - 22:55",
-          "artista": "DEATHBATS",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-2250-slaughter-to-prevail",
-          "dia": "miercoles",
-          "turno": "noche",
-          "hora": "22:50 - 00:10",
-          "artista": "SLAUGHTER TO PREVAIL",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-2320-chained-saint",
-          "dia": "miercoles",
-          "turno": "noche",
-          "hora": "23:20 - 00:20",
-          "artista": "CHAINED SAINT",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-0020-sepultura",
-          "dia": "miercoles",
-          "turno": "noche",
-          "hora": "00:20 - 01:40",
-          "artista": "SEPULTURA",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-0045-prom-kinks",
-          "dia": "miercoles",
-          "turno": "noche",
-          "hora": "00:45 - 01:45",
-          "artista": "PROM KINKS",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-mie-0150-salduie",
-          "dia": "miercoles",
-          "turno": "noche",
-          "hora": "01:50 - 03:00",
-          "artista": "SALDUIE",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-1650-creeper",
-          "dia": "jueves",
-          "turno": "dia",
-          "hora": "16:50 - 17:40",
-          "artista": "CREEPER",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-1705-ekyrian",
-          "dia": "jueves",
-          "turno": "dia",
-          "hora": "17:05 - 17:55",
-          "artista": "EKYRIAN",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-1750-mushroomhead",
-          "dia": "jueves",
-          "turno": "dia",
-          "hora": "17:50 - 18:50",
-          "artista": "MUSHROOMHEAD",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-1820-aneuma",
-          "dia": "jueves",
-          "turno": "dia",
-          "hora": "18:20 - 19:10",
-          "artista": "ANEUMA",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-1900-northlane",
-          "dia": "jueves",
-          "turno": "dia",
-          "hora": "19:00 - 20:00",
-          "artista": "NORTHLANE",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-1935-landevir",
-          "dia": "jueves",
-          "turno": "dia",
-          "hora": "19:35 - 20:25",
-          "artista": "LÁNDEVIR",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-2010-dark-tranquillity",
-          "dia": "jueves",
-          "turno": "dia",
-          "hora": "20:10 - 21:10",
-          "artista": "DARK TRANQUILLITY",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-2050-injector",
-          "dia": "jueves",
-          "turno": "dia",
-          "hora": "20:50 - 21:40",
-          "artista": "INJECTOR",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-2120-godsmack",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "21:20 - 22:30",
-          "artista": "GODSMACK",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-2205-evo",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "22:05 - 22:55",
-          "artista": "EVO",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-2240-arch-enemy",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "22:40 - 00:10",
-          "artista": "ARCH ENEMY",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-2320-celtibeerian",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "23:20 - 00:20",
-          "artista": "CELTIBEERIAN",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-0020-dartagnan",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "00:20 - 01:40",
-          "artista": "DARTAGNAN",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-0045-bolu2-death",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "00:45 - 01:45",
-          "artista": "BOLU2 DEATH",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-jue-0150-lepoka",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "01:50 - 03:00",
-          "artista": "LÈPOKA",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-1650-chez-kane",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "16:50 - 17:40",
-          "artista": "CHEZ KANE",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-1705-xeria",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "17:05 - 17:55",
-          "artista": "XERIA",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-1750-future-palace",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "17:50 - 18:50",
-          "artista": "FUTURE PALACE",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-1820-wings-of-steel",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "18:20 - 19:10",
-          "artista": "WINGS OF STEEL",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-1900-the-baboon-show",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "19:00 - 20:00",
-          "artista": "THE BABOON SHOW",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-1935-against-myself",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "19:35 - 20:25",
-          "artista": "AGAINST MYSELF",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-2010-saratoga",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "20:10 - 21:10",
-          "artista": "SARATOGA",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-2050-employed-to-serve",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "20:50 - 21:40",
-          "artista": "EMPLOYED TO SERVE",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-2120-stratovarius",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:20 - 22:30",
-          "artista": "STRATOVARIUS",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-2205-daeria",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "22:05 - 22:55",
-          "artista": "DAERIA",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-2240-in-flames",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "22:40 - 00:10",
-          "artista": "IN FLAMES",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-2320-mind-driller",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:20 - 00:20",
-          "artista": "MIND DRILLER",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-0020-saurom",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:20 - 01:40",
-          "artista": "SAUROM",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-0045-jordi-wild-dj-set",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:45 - 01:45",
-          "artista": "JORDI WILD DJ SET",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-vie-0150-dark-moor",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "01:50 - 03:00",
-          "artista": "DARK MOOR",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-1700-guilt-trip",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "17:00 - 18:00",
-          "artista": "GUILT TRIP",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-1705-death-and-legacy",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "17:05 - 17:55",
-          "artista": "DEATH AND LEGACY",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-1810-eihwar",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "18:10 - 19:10",
-          "artista": "EIHWAR",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-1820-fallen-at-dawn",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "18:20 - 19:10",
-          "artista": "FALLEN AT DAWN",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-1920-deicide",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "19:20 - 20:20",
-          "artista": "DEICIDE",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-1935-latzen",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "19:35 - 20:25",
-          "artista": "LATZEN",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-2030-heaven-shall-burn",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "20:30 - 21:50",
-          "artista": "HEAVEN SHALL BURN",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-2050-hardline",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "20:50 - 21:40",
-          "artista": "HARDLINE",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-2200-helloween",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "22:00 - 00:00",
-          "artista": "HELLOWEEN",
-          "escenario": "Dave Mustaine Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-2205-ten56",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "22:05 - 22:55",
-          "artista": "TEN56.",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-2320-half-me",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:20 - 00:20",
-          "artista": "HALF ME",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-0010-warcry",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:10 - 01:40",
-          "artista": "WARCRY",
-          "escenario": "Doro Pesch Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-0045-cabal",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:45 - 01:45",
-          "artista": "CABAL",
-          "escenario": "New Rock Stage"
-        },
-        {
-          "id": "leyendas-2026-sab-0150-ankhara",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "01:50 - 03:00",
-          "artista": "ANKHARA",
-          "escenario": "Dave Mustaine Stage"
-        }
-      ],
-      "revision": "815b6ebb8d9acd0e1a623aa5cbf953feb751372f"
-    },
-    {
-      "festival": {
         "id": "muralla-indie-2026",
         "chatChannelID": "muralla-indie-2026",
         "name": "Muralla Indie",
@@ -14126,6 +13585,757 @@
         }
       ],
       "revision": "7fd42b736f4976dac1be9ca189a76e7bcb60a1d4"
+    },
+    {
+      "festival": {
+        "id": "la-chula-2027",
+        "chatChannelID": "la-chula-2027",
+        "legacyIDs": [],
+        "name": "La Chula",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-06-25"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://lachulafestival.es",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://enterticket.net/lachulafestival2027/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Caja+M%C3%A1gica%2C+Madrid",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "la-chula-2027-events",
+        "stageColorsFile": "la-chula-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/la_chula_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/la-chula-2027.jpg"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#C8102E",
+        "FASCINADO CLUB": "#5BB8E8"
+      },
+      "events": [
+        {
+          "id": "la-chula-2027-cartel-viva-suecia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIVA SUECIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-siloe",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SILOÉ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-sexy-zebras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEXY ZEBRAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-sidonie",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDONIE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-gara-duran",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GARA DURÁN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-hinds",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HINDS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-karavana",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KARAVANA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-la-paloma",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PALOMA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-mala-gestion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALA GESTIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-maria-escarmiento",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARÍA ESCARMIENTO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-nadie-patin",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NADIE PATÍN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-ninos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-nuevos-vicios",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NUEVOS VICIOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-oslo-ovnies",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OSLO OVNIES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-shego",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHEGO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "la-chula-2027-cartel-isaac-corrales",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ISAAC CORRALES",
+          "escenario": "FASCINADO CLUB"
+        },
+        {
+          "id": "la-chula-2027-cartel-nando-costa",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NANDO COSTA",
+          "escenario": "FASCINADO CLUB"
+        },
+        {
+          "id": "la-chula-2027-cartel-bea-miau",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BEA MIAU",
+          "escenario": "FASCINADO CLUB"
+        },
+        {
+          "id": "la-chula-2027-cartel-dani-del-lio",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DANI DEL LIO",
+          "escenario": "FASCINADO CLUB"
+        }
+      ],
+      "revision": "8e05ea749bc5c6a711e6b9fca76fff74e3d4ed91"
+    },
+    {
+      "festival": {
+        "id": "leyendas-del-rock-2027",
+        "chatChannelID": "leyendas-del-rock-2027",
+        "legacyIDs": [],
+        "name": "Leyendas del Rock",
+        "year": 2027,
+        "days": [
+          {
+            "id": "miercoles",
+            "displayName": "Mie 11",
+            "calendarDate": "2027-08-11"
+          },
+          {
+            "id": "jueves",
+            "displayName": "Jue 12",
+            "calendarDate": "2027-08-12"
+          },
+          {
+            "id": "viernes",
+            "displayName": "Vie 13",
+            "calendarDate": "2027-08-13"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 14",
+            "calendarDate": "2027-08-14"
+          }
+        ],
+        "defaultDayID": "miercoles",
+        "defaultShift": "dia",
+        "forcedShiftByDay": {},
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Plano del Recinto",
+            "inAppImageURL": "https://www.leyendasdelrockfestival.com/wp-content/uploads/2022/07/Plano-Leyendas-2022-recinto-2048x1362.jpg",
+            "systemImage": "map"
+          },
+          {
+            "title": "Web Oficial",
+            "url": "https://www.leyendasdelrockfestival.com",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.leyendasdelrockfestival.com/tickets/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=leyendas+del+rock+villena",
+            "systemImage": "location"
+          }
+        ],
+        "regionGeoJSONFile": "leyendas-del-rock-2027-region",
+        "eventsFile": "leyendas-del-rock-2027-events",
+        "stageColorsFile": "leyendas-del-rock-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/leyendasrock_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/leyendas-del-rock-2027.jpg"
+      },
+      "stageColors": {
+        "ESCENARIO PRINCIPAL": "#F6D74A",
+        "New Rock Stage": "#E6006F"
+      },
+      "events": [
+        {
+          "id": "leyendas-del-rock-2027-miercoles-mercyful-fate",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MERCYFUL FATE",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-halestorm",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HALESTORM",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-saltatio-mortis",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SALTATIO MORTIS",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-shadow-of-intent",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHADOW OF INTENT",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-celtian",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CELTIAN",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-gutalax",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GUTALAX",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-asomvel",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ASOMVEL",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-opera-magna",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OPERA MAGNA",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-knocked-loose",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KNOCKED LOOSE",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-beast-in-black",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BEAST IN BLACK",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-skillet",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SKILLET",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-devildriver",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DEVILDRIVER",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-gloryhammer",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GLORYHAMMER",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-atreyu",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ATREYU",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-vindicta",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VINDICTA",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-el-altar-del-holocausto",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL ALTAR DEL HOLOCAUSTO",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-architects",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ARCHITECTS",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-alestorm",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALESTORM",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-angelus-apatrida",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ANGELUS APATRIDA",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-doro",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DORO",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-dethklok",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DETHKLOK",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-tierra-santa",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TIERRA SANTA",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-leo-jimenez",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LEO JIMENEZ",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-party-cannon",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PARTY CANNON",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-saxon",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SAXON",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-wind-rose",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "WIND ROSE",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-amaranthe",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AMARANTHE",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-therion",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THERION",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-make-them-suffer",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAKE THEM SUFFER",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-blue-medusa",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BLUE MEDUSA",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-twilight-force",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TWILIGHT FORCE",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-prom-kinks",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PROM KINKS",
+          "escenario": "ESCENARIO PRINCIPAL"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-peelingflesh",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PEELINGFLESH",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-stormkeep",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "STORMKEEP",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-fractvls",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FRACTVLS",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-rainover",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RAINOVER",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-the-fall-of-atlantis",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE FALL OF ATLANTIS",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-vendetta-fm",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VENDETTA FM",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-miercoles-finnway",
+          "dia": "miercoles",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FINNWAY",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-jero-ramiro",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JERO RAMIRO",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-left-to-suffer",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LEFT TO SUFFER",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-dalriada",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DALRIADA",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-bloodhunter",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BLOODHUNTER",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-fuet",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FUET!",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-zenobia",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ZENOBIA",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-jueves-elizabeth-amoedo",
+          "dia": "jueves",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELIZABETH AMOEDO",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-ars-amandi",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ARS AMANDI",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-roses-of-thieves",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ROSES OF THIEVES",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-false-reality",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FALSE REALITY",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-glasya",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GLASYA",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-against-the-waves",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AGAINST THE WAVES",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-reino-de-hades",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REINO DE HADES",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-viernes-khelleden",
+          "dia": "viernes",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KHELLEDEN",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-oceans-ate-alaska",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OCEANS ATE ALASKA",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-revnoir",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REVNOIR",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-v-b-o",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "V.B.O.",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-astray-valley",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ASTRAY VALLEY",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-radity",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RADITY",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-kinnia",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KINNIA",
+          "escenario": "New Rock Stage"
+        },
+        {
+          "id": "leyendas-del-rock-2027-sabado-drkx-dj-set",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DRKX DJ SET",
+          "escenario": "New Rock Stage"
+        }
+      ],
+      "revision": "10ec9f400a644452b8e4b023456d7e0d1ad6967e"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
