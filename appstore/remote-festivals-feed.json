@@ -2281,502 +2281,6 @@
     },
     {
       "festival": {
-        "id": "ebrovision-2026",
-        "chatChannelID": "ebrovision-2026",
-        "legacyIDs": [],
-        "name": "Ebrovision",
-        "year": 2026,
-        "days": [
-          {
-            "id": "jueves",
-            "displayName": "Jue 03",
-            "calendarDate": "2026-09-03"
-          },
-          {
-            "id": "viernes",
-            "displayName": "Vie 04",
-            "calendarDate": "2026-09-04"
-          },
-          {
-            "id": "sabado",
-            "displayName": "Sab 05",
-            "calendarDate": "2026-09-05"
-          },
-          {
-            "id": "domingo",
-            "displayName": "Dom 06",
-            "calendarDate": "2026-09-06"
-          }
-        ],
-        "defaultDayID": "jueves",
-        "defaultShift": "noche",
-        "forcedShiftByDay": {},
-        "favoriteIDAliases": {},
-        "menuOptions": [
-          {
-            "title": "Web Oficial",
-            "url": "https://ebrovision.com/",
-            "systemImage": "safari"
-          },
-          {
-            "title": "Entradas",
-            "url": "https://www.entradas.com/artist/festival-ebrovision/?affiliate=BVS",
-            "systemImage": "ticket"
-          },
-          {
-            "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Festival+Ebrovision",
-            "systemImage": "location"
-          }
-        ],
-        "eventsFile": "ebrovision-2026-events",
-        "stageColorsFile": "ebrovision-2026-stage-colors",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/ebrovision_logo.png"
-      },
-      "stageColors": {
-        "Concierto 400 Aniversario Fundacion Caja de Burgos": "#F6D74A",
-        "Ebropeque": "#FF8A00",
-        "Escenario Anfiteatro Natural (UBU)": "#E6006F",
-        "Escenario Castillo de Miranda Diario de Burgos": "#FFB703",
-        "Escenario Ebrovision": "#FB5607",
-        "Escenario La Salve": "#4CC9F0",
-        "Escenario Miranda de Ebro": "#7C5CFF",
-        "Escenario Rio Ebro Fundacion Caja de Burgos": "#2DD4BF",
-        "Espacio Estereoclub": "#84CC16",
-        "Espacio La Arboleda": "#EC4899",
-        "Muestra Gastronomica Optica PLSA": "#38BDF8",
-        "Sala Orosco": "#A855F7"
-      },
-      "events": [
-        {
-          "id": "ebrovision-2026-jue-2015-concierto-sorpresa",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "20:15",
-          "artista": "CONCIERTO SORPRESA",
-          "escenario": "Escenario Rio Ebro Fundacion Caja de Burgos"
-        },
-        {
-          "id": "ebrovision-2026-jue-2200-la-26",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "22:00",
-          "artista": "LA '26",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-jue-2310-juventude",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "23:10",
-          "artista": "JUVENTUDE",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-jue-0015-rata",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "00:15",
-          "artista": "RATA",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-jue-0130-david-van-bylen-brummel",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "01:30",
-          "artista": "DAVID VAN BYLEN & BRUMMEL",
-          "escenario": "Sala Orosco"
-        },
-        {
-          "id": "ebrovision-2026-vie-1230-grama-agropunk",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "12:30",
-          "artista": "GRAMA AGROPUNK",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-vie-1315-go-cactus",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "13:15",
-          "artista": "GO CACTUS",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-vie-1425-dani-dicostas",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "14:25",
-          "artista": "DANI DICOSTAS",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-vie-1715-gran-bingo-musical-optigan1",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "17:15",
-          "artista": "GRAN BINGO MUSICAL CON OPTIGAN1",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-vie-1900-san-tosielo",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "SAN TOSIELO",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-vie-1900-dj-tonin",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "DJ TONIN",
-          "escenario": "Espacio Estereoclub"
-        },
-        {
-          "id": "ebrovision-2026-vie-1945-drewtune-dj",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:45",
-          "artista": "DREWTUNE DJ",
-          "escenario": "Espacio La Arboleda"
-        },
-        {
-          "id": "ebrovision-2026-vie-1950-la-habitacion-roja",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:50",
-          "artista": "LA HABITACION ROJA (CONCIERTO 30 ANIVERSARIO)",
-          "escenario": "Escenario Ebrovision"
-        },
-        {
-          "id": "ebrovision-2026-vie-2055-inkilino-dj",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "20:55",
-          "artista": "INKILINO DJ",
-          "escenario": "Espacio Estereoclub"
-        },
-        {
-          "id": "ebrovision-2026-vie-2100-triangulo-amor-bizarro",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:00",
-          "artista": "TRIANGULO DE AMOR BIZARRO",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-vie-2155-bilboloopers-djs",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:55",
-          "artista": "BILBOLOOPERS DJS",
-          "escenario": "Espacio La Arboleda"
-        },
-        {
-          "id": "ebrovision-2026-vie-2200-shego",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "22:00",
-          "artista": "SHEGO",
-          "escenario": "Escenario Ebrovision"
-        },
-        {
-          "id": "ebrovision-2026-vie-2300-panoramis",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:00",
-          "artista": "PANORAMIS",
-          "escenario": "Espacio Estereoclub"
-        },
-        {
-          "id": "ebrovision-2026-vie-2305-puno-dragon",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:05",
-          "artista": "PUNO DRAGON",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-vie-2355-sra-de-las-alturas",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:55",
-          "artista": "SRA. DE LAS ALTURAS",
-          "escenario": "Espacio La Arboleda"
-        },
-        {
-          "id": "ebrovision-2026-vie-0000-carlos-ares",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:00",
-          "artista": "CARLOS ARES",
-          "escenario": "Escenario Ebrovision"
-        },
-        {
-          "id": "ebrovision-2026-vie-0045-dadi-is-bad",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:45",
-          "artista": "DADI IS BAD",
-          "escenario": "Espacio Estereoclub"
-        },
-        {
-          "id": "ebrovision-2026-vie-0045-optigan1",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:45",
-          "artista": "OPTIGAN1",
-          "escenario": "Espacio La Arboleda"
-        },
-        {
-          "id": "ebrovision-2026-vie-0125-hoonine",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "01:25",
-          "artista": "HOONINE",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-vie-0215-jonathan-castillo",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "02:15",
-          "artista": "JONATHAN CASTILLO",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-vie-0220-getdown-services",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "02:20",
-          "artista": "GETDOWN SERVICES",
-          "escenario": "Escenario Ebrovision"
-        },
-        {
-          "id": "ebrovision-2026-vie-0315-popocre-jotapop-mediocre",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "03:15",
-          "artista": "POPOCRE (JOTAPOP + MEDIOCRE)",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-vie-0415-david-van-bylen-brummel",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "04:15",
-          "artista": "DAVID VAN BYLEN & BRUMMEL",
-          "escenario": "Sala Orosco"
-        },
-        {
-          "id": "ebrovision-2026-sab-1115-the-chapel",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "11:15",
-          "artista": "THE CHAPEL (CONSERVATORIO MUNICIPAL MIRANDA DE EBRO)",
-          "escenario": "Ebropeque"
-        },
-        {
-          "id": "ebrovision-2026-sab-1300-concierto-sorpresa",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "13:00",
-          "artista": "CONCIERTO SORPRESA",
-          "escenario": "Escenario Castillo de Miranda Diario de Burgos"
-        },
-        {
-          "id": "ebrovision-2026-sab-1300-blutasky-brummel",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "13:00",
-          "artista": "BLUTASKY & BRUMMEL",
-          "escenario": "Muestra Gastronomica Optica PLSA"
-        },
-        {
-          "id": "ebrovision-2026-sab-1530-oslo-ovnies",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "15:30",
-          "artista": "OSLO OVNIES",
-          "escenario": "Concierto 400 Aniversario Fundacion Caja de Burgos"
-        },
-        {
-          "id": "ebrovision-2026-sab-1645-los-chivatos",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "16:45",
-          "artista": "LOS CHIVATOS",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-sab-1745-la-milagrosa",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "17:45",
-          "artista": "LA MILAGROSA",
-          "escenario": "Escenario Anfiteatro Natural (UBU)"
-        },
-        {
-          "id": "ebrovision-2026-sab-1900-mujeres",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "MUJERES",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-sab-1900-fanfan",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "FANFAN",
-          "escenario": "Espacio Estereoclub"
-        },
-        {
-          "id": "ebrovision-2026-sab-1950-soy-sauce",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:50",
-          "artista": "SOY SAUCE",
-          "escenario": "Espacio La Arboleda"
-        },
-        {
-          "id": "ebrovision-2026-sab-1955-rufus-firefly",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:55",
-          "artista": "RUFUS T. FIREFLY",
-          "escenario": "Escenario Ebrovision"
-        },
-        {
-          "id": "ebrovision-2026-sab-2055-teleclub-djs",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "20:55",
-          "artista": "TELECLUB DJ'S",
-          "escenario": "Espacio Estereoclub"
-        },
-        {
-          "id": "ebrovision-2026-sab-2100-bodega",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:00",
-          "artista": "BODEGA",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-sab-2155-cobie",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:55",
-          "artista": "COBIE",
-          "escenario": "Espacio La Arboleda"
-        },
-        {
-          "id": "ebrovision-2026-sab-2155-sanguijuelas-guadiana",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:55",
-          "artista": "SANGUIJUELAS DEL GUADIANA",
-          "escenario": "Escenario Ebrovision"
-        },
-        {
-          "id": "ebrovision-2026-sab-2255-david-cano-remember",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "22:55",
-          "artista": "DAVID CANO REMEMBER",
-          "escenario": "Espacio Estereoclub"
-        },
-        {
-          "id": "ebrovision-2026-sab-2300-ahy-singer",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:00",
-          "artista": "AHY SINGER",
-          "escenario": "Espacio La Arboleda"
-        },
-        {
-          "id": "ebrovision-2026-sab-2330-lori-meyers",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:30",
-          "artista": "LORI MEYERS",
-          "escenario": "Escenario Ebrovision"
-        },
-        {
-          "id": "ebrovision-2026-sab-0045-dj-froy",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:45",
-          "artista": "DJ FROY",
-          "escenario": "Espacio Estereoclub"
-        },
-        {
-          "id": "ebrovision-2026-sab-0050-mala-gestion",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:50",
-          "artista": "MALA GESTION",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-sab-0145-mondoinsonoro-djs",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "01:45",
-          "artista": "MONDOINSONORO DJS",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-sab-0150-repion",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "01:50",
-          "artista": "REPION",
-          "escenario": "Escenario Ebrovision"
-        },
-        {
-          "id": "ebrovision-2026-sab-0300-daniless-b2b-peredius",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "03:00",
-          "artista": "DANILESS B2B PEREDIUS",
-          "escenario": "Escenario La Salve"
-        },
-        {
-          "id": "ebrovision-2026-sab-0415-jotapop-brummel",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "04:15",
-          "artista": "JOTAPOP & BRUMMEL",
-          "escenario": "Sala Orosco"
-        },
-        {
-          "id": "ebrovision-2026-dom-1240-montesco",
-          "dia": "domingo",
-          "turno": "dia",
-          "hora": "12:40",
-          "artista": "MONTESCO (GANADORES THESPANISH WAVE)",
-          "escenario": "Escenario Miranda de Ebro"
-        },
-        {
-          "id": "ebrovision-2026-dom-1355-lisasinson",
-          "dia": "domingo",
-          "turno": "dia",
-          "hora": "13:55",
-          "artista": "LISASINSON",
-          "escenario": "Escenario Miranda de Ebro"
-        }
-      ],
-      "revision": "de47461728d7115588f2e275c68be893a0f2862c"
-    },
-    {
-      "festival": {
         "id": "festival-de-la-luz-2026",
         "chatChannelID": "festival-de-la-luz-2026",
         "legacyIDs": [],
@@ -3339,410 +2843,6 @@
         }
       ],
       "revision": "5a42de213d608e1fc5ee9d723767fe6214fc3fab"
-    },
-    {
-      "festival": {
-        "id": "gigante-festival-2026",
-        "chatChannelID": "gigante-festival-2026",
-        "legacyIDs": [],
-        "name": "Gigante Festival",
-        "year": 2026,
-        "days": [
-          {
-            "id": "jueves",
-            "displayName": "Jue 27",
-            "calendarDate": "2026-08-27"
-          },
-          {
-            "id": "viernes",
-            "displayName": "Vie 28",
-            "calendarDate": "2026-08-28"
-          },
-          {
-            "id": "sabado",
-            "displayName": "Sab 29",
-            "calendarDate": "2026-08-29"
-          }
-        ],
-        "defaultDayID": "jueves",
-        "defaultShift": "noche",
-        "forcedShiftByDay": {},
-        "favoriteIDAliases": {},
-        "menuOptions": [
-          {
-            "title": "Web Oficial",
-            "url": "https://festivalgigante.com/",
-            "systemImage": "safari"
-          },
-          {
-            "title": "Entradas",
-            "url": "https://festivalgigante.com/abonos/",
-            "systemImage": "ticket"
-          },
-          {
-            "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Paseo+del+Ocio+de+Guadalajara",
-            "systemImage": "location"
-          }
-        ],
-        "eventsFile": "gigante-festival-2026-events",
-        "stageColorsFile": "gigante-festival-2026-stage-colors",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/gigante_logo.png"
-      },
-      "stageColors": {
-        "Escenario Gigante": "#F6D74A",
-        "Escenario Guadalajara (Plaza Mayor)": "#FF8A00",
-        "Escenario Mondo Sonoro": "#E6006F",
-        "Escenario Vibra Mahou": "#FFB703",
-        "Recinto": "#FB5607"
-      },
-      "events": [
-        {
-          "id": "gigante-2026-jue-1930-apertura-puertas",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "19:30",
-          "artista": "APERTURA PUERTAS",
-          "escenario": "Recinto"
-        },
-        {
-          "id": "gigante-2026-vie-1300-sandra-bautista",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "13:00",
-          "artista": "SANDRA BAUTISTA",
-          "escenario": "Escenario Guadalajara (Plaza Mayor)"
-        },
-        {
-          "id": "gigante-2026-vie-1400-la-126",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "14:00",
-          "artista": "LA 126",
-          "escenario": "Escenario Guadalajara (Plaza Mayor)"
-        },
-        {
-          "id": "gigante-2026-vie-1515-toobaldsound",
-          "dia": "viernes",
-          "turno": "dia",
-          "hora": "15:15",
-          "artista": "TOOBALDSOUND",
-          "escenario": "Escenario Guadalajara (Plaza Mayor)"
-        },
-        {
-          "id": "gigante-2026-jue-2000-comandante-twin",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "20:00",
-          "artista": "COMANDANTE TWIN",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-jue-2220-angel-stanich",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "22:20",
-          "artista": "ANGEL STANICH",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-jue-0050-calequi-panteras",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "00:50",
-          "artista": "CALEQUI Y LAS PANTERAS",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-jue-2105-angela-gonzalez",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "21:05",
-          "artista": "ANGELA GONZALEZ",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-jue-2335-la-cabra-mecanica",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "23:35",
-          "artista": "LA CABRA MECANICA",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-jue-1945-kov",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "19:45",
-          "artista": "KOV",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-jue-2115-la-nina-paracaidas",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "21:15",
-          "artista": "LA NINA PARACAIDAS",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-jue-2245-tere",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "22:45",
-          "artista": "TERE!",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-jue-0015-estrogenuinas",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "00:15",
-          "artista": "ESTROGENUINAS",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-jue-0145-chinches-djs",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "01:45",
-          "artista": "CHINCHES DJS",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-vie-1830-apertura-puertas",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "18:30",
-          "artista": "APERTURA PUERTAS",
-          "escenario": "Recinto"
-        },
-        {
-          "id": "gigante-2026-vie-1915-the-molotovs",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:15",
-          "artista": "THE MOLOTOVS",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-vie-2140-repion",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:40",
-          "artista": "REPION",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-vie-0035-ultraligera",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:35",
-          "artista": "ULTRALIGERA",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-vie-1845-los-domingos",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "18:45",
-          "artista": "LOS DOMINGOS",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-vie-2020-aiko-el-grupo",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "20:20",
-          "artista": "AIKO EL GRUPO",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-vie-2300-lamoda",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:00",
-          "artista": "LA M.O.D.A.",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-vie-0150-ortiga",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "01:50",
-          "artista": "ORTIGA",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-vie-2015-musgo",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "20:15",
-          "artista": "MUSGO",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-vie-2145-doplers",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:45",
-          "artista": "DOPLERS",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-vie-2315-ruvenruven",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:15",
-          "artista": "RUVENRUVEN",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-vie-0045-ona-mafalda",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:45",
-          "artista": "ONA MAFALDA",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-vie-0215-bita",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "02:15",
-          "artista": "BITA",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-sab-1830-apertura-puertas",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "18:30",
-          "artista": "APERTURA PUERTAS",
-          "escenario": "Recinto"
-        },
-        {
-          "id": "gigante-2026-sab-1900-septeto-santiaguero",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "SEPTETO SANTIAGUERO",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-sab-2140-belen-aguilera",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:40",
-          "artista": "BELEN AGUILERA",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-sab-0020-zahara-rave",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:20",
-          "artista": "ZAHARA RAVE",
-          "escenario": "Escenario Vibra Mahou"
-        },
-        {
-          "id": "gigante-2026-sab-2020-queralt-lahoz",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "20:20",
-          "artista": "QUERALT LAHOZ",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-sab-2300-ginebras",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:00",
-          "artista": "GINEBRAS",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-sab-0135-chimo-bayo",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "01:35",
-          "artista": "CHIMO BAYO",
-          "escenario": "Escenario Gigante"
-        },
-        {
-          "id": "gigante-2026-sab-1845-late-capital",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "18:45",
-          "artista": "LATE CAPITAL",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-sab-2015-delacueva",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "20:15",
-          "artista": "DELACUEVA",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-sab-2145-casino-montreal",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:45",
-          "artista": "CASINO MONTREAL",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-sab-2315-minino",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:15",
-          "artista": "MININO",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-sab-0045-oslo-ovnies",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:45",
-          "artista": "OSLO OVNIES",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-sab-0215-superframe",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "02:15",
-          "artista": "SUPERFRAME",
-          "escenario": "Escenario Mondo Sonoro"
-        },
-        {
-          "id": "gigante-2026-sab-1300-lola-vila",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "13:00",
-          "artista": "LOLA VILA",
-          "escenario": "Escenario Guadalajara (Plaza Mayor)"
-        },
-        {
-          "id": "gigante-2026-sab-1400-kitai",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "14:00",
-          "artista": "KITAI",
-          "escenario": "Escenario Guadalajara (Plaza Mayor)"
-        },
-        {
-          "id": "gigante-2026-sab-1515-popi-sito",
-          "dia": "sabado",
-          "turno": "dia",
-          "hora": "15:15",
-          "artista": "POPI & SITO",
-          "escenario": "Escenario Guadalajara (Plaza Mayor)"
-        }
-      ],
-      "revision": "9effa9477722444e26b41458a83dbc50f7bd93ff"
     },
     {
       "festival": {
@@ -9720,22 +8820,81 @@
       "festival": {
         "id": "bilbao-bbk-live-2027",
         "chatChannelID": "bilbao-bbk-live-2027",
+        "legacyIDs": [],
         "name": "Bilbao BBK Live",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/bilbao_bbk_live_logo.png",
         "year": 2027,
         "days": [
           {
-            "id": "cartel",
-            "displayName": "Cartel",
+            "id": "jueves",
+            "displayName": "Jue 08",
             "calendarDate": "2027-07-08"
+          },
+          {
+            "id": "viernes",
+            "displayName": "Vie 09",
+            "calendarDate": "2027-07-09"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 10",
+            "calendarDate": "2027-07-10"
           }
         ],
-        "defaultDayID": "cartel",
+        "defaultDayID": "jueves",
         "defaultShift": "noche",
         "forcedShiftByDay": {
-          "cartel": "noche"
+          "jueves": "noche",
+          "viernes": "noche",
+          "sabado": "noche"
         },
-        "favoriteIDAliases": {},
+        "favoriteIDAliases": {
+          "bilbao-bbk-live-2027-the-xx": "bilbao-bbk-live-2027-jueves-the-xx",
+          "bilbao-bbk-live-2027-teddy-swims": "bilbao-bbk-live-2027-viernes-teddy-swims",
+          "bilbao-bbk-live-2027-pixies": "bilbao-bbk-live-2027-sabado-pixies",
+          "bilbao-bbk-live-2027-the-war-on-drugs": "bilbao-bbk-live-2027-sabado-the-war-on-drugs",
+          "bilbao-bbk-live-2027-alt-j": "bilbao-bbk-live-2027-viernes-alt-j",
+          "bilbao-bbk-live-2027-amelie-lens-presents-aura": "bilbao-bbk-live-2027-sabado-amelie-lens-presents-aura",
+          "bilbao-bbk-live-2027-bonobo": "bilbao-bbk-live-2027-jueves-bonobo",
+          "bilbao-bbk-live-2027-jack-johnson": "bilbao-bbk-live-2027-jueves-jack-johnson",
+          "bilbao-bbk-live-2027-lykke-li": "bilbao-bbk-live-2027-jueves-lykke-li",
+          "bilbao-bbk-live-2027-of-monsters-and-men": "bilbao-bbk-live-2027-sabado-of-monsters-and-men",
+          "bilbao-bbk-live-2027-sofia-isella": "bilbao-bbk-live-2027-jueves-sofia-isella",
+          "bilbao-bbk-live-2027-two-door-cinema-club": "bilbao-bbk-live-2027-viernes-two-door-cinema-club",
+          "bilbao-bbk-live-2027-vetusta-morla": "bilbao-bbk-live-2027-viernes-vetusta-morla",
+          "bilbao-bbk-live-2027-viva-suecia": "bilbao-bbk-live-2027-jueves-viva-suecia",
+          "bilbao-bbk-live-2027-1111": "bilbao-bbk-live-2027-jueves-1111",
+          "bilbao-bbk-live-2027-alcala-norte": "bilbao-bbk-live-2027-sabado-alcala-norte",
+          "bilbao-bbk-live-2027-antony-szmierek": "bilbao-bbk-live-2027-viernes-antony-szmierek",
+          "bilbao-bbk-live-2027-ari-abdul": "bilbao-bbk-live-2027-jueves-ari-abdul",
+          "bilbao-bbk-live-2027-barry-b": "bilbao-bbk-live-2027-sabado-barry-b",
+          "bilbao-bbk-live-2027-club-romantico-dngdngdng-b2b-florentino": "bilbao-bbk-live-2027-viernes-club-romantico-dngdngdng-b2b-florentino",
+          "bilbao-bbk-live-2027-dj-shadow-celebrates-30-years-of-endtroducing": "bilbao-bbk-live-2027-viernes-dj-shadow-celebrating-30-years-of-endtroducing",
+          "bilbao-bbk-live-2027-fat-dog": "bilbao-bbk-live-2027-jueves-fat-dog",
+          "bilbao-bbk-live-2027-frost-children": "bilbao-bbk-live-2027-sabado-frost-children",
+          "bilbao-bbk-live-2027-genesis-owusu": "bilbao-bbk-live-2027-viernes-genesis-owusu",
+          "bilbao-bbk-live-2027-indabe": "bilbao-bbk-live-2027-jueves-indabe",
+          "bilbao-bbk-live-2027-keo": "bilbao-bbk-live-2027-viernes-keo",
+          "bilbao-bbk-live-2027-laaza": "bilbao-bbk-live-2027-viernes-laaza",
+          "bilbao-bbk-live-2027-los-bitchos": "bilbao-bbk-live-2027-viernes-los-bitchos",
+          "bilbao-bbk-live-2027-mala-gestion": "bilbao-bbk-live-2027-sabado-mala-gestion",
+          "bilbao-bbk-live-2027-martin": "bilbao-bbk-live-2027-jueves-martin",
+          "bilbao-bbk-live-2027-merina-gris": "bilbao-bbk-live-2027-sabado-merina-gris",
+          "bilbao-bbk-live-2027-mustbejohn": "bilbao-bbk-live-2027-sabado-mustbejohn",
+          "bilbao-bbk-live-2027-nogen": "bilbao-bbk-live-2027-jueves-nogen",
+          "bilbao-bbk-live-2027-oxis": "bilbao-bbk-live-2027-viernes-oxis",
+          "bilbao-bbk-live-2027-paris-jackson": "bilbao-bbk-live-2027-sabado-paris-jackson",
+          "bilbao-bbk-live-2027-perfecto-miserable": "bilbao-bbk-live-2027-sabado-perfecto-miserable",
+          "bilbao-bbk-live-2027-saint-levant": "bilbao-bbk-live-2027-sabado-saint-levant",
+          "bilbao-bbk-live-2027-sanguijuelas-del-guadiana": "bilbao-bbk-live-2027-sabado-sanguijuelas-del-guadiana",
+          "bilbao-bbk-live-2027-sexy-zebras": "bilbao-bbk-live-2027-sabado-sexy-zebras",
+          "bilbao-bbk-live-2027-sofia-and-the-antoinettes": "bilbao-bbk-live-2027-sabado-sofia-and-the-antoinettes",
+          "bilbao-bbk-live-2027-sua": "bilbao-bbk-live-2027-viernes-sua",
+          "bilbao-bbk-live-2027-the-womack-sisters": "bilbao-bbk-live-2027-jueves-the-womack-sisters",
+          "bilbao-bbk-live-2027-toc": "bilbao-bbk-live-2027-sabado-toc",
+          "bilbao-bbk-live-2027-triangulo-de-amor-bizarro": "bilbao-bbk-live-2027-viernes-triangulo-de-amor-bizarro",
+          "bilbao-bbk-live-2027-violet-grohl": "bilbao-bbk-live-2027-sabado-violet-grohl",
+          "bilbao-bbk-live-2027-zeatikez": "bilbao-bbk-live-2027-jueves-zeatikez"
+        },
         "menuOptions": [
           {
             "title": "Web Oficial",
@@ -9755,382 +8914,650 @@
         ],
         "eventsFile": "bilbao-bbk-live-2027-events",
         "stageColorsFile": "bilbao-bbk-live-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/bilbao-bbk-live-2027.webp"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/bilbao_bbk_live_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/bilbao-bbk-live-2027.webp?v=20261210"
       },
       "stageColors": {
-        "ESCENARIO POR CONFIRMAR": "#C9A44C"
+        "ESCENARIO POR CONFIRMAR": "#C9A44C",
+        "BASOA": "#2E8B57",
+        "LASAI": "#E58FD0",
+        "GORRIA": "#E2452B"
       },
       "events": [
         {
-          "id": "bilbao-bbk-live-2027-the-xx",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-the-xx",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "THE XX",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-teddy-swims",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "TEDDY SWIMS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-pixies",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "PIXIES",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-the-war-on-drugs",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "THE WAR ON DRUGS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-alt-j",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "alt-J",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-amelie-lens-presents-aura",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "AMELIE LENS PRESENTS AURA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-bonobo",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-bonobo",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "BONOBO",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-jack-johnson",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-jack-johnson",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "JACK JOHNSON",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-lykke-li",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-lykke-li",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "LYKKE LI",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-of-monsters-and-men",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "OF MONSTERS AND MEN",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-sofia-isella",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-sofia-isella",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "SOFIA ISELLA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-two-door-cinema-club",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "TWO DOOR CINEMA CLUB",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-vetusta-morla",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "VETUSTA MORLA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-viva-suecia",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-viva-suecia",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "VIVA SUECIA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-1111",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-1111",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "1111",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-alcala-norte",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ALCALÁ NORTE",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-antony-szmierek",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ANTONY SZMIEREK",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-ari-abdul",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-ari-abdul",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "ARI ABDUL",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-barry-b",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "BARRY B",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-club-romantico-dngdngdng-b2b-florentino",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "CLUB ROMÁNTICO: DNGDNGDNG b2b FLORENTINO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-dj-shadow-celebrates-30-years-of-endtroducing",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "DJ SHADOW CELEBRATES 30 YEARS OF ENDTRODUCING.....",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-fat-dog",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-fat-dog",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "FAT DOG",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-frost-children",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "FROST CHILDREN",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-genesis-owusu",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "GENESIS OWUSU",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-indabe",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-indabe",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "INDABE",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-keo",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-maria-escarmiento",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "KEO",
+          "artista": "MARÍA ESCARMIENTO",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-laaza",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LAAZA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-los-bitchos",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LOS BITCHOS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-mala-gestion",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "MALA GESTIÓN",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-martin",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-martin",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "MARTIN",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-merina-gris",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "MERINA GRIS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-mustbejohn",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "MUSTBEJOHN",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-nogen",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-nogen",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "NØGEN",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-oxis",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "OXIS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-paris-jackson",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "PARIS JACKSON",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-perfecto-miserable",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "PERFECTO MISERABLE",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-saint-levant",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SAINT LEVANT",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-sanguijuelas-del-guadiana",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SANGUIJUELAS DEL GUADIANA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-sexy-zebras",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SEXY ZEBRAS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-sofia-and-the-antoinettes",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SOFIA AND THE ANTOINETTES",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-sua",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SUA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "bilbao-bbk-live-2027-the-womack-sisters",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-the-womack-sisters",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "THE WOMACK SISTERS",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-toc",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-zeatikez",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "TOC",
+          "artista": "ZEATIKEZ",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-triangulo-de-amor-bizarro",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-jueves-boys-noize",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BOYS NOIZE",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-hiroko-yamamura",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HIROKO YAMAMURA",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-mike-servito",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MIKE SERVITO",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-olof-dreijer",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OLOF DREIJER",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-gela",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GELA",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-waterworks-presents-toshiki-ohta",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "WATERWORKS PRESENTS: TOSHIKI OHTA",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-rosie-ama",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ROSIE AMA",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-babyschon",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BABYSCHÖN",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-ok-williams",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OK WILLIAMS",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-plo-man",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PLO MAN",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-jueves-six-sex",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIX SEX",
+          "escenario": "GORRIA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-teddy-swims",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TEDDY SWIMS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-alt-j",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "alt-J",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-armin-van-buuren",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ARMIN VAN BUUREN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-two-door-cinema-club",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TWO DOOR CINEMA CLUB",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-vetusta-morla",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VETUSTA MORLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-antony-szmierek",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ANTONY SZMIEREK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-dj-shadow-celebrating-30-years-of-endtroducing",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ SHADOW CELEBRATING 30 YEARS OF ENDTRODUCING.....",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-genesis-owusu",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GENESIS OWUSU",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-keo",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KEO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-laaza",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LAAZA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-los-bitchos",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS BITCHOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-mike-d-5d",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MIKE D 5D",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-oxis",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OXIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-sua",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SUA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-sukena",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SUKENA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-triangulo-de-amor-bizarro",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "TRIÁNGULO DE AMOR BIZARRO",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-violet-grohl",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-viernes-angel-molina",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ANGEL MOLINA",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-dj-maria",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ MARIA",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-lucient-b2b-baldman",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUCIENT B2B BALDMAN",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-elena-barker-curates-beltranz",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELENA BARKER CURATES: BELTRANZ",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-katatonic-silentio",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KATATONIC SILENTIO",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-tom-parada",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TOM PARADA",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-elena-barker",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELENA BARKER",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-ccl",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CCL",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-viernes-club-romantico-dngdngdng-b2b-florentino",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CLUB ROMÁNTICO: DNGDNGDNG b2b FLORENTINO",
+          "escenario": "GORRIA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-pixies",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PIXIES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-the-war-on-drugs",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE WAR ON DRUGS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-amelie-lens-presents-aura",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AMELIE LENS PRESENTS AURA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-of-monsters-and-men",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OF MONSTERS AND MEN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-alcala-norte",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALCALÁ NORTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-barry-b",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BARRY B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-frost-children",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FROST CHILDREN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-mala-gestion",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALA GESTIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-merina-gris",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MERINA GRIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-mustbejohn",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MUSTBEJOHN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-paris-jackson",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PARIS JACKSON",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-perfecto-miserable",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PERFECTO MISERABLE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-saint-levant",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SAINT LEVANT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-sanguijuelas-del-guadiana",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SANGUIJUELAS DEL GUADIANA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-sexy-zebras",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEXY ZEBRAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-sofia-and-the-antoinettes",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOFIA AND THE ANTOINETTES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-toc",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TOC",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-violet-grohl",
+          "dia": "sabado",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "VIOLET GROHL",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "bilbao-bbk-live-2027-zeatikez",
-          "dia": "cartel",
+          "id": "bilbao-bbk-live-2027-sabado-nicola-cruz",
+          "dia": "sabado",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ZEATIKEZ",
-          "escenario": "ESCENARIO POR CONFIRMAR"
+          "artista": "NICOLA CRUZ",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-nicolas-lutz",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NICOLAS LUTZ",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-unai-trotti",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "UNAI TROTTI",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-rachael",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RACHAEL",
+          "escenario": "BASOA"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-ma-sha",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MA SHA",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-ludmila-di-pasquale",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUDMILA DI PASQUALE",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-franziska-berns",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FRANZISKA BERNS",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-x-ivy",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "X&IVY",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-julya-karma",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JULYA KARMA",
+          "escenario": "LASAI"
+        },
+        {
+          "id": "bilbao-bbk-live-2027-sabado-pogo-debasement-pogo-djs",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "POGO: DEBASEMENT+ POGO DJS",
+          "escenario": "GORRIA"
         }
       ],
-      "revision": "40ea8ae6be53e25133858ccdd5589256c8e9626c"
+      "revision": "a37c9aeaab96e389c6c32cbf4faa5c58b435dac6"
     },
     {
       "festival": {
@@ -12438,8 +11865,8 @@
       "festival": {
         "id": "polar-sound-2027",
         "chatChannelID": "polar-sound-2027",
+        "legacyIDs": [],
         "name": "Polar Sound",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/polar_sound_logo.png",
         "year": 2027,
         "days": [
           {
@@ -12453,7 +11880,11 @@
         "forcedShiftByDay": {
           "cartel": "noche"
         },
-        "favoriteIDAliases": {},
+        "favoriteIDAliases": {
+          "polar-sound-2027-viva-suecia": "polar-sound-2027-cartel-viva-suecia",
+          "polar-sound-2027-marlena": "polar-sound-2027-cartel-marlena",
+          "polar-sound-2027-puno-dragon": "polar-sound-2027-cartel-puno-dragon"
+        },
         "menuOptions": [
           {
             "title": "Web Oficial",
@@ -12473,14 +11904,23 @@
         ],
         "eventsFile": "polar-sound-2027-events",
         "stageColorsFile": "polar-sound-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/polar-sound-2027.webp"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/polar_sound_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/polar-sound-2027.webp?v=20261210"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
       },
       "events": [
         {
-          "id": "polar-sound-2027-viva-suecia",
+          "id": "polar-sound-2027-cartel-melendi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MELENDI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polar-sound-2027-cartel-viva-suecia",
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
@@ -12488,7 +11928,15 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "polar-sound-2027-marlena",
+          "id": "polar-sound-2027-cartel-la-la-love-you",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA LA LOVE YOU",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polar-sound-2027-cartel-marlena",
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
@@ -12496,15 +11944,23 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "polar-sound-2027-puno-dragon",
+          "id": "polar-sound-2027-cartel-puno-dragon",
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "PUÑO DRAGÓN",
           "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polar-sound-2027-cartel-hinds",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HINDS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "6e75283a2daf686620a867da0d81ae394e17b658"
+      "revision": "d8e7504142ecc7accc89e867085b4b1bcc2d5cbf"
     },
     {
       "festival": {
@@ -14336,6 +13792,1798 @@
         }
       ],
       "revision": "ea3907b1e5384e73ac29c6e1043c6f5852371659"
+    },
+    {
+      "festival": {
+        "id": "z-live-2027",
+        "chatChannelID": "z-live-2027",
+        "legacyIDs": [],
+        "name": "Z! Live",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-06-17"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://zliverock.com",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://my.weezevent.com/z-live-2027",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+IFEZA%2C+Zamora",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "z-live-2027-events",
+        "stageColorsFile": "z-live-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/z_live_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/z-live-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#9FC3D6",
+        "Z! PRO": "#C8102E"
+      },
+      "events": [
+        {
+          "id": "z-live-2027-cartel-amon-amarth",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AMON AMARTH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-edguy",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EDGUY (FAREWELL)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-stratovarius",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "STRATOVARIUS (BEST OF SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-symphony-x",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SYMPHONY X",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-battle-beast",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BATTLE BEAST",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-korpiklaani",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KORPIKLAANI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-nestor",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NESTOR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-primordial",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PRIMORDIAL (TO THE NAMELESS DEAD SPECIAL SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-the-night-flight-orchestra",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE NIGHT FLIGHT ORCHESTRA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-conception",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CONCEPTION",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-virgin-steele",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIRGIN STEELE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-gama-bomb",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GAMA BOMB",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-trollfest",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TROLLFEST",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-bloodhunter",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BLOODHUNTER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-k-s",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KØS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-daeria",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DAERIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-vendetta-fm",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VENDETTA FM",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "z-live-2027-cartel-almost-dead",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALMOST DEAD",
+          "escenario": "Z! PRO"
+        },
+        {
+          "id": "z-live-2027-cartel-lecks-inc",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LECKS INC",
+          "escenario": "Z! PRO"
+        }
+      ],
+      "revision": "542cf27bbdd03090a83c26c28b567490e71a5940"
+    },
+    {
+      "festival": {
+        "id": "canela-party-2027",
+        "chatChannelID": "canela-party-2027",
+        "legacyIDs": [],
+        "name": "Canela Party",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-26"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://canelaparty.com",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.ingresse.com/canela-party-2027-20o-aniversario/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+Torremolinos%2C+M%C3%A1laga",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "canela-party-2027-events",
+        "stageColorsFile": "canela-party-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/canela_party_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/canela-party-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E8436A"
+      },
+      "events": [
+        {
+          "id": "canela-party-2027-cartel-agriculture",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AGRICULTURE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-alcala-norte",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALCALÁ NORTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-citizen",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CITIZEN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-ditz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DITZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-gurriers",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GURRIERS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-hofe",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HOFE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-maria-arnal",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARIA ARNAL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-mrs-magician",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MRS. MAGICIAN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-mujeres",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MUJERES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-nothing",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NOTHING",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-paco-te-quiero",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PACO TE QUIERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-perfecto-miserable",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PERFECTO MISERABLE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-los-punsetes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS PUNSETES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-the-rapture",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE RAPTURE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-ratboys",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RATBOYS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-rodrigo-cuevas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RODRIGO CUEVAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-rolling-blackouts-c-f",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ROLLING BLACKOUTS C.F.",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-slow-pulp",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SLOW PULP",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-swapmeet",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SWAPMEET",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-tigers-jaw",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TIGERS JAW",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "canela-party-2027-cartel-triangulo-de-amor-bizarro",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TRIÁNGULO DE AMOR BIZARRO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "d5bb5f5b9c72f41cd8674b2a0fcf6343b23afa27"
+    },
+    {
+      "festival": {
+        "id": "sound-isidro-2027",
+        "chatChannelID": "sound-isidro-2027",
+        "legacyIDs": [],
+        "name": "Sound Isidro",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-04-01"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://soundisidro.es",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://dice.fm/promoters/sound-isidro-72w8b",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Madrid",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "sound-isidro-2027-events",
+        "stageColorsFile": "sound-isidro-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/sound_isidro_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sound-isidro-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#D9534F"
+      },
+      "events": [
+        {
+          "id": "sound-isidro-2027-cartel-la-126",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La 126",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-adios-adios",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Adios Adios",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-alice-wonder",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Alice Wonder",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-amposta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Amposta",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-aurora-roja",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Aurora Roja",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-b1n0",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "b1n0",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-baf",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BAF",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-banin",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Banin",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-belako",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Belako",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-belarte",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Belarte",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-boy-harsher",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Boy Harsher",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-brainstory",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Brainstory",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-c-eme",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "C.Eme",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-calequi-y-las-panteras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Calequi y las Panteras",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-camellos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Camellos",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-candela-gomez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Candela Gómez",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-carmen-aciar",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Carmen Aciar",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-carmen-lillo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Carmen Lillo",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-catenaccio",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Catenaccio",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-charnego",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Charnego",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-chicha-libre",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Chicha Libre",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-chirie-vegas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Chirie Vegas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-construimos-escaleras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Construimos Escaleras",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-deaf-devils",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Deaf Devils",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-delameca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DELAMECA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-diegales",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Diegales",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-el-diablo-de-shanghai",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "el diablo de shanghai",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-dinosaur-pile-up",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Dinosaur Pile-Up",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-dupla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Dupla",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-la-gloria",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La Gloria",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-fatoumata-diawara",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Fatoumata Diawara",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-go-cactus",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Go Cactus",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-the-grogans",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "The Grogans",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-guillamino",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Guillamino",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-guillem-gisbert",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Guillem Gisbert",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-ian-iris",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Ian Iris",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-el-inquilino-comunista",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "El Inquilino Comunista",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-irenegarry",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Irenegarry",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-jack-savoretti",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Jack Savoretti",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-javier-diez-ena-irene-saenz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Javier Díez-Ena & Irene Sáenz",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-jay-jay-johanson",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Jay-Jay Johanson",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-joan-as-police-woman",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Joan As Police Woman",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-jordi-ganchitos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Jordi Ganchitos",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-kercho",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Kercho",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-kid-mount",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Kid Mount",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-lara-taylor",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Lara Taylor",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-los-latigos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Los Látigos",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-lil-mess",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Lil Mess",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-luiza",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUIZA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-lusillon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUSILLON",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-lluki-valverde-i-els-ambaixadors-de-la-bona-onda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Lluki Valverde i els Ambaixadors de la Bona Onda",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-marta-sango",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Marta Sango",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-maruja-limon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Maruja Limón",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-maximiliano-calvo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Maximiliano Calvo",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-mazu",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAZU",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-micah-p-hinson",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Micah P. Hinson",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-mugre",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MUGRE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-paco-te-quiero",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Paco te quiero",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-palo-domado",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Palo Domado",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-pastor",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Pastor",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-pipiolas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Pipiolas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-pit-beef",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PIT BEEF",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-los-punsetes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Los Punsetes",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-qrclan",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "QRCLAN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-quivers",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Quivers",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-la-rate-timide",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La Rate Timide",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-rebeliom-do-inframundo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Rebeliom do Inframundo",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-remei-de-ca-la-fresca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Remei de Ca la Fresca",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-ruth",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RUTH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-seasunday",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Seasunday",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-sistema-nervioso",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Sistema Nervioso",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-skanderani",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Skanderani",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-socunbohemio",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Socunbohemio",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-tania-pereira",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Tania Pereira",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-tecnicas-y-procedimientos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Técnicas y Procedimientos",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-toc",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TOC",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-tristicis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Tristicis",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-todo-bien-todo-mal",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Todo bien todo mal",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-tremendo-griffi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Tremendo & Griffi",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-usted",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Usted",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-vampi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Vampi",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-vacaciones-permanentes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Vacaciones Permanentes",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-venturi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Venturi",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-vic-mirallas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Vic Mirallas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sound-isidro-2027-cartel-yacare",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Yacaré",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "efa6ef41514ce3da74be58a54d75742907665e1d"
+    },
+    {
+      "festival": {
+        "id": "rio-verbena-fest-2027",
+        "chatChannelID": "rio-verbena-fest-2027",
+        "legacyIDs": [],
+        "name": "Río Verbena Fest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-20"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://rioverbena.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://rioverbena.com/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+Pontevedra",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "rio-verbena-fest-2027-events",
+        "stageColorsFile": "rio-verbena-fest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/rio_verbena_fest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/rio-verbena-fest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#2747D9"
+      },
+      "events": [
+        {
+          "id": "rio-verbena-fest-2027-cartel-leire-martinez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LEIRE MARTÍNEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rio-verbena-fest-2027-cartel-lori-meyers",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LORI MEYERS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rio-verbena-fest-2027-cartel-mamasuncion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAMASUNCIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rio-verbena-fest-2027-cartel-ojete-calor",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OJETE CALOR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rio-verbena-fest-2027-cartel-puno-dragon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PUÑO DRAGÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rio-verbena-fest-2027-cartel-sexy-zebras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEXY ZEBRAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rio-verbena-fest-2027-cartel-the-rapants",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE RAPANTS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "444a465854360f3fb41ac2e827d553bc0bbcd498"
+    },
+    {
+      "festival": {
+        "id": "santander-music-2027",
+        "chatChannelID": "santander-music-2027",
+        "legacyIDs": [],
+        "name": "Santander Music",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-06"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://santandermusic.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://santandermusic.es/entradas",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Campa+de+la+Magdalena%2C+Santander",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "santander-music-2027-events",
+        "stageColorsFile": "santander-music-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/santander_music_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/santander-music-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#C0392B"
+      },
+      "events": [
+        {
+          "id": "santander-music-2027-cartel-vetusta-morla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VETUSTA MORLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-viva-suecia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIVA SUECIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-mala-gestion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALA GESTIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-carino",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARIÑO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "682313babd5f1c39c9f32410329f7b847813fb89"
+    },
+    {
+      "festival": {
+        "id": "ebrovision-2027",
+        "chatChannelID": "ebrovision-2027",
+        "legacyIDs": [],
+        "name": "Ebrovision",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-09-02"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://ebrovision.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://shop.paylogic.com/94ddd353060948d2b0531638e835f201",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Festival+Ebrovision",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "ebrovision-2027-events",
+        "stageColorsFile": "ebrovision-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/ebrovision_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/ebrovision-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E07A52"
+      },
+      "events": [
+        {
+          "id": "ebrovision-2027-cartel-barry-b",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Barry B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-la-moda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La M.O.D.A.",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-rolling-blackouts-c-f",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Rolling Blackouts C.F.",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-sidonie",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Sidonie",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-adult-dvd",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Adult DVD",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-aiko-el-grupo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Aiko El Grupo",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-angel-stanich",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Ángel Stanich",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-anni-b-sweet",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Anni B Sweet",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-carlangas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Carlangas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-cora-yako",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Cora Yako",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-gara-duran",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Gara Durán",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-las-robertas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Las Robertas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-opus-kink",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Opus Kink",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-parquesvr",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Parquesvr",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-victorias",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Victorias",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-amor-liquido",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Amor Líquido",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-construimos-escaleras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Construimos Escaleras",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-gazella",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Gazella",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-hostia-pedagogica",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Hostia Pedagógica",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-menta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Menta",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-nadie-patin",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Nadie Patín",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-nepal-nepal",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Nepal Nepal",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-perfecto-miserable",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Perfecto Miserable",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ebrovision-2027-cartel-poster-boy",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Poster Boy",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "460d6554098a7f46e98b300bf3c8ad2b36fcd26d"
+    },
+    {
+      "festival": {
+        "id": "gigante-festival-2027",
+        "chatChannelID": "gigante-festival-2027",
+        "legacyIDs": [],
+        "name": "Gigante Festival",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-26"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://festivalgigante.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://festivalgigante.com/preventa-gigante-2027/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Paseo+del+Ocio+de+Guadalajara",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "gigante-festival-2027-events",
+        "stageColorsFile": "gigante-festival-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/gigante_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/gigante-festival-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#F2C14E"
+      },
+      "events": [
+        {
+          "id": "gigante-festival-2027-cartel-siloe",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SILOÉ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-malmo-040",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALMÖ 040",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-fuzz-by-dj-nano",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FUZZ by DJ NANO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-la-bien-querida",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA BIEN QUERIDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-la-habitacion-roja",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA HABITACIÓN ROJA [30 ANIVERSARIO]",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-rata",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RATA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-shego",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHEGO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-embusteros",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EMBUSTEROS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-sobrezero",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOBREZERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-el-nino-de-la-hipoteca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL NIÑO DE LA HIPOTECA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-doplers",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DOPLERS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-las-petunias",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LAS PETUNIAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-victorias",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VICTORIAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-cristina-len",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CRISTINA LEN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-emilia-pardo-y-bazan",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EMILIA, PARDO Y BAZÁN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-tenda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TENDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-sao",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SAO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-las-dianas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LAS DIANAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-the-crab-apples",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE CRAB APPLES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-hayara",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HAYARA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gigante-festival-2027-cartel-we-are-not-djs",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "WE ARE NOT DJS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "6947782fa522b866074a5e425f6263b471e15ffb"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
