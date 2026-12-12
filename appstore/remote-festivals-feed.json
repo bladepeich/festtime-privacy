@@ -51,7 +51,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+de+Eventos+REMO%2C+Molina+de+Segura&ll=38.065007%2C-1.215665",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+de+Eventos+REMO%2C+Molina+de+Segura&ll=38.066900%2C-1.213700",
             "systemImage": "location"
           }
         ],
@@ -211,7 +211,7 @@
           "escenario": "Escenario Estrella de Levante"
         }
       ],
-      "revision": "687c61c91a652ae488236e3017a3056d791d20bf"
+      "revision": "b53b5e02d18cc0b17f8c6b8dfd8404622b1d664b"
     },
     {
       "festival": {
@@ -252,7 +252,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Xard%C3%ADns+do+Pazo+de+Feiras+e+Congresos%2C+Lugo&ll=43.003128%2C-7.568669",
+            "url": "https://www.google.com/maps/search/?api=1&query=Pazo+de+Feiras+e+Congresos%2C+Lugo&ll=43.002500%2C-7.567500",
             "systemImage": "location"
           }
         ],
@@ -417,7 +417,7 @@
           "escenario": "Escenario Cutty Sark"
         }
       ],
-      "revision": "52cbd3a8b385ee6b46652bd5f9119ec2bdbab4d6"
+      "revision": "ca9e27104a7e48727b1e1f0332843e1984c4154b"
     },
     {
       "festival": {
@@ -457,7 +457,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Aut%C3%B3dromo+Hermanos+Rodr%C3%ADguez%2C+Ciudad+de+M%C3%A9xico&ll=19.404000%2C-99.089000",
+            "url": "https://www.google.com/maps/search/?api=1&query=Aut%C3%B3dromo+Hermanos+Rodr%C3%ADguez%2C+Ciudad+de+M%C3%A9xico&ll=19.403990%2C-99.089430",
             "systemImage": "location"
           }
         ],
@@ -1138,7 +1138,7 @@
           "escenario": "ESCENARIO DEMBOW VICKY'S"
         }
       ],
-      "revision": "a87c5031dbaefa4714c84fb17df5ca6b817d3439"
+      "revision": "9c81f0d9581d3ed8d7f60d1e8b0dae631675195a"
     },
     {
       "festival": {
@@ -1178,7 +1178,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Iberdrola+Music%2C+Villaverde+%28Madrid%29&ll=40.329089%2C-3.712426",
+            "url": "https://www.google.com/maps/search/?api=1&query=Iberdrola+Music%2C+Madrid&ll=40.329485%2C-3.711871",
             "systemImage": "location"
           }
         ],
@@ -1382,7 +1382,7 @@
           "escenario": ""
         }
       ],
-      "revision": "b98b5f4066682568ca3e0f5757725103ee13d482"
+      "revision": "ff1ac3c7456848f4641fedd84d532cc557e35f73"
     },
     {
       "festival": {
@@ -1436,7 +1436,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial%2C+Almer%C3%ADa&ll=36.836891%2C-2.430444",
+            "url": "https://www.google.com/maps/search/?api=1&query=Cooltural+Fest%2C+Almer%C3%ADa&ll=36.836017%2C-2.430711",
             "systemImage": "location"
           },
           {
@@ -2098,7 +2098,7 @@
           "escenario": "Faluca Almariya"
         }
       ],
-      "revision": "d15d27c348754fdf1401d8406d452d3545a8a332"
+      "revision": "43e935e979020fce960591bc7ff25eb48aed3850"
     },
     {
       "festival": {
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Ping%C3%BCinos+Arena+%28Antigua+H%C3%ADpica%29%2C+Valladolid&ll=41.595744%2C-4.755600",
+            "url": "https://www.google.com/maps/search/?api=1&query=Ping%C3%BCinos+Arena%2C+Valladolid&ll=41.595229%2C-4.755069",
             "systemImage": "location"
           },
           {
@@ -2277,7 +2277,7 @@
           "escenario": ""
         }
       ],
-      "revision": "a62dfabccab638b40b55a7b57f671ec7e022944a"
+      "revision": "acf89eb9187763fa3874a709d2916466a1801c1d"
     },
     {
       "festival": {
@@ -2320,7 +2320,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Festival+de+la+Luz%2C+Boimorto&ll=43.031055%2C-8.142875",
+            "url": "https://www.google.com/maps/search/?api=1&query=Festival+de+la+Luz%2C+Boimorto&ll=43.030834%2C-8.142618",
             "systemImage": "location"
           }
         ],
@@ -2842,7 +2842,7 @@
           "escenario": "Escenario Conciertos do Xacobeo"
         }
       ],
-      "revision": "b4a2c9dab5b678a1633a3a7ba115cdb5b563aa05"
+      "revision": "b844080b1acd739cd510174dc40bc3dd5df50d98"
     },
     {
       "festival": {
@@ -2883,7 +2883,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Cortijo+del+Conde%2C+Granada&ll=37.200499%2C-3.656019",
+            "url": "https://www.google.com/maps/search/?api=1&query=Granada+Sound%2C+Granada&ll=37.199989%2C-3.654749",
             "systemImage": "location"
           }
         ],
@@ -3089,7 +3089,7 @@
           "escenario": "La Placeta by Cacique"
         }
       ],
-      "revision": "ed2fe87a32927238560ea0446fe9bfda7e7474f2"
+      "revision": "ef1d521725cdb0d58530f55311aa5b63c9c794ae"
     },
     {
       "festival": {
@@ -3129,7 +3129,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Complejo+Deportivo+Cantarranas+%28UCM%29%2C+Madrid&ll=40.444335%2C-3.729916",
+            "url": "https://www.google.com/maps/search/?api=1&query=Campo+de+Rugby+Cantarranas%2C+Madrid&ll=40.444363%2C-3.729829",
             "systemImage": "location"
           }
         ],
@@ -3447,7 +3447,7 @@
           "escenario": "Escenario Bosque"
         }
       ],
-      "revision": "eedc69559d6aa42bc54641f113a310dc8e1dd5a8"
+      "revision": "6d353f36538d1350782afe4ff96e4da04a1d1770"
     },
     {
       "festival": {
@@ -3481,7 +3481,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Centro+Andaluz+de+Arte+Contempor%C3%A1neo+%28Monasterio+de+la+Cartuja%29%2C+Sevilla&ll=37.398069%2C-6.007729",
+            "url": "https://www.google.com/maps/search/?api=1&query=Centro+Andaluz+de+Arte+Contempor%C3%A1neo%2C+Sevilla&ll=37.398565%2C-6.007904",
             "systemImage": "location"
           }
         ],
@@ -3566,7 +3566,7 @@
           "escenario": "Escenario Endesa"
         }
       ],
-      "revision": "c777d627332db8fc87798b4c902d5bedb5a3b580"
+      "revision": "31ae028925e23f021acd5e1e359662659bde4957"
     },
     {
       "festival": {
@@ -3607,7 +3607,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Huerta+del+Obispo+%28Palacio+Arzobispal%29%2C+Alcal%C3%A1+de+Henares&ll=40.482261%2C-3.371500",
+            "url": "https://www.google.com/maps/search/?api=1&query=Huerta+del+Obispo%2C+Alcal%C3%A1+de+Henares&ll=40.482110%2C-3.372220",
             "systemImage": "location"
           }
         ],
@@ -3715,7 +3715,7 @@
           "escenario": "Escenario Principal"
         }
       ],
-      "revision": "621d022cb96db66671b21abdd42d11ebe6113c8c"
+      "revision": "5095d73f77f2ef80b10a5362434745621cedf3e1"
     },
     {
       "festival": {
@@ -3756,7 +3756,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Expo%2C+Zaragoza&ll=41.668572%2C-0.902611",
+            "url": "https://www.google.com/maps/search/?api=1&query=Vive+Latino+Zaragoza&ll=41.668900%2C-0.901325",
             "systemImage": "location"
           }
         ],
@@ -4034,7 +4034,7 @@
           "escenario": "Escena VL"
         }
       ],
-      "revision": "e8967e91020e1bb14e95564514a0ff8a040c62a4"
+      "revision": "67b660636ddea067ae768cebcc44a1e4e240d8bf"
     },
     {
       "festival": {
@@ -4070,7 +4070,7 @@
         "menuOptions": [
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Parc+del+F%C3%B2rum%2C+Barcelona&ll=41.410111%2C2.220417",
+            "url": "https://www.google.com/maps/search/?api=1&query=Parc+del+F%C3%B2rum&ll=41.410111%2C2.220417",
             "systemImage": "location"
           }
         ],
@@ -4429,7 +4429,7 @@
           "escenario": "RA●B x Jägermusic"
         }
       ],
-      "revision": "bd63b19af875dd2a2e5f9070ede909aca6ee05ff"
+      "revision": "f74fa46823db659dc6184b945d65701a220d11d9"
     },
     {
       "festival": {
@@ -4458,7 +4458,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+La+Cartuja%2C+Sevilla&ll=37.417235%2C-6.004613",
+            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+La+Cartuja+de+Sevilla&ll=37.417235%2C-6.004613",
             "systemImage": "location"
           }
         ],
@@ -4824,7 +4824,7 @@
           "escenario": "Escenario I Love Breakbeat"
         }
       ],
-      "revision": "ab046a7429a95a0c748068c2f374e71b94cbad3e"
+      "revision": "344371c09b64e3b2f93d3f9e074d9177c8dd0e4b"
     },
     {
       "festival": {
@@ -4865,7 +4865,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Ontime+Butarque%2C+Legan%C3%A9s&ll=40.340562%2C-3.760643",
+            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Municipal+de+Butarque%2C+Legan%C3%A9s&ll=40.340562%2C-3.760643",
             "systemImage": "location"
           }
         ],
@@ -5104,7 +5104,7 @@
           "escenario": "Escenario Salvaje"
         }
       ],
-      "revision": "2d847249a3f9dbbf5a09024a08eed4c2f0a61ab3"
+      "revision": "e723557be1a334fc583332e24df6ad73ca182029"
     },
     {
       "festival": {
@@ -5145,7 +5145,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Polideportivo+de+Arucas+%28Barreto%29%2C+Arucas&ll=28.112566%2C-15.520010",
+            "url": "https://www.google.com/maps/search/?api=1&query=Polideportivo+de+Arucas%2C+Lugar+Barreto%2C+Arucas&ll=28.112501%2C-15.519724",
             "systemImage": "location"
           }
         ],
@@ -5294,7 +5294,7 @@
           "escenario": "Escenario Ron Aldea"
         }
       ],
-      "revision": "803e0d152fac3064e456fc21d686a7d28e04c64d"
+      "revision": "5e6aa3b34a0262cbb89cfa70d3d0e70133f5255a"
     },
     {
       "festival": {
@@ -5335,7 +5335,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Venice+Bay%2C+Cala+de+Bou+%28Sant+Josep%29&ll=38.971281%2C1.283402",
+            "url": "https://www.google.com/maps/search/?api=1&query=Venice+Bay%2C+Cala+de+Bou%2C+Ibiza&ll=38.971281%2C1.283402",
             "systemImage": "location"
           }
         ],
@@ -5453,7 +5453,7 @@
           "escenario": "Escenario Venice Bay"
         }
       ],
-      "revision": "bb7086b3d937f24fb1bfa5de81410c17095fef2b"
+      "revision": "745f3fd6af5ab99ec983696e3da8b79331cc745b"
     },
     {
       "festival": {
@@ -5494,7 +5494,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Parking+de+la+UMH%2C+Elche&ll=38.273800%2C-0.691000",
+            "url": "https://www.google.com/maps/search/?api=1&query=Oasis+Elche+Music+Fest&ll=38.273668%2C-0.691303",
             "systemImage": "location"
           }
         ],
@@ -5651,7 +5651,7 @@
           "escenario": "Escenario Estrella de Levante"
         }
       ],
-      "revision": "f082bddcf101a93021301999161671bcc0e4571d"
+      "revision": "c8adf386da79c74ffa15458b30e98b3fa19863a3"
     },
     {
       "festival": {
@@ -5692,7 +5692,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=FEVAL+-+Instituci%C3%B3n+Ferial+de+Extremadura%2C+Don+Benito&ll=38.957457%2C-5.876695",
+            "url": "https://www.google.com/maps/search/?api=1&query=FEVAL+Instituci%C3%B3n+Ferial+de+Extremadura%2C+Don+Benito&ll=38.957457%2C-5.876695",
             "systemImage": "location"
           }
         ],
@@ -5842,7 +5842,7 @@
           "escenario": "Escenario Interior"
         }
       ],
-      "revision": "699f3e33322575bb5e5b35bc005128bd4abca79d"
+      "revision": "0dd817a2853bdc6977ad0da3ab808d10b4de7809"
     },
     {
       "festival": {
@@ -5890,7 +5890,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Salas+de+Bilbao+%28Kafe+Antzokia+y+otras%29&ll=43.263768%2C-2.927808",
+            "url": "https://www.google.com/maps/search/?api=1&query=Kafe+Antzokia%2C+Bilbao&ll=43.263768%2C-2.927808",
             "systemImage": "location"
           }
         ],
@@ -6553,7 +6553,7 @@
           "escenario": "OMODA 1"
         }
       ],
-      "revision": "afdc3ea644edbb98486ea3934455b4455a2da5d0"
+      "revision": "e49520b43cc3212ebc07cf87d137655a54432393"
     },
     {
       "festival": {
@@ -6900,7 +6900,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+%28C%C3%A1ceres+Forum%29%2C+C%C3%A1ceres&ll=39.440827%2C-6.374209",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+C%C3%A1ceres&ll=39.440827%2C-6.374209",
             "systemImage": "location"
           }
         ],
@@ -7200,7 +7200,7 @@
           "escenario": "Escenario Principal"
         }
       ],
-      "revision": "71bdb86512a726d2255bb20897c3a85ca6535152"
+      "revision": "fbd130b285370f1194d3cc1a364750ff7b3bb885"
     },
     {
       "festival": {
@@ -7247,7 +7247,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Mendizabala%2C+Vitoria-Gasteiz&ll=42.835241%2C-2.683440",
+            "url": "https://www.google.com/maps/search/?api=1&query=Azkena+Rock+Festival%2C+Vitoria-Gasteiz&ll=42.834769%2C-2.685205",
             "systemImage": "location"
           }
         ],
@@ -7726,7 +7726,7 @@
           "escenario": "STRAWHOUSE"
         }
       ],
-      "revision": "7886e623d14475c52c1dd06702092dcf30baf2f0"
+      "revision": "a22235e6d8e55c2be5c0aae6212789d045a00fcd"
     },
     {
       "festival": {
@@ -7761,7 +7761,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+de+Celeiro+%28Campo+de+F%C3%BAtbol%29%2C+Viveiro&ll=43.676186%2C-7.591335",
+            "url": "https://www.google.com/maps/search/?api=1&query=Resurrection+Fest%2C+Viveiro&ll=43.676134%2C-7.591157",
             "systemImage": "location"
           }
         ],
@@ -8350,7 +8350,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "de0b4d444b048342dd046c1de974aa4a5d2cac5e"
+      "revision": "5b1135ad9f6a2e5bdcb5173290bc2ae91d097de7"
     },
     {
       "festival": {
@@ -8385,7 +8385,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+de+Festivales%2C+Benic%C3%A0ssim&ll=40.048483%2C0.048437",
+            "url": "https://www.google.com/maps/search/?api=1&query=SanSan+Festival%2C+Benic%C3%A0ssim&ll=40.048483%2C0.048437",
             "systemImage": "location"
           }
         ],
@@ -8814,7 +8814,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "b22835edda85bf5b1af52afa6722659dd5ddc793"
+      "revision": "73931afcfccdd24859c3aeadb864e03f3649282e"
     },
     {
       "festival": {
@@ -8908,7 +8908,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Kobetamendi%2C+Bilbao&ll=43.258800%2C-2.962800",
+            "url": "https://www.google.com/maps/search/?api=1&query=Bilbao+BBK+Live%2C+Kobetamendi&ll=43.257489%2C-2.963034",
             "systemImage": "location"
           }
         ],
@@ -9557,7 +9557,7 @@
           "escenario": "GORRIA"
         }
       ],
-      "revision": "639bf0d6b95cce076dbda74f975291f0f6fb1b26"
+      "revision": "9ebc465d5fef5859eb93081816c6af623f1d984a"
     },
     {
       "festival": {
@@ -9610,7 +9610,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Iberdrola+Music%2C+Villaverde+%28Madrid%29&ll=40.329089%2C-3.712426",
+            "url": "https://www.google.com/maps/search/?api=1&query=Iberdrola+Music%2C+Madrid&ll=40.329485%2C-3.711871",
             "systemImage": "location"
           }
         ],
@@ -10191,7 +10191,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "9eda8f8572bcdcb210359b88b9c68985426aee65"
+      "revision": "0b28ae65c91bdc351720d299fc4aebcc8984e9a5"
     },
     {
       "festival": {
@@ -10226,7 +10226,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial%2C+Aranda+de+Duero&ll=41.670879%2C-3.701010",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+El+Pic%C3%B3n%2C+Aranda+de+Duero&ll=41.670784%2C-3.701100",
             "systemImage": "location"
           }
         ],
@@ -11311,7 +11311,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "a7f4d13949860648da1e3def5e5b50a9d10eab26"
+      "revision": "03490513fb727ac72b641c9cfa7514207faf746c"
     },
     {
       "festival": {
@@ -11358,7 +11358,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Masia+d%27en+Cabanyes%2C+Vilanova+i+la+Geltr%C3%BA&ll=41.238936%2C1.716429",
+            "url": "https://www.google.com/maps/search/?api=1&query=Masia+d%27en+Cabanyes%2C+Vilanova+i+la+Geltr%C3%BA&ll=41.240649%2C1.715363",
             "systemImage": "location"
           }
         ],
@@ -11731,7 +11731,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "d65bb390875bc7e8e5f6440c0f7252ae16ba2181"
+      "revision": "e2c36b62c3bc955a4070aef2dd6d2b11d9d60fa2"
     },
     {
       "festival": {
@@ -11766,7 +11766,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial%2C+Linares&ll=38.102993%2C-3.632021",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+Linares&ll=38.103115%2C-3.632195",
             "systemImage": "location"
           }
         ],
@@ -11859,7 +11859,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "339e3f18b36bc4a99df15f2210fc61291a90305e"
+      "revision": "86779603ac455699ef50f7e9aecf446cf1165768"
     },
     {
       "festival": {
@@ -11898,7 +11898,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Explanada+del+parking+de+Baqueira+1500%2C+Naut+Aran&ll=42.699500%2C0.933000",
+            "url": "https://www.google.com/maps/search/?api=1&query=Polar+Sound+Occident%2C+Baqueira&ll=42.699713%2C0.928480",
             "systemImage": "location"
           }
         ],
@@ -11960,7 +11960,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "75e99cd1dbe2a05a8f9f12972eb8af2db6f14bd9"
+      "revision": "a3d01550c746e1f3e65b2cddd74d23fdfa46c2e4"
     },
     {
       "festival": {
@@ -11995,7 +11995,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+de+Festivales%2C+Benic%C3%A0ssim&ll=40.048483%2C0.048437",
+            "url": "https://www.google.com/maps/search/?api=1&query=FIB+-+Festival+Internacional+Benic%C3%A0ssim&ll=40.048483%2C0.048437",
             "systemImage": "location"
           }
         ],
@@ -12136,7 +12136,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "5cc09716263eb565573649c20b9e6f136e981171"
+      "revision": "934a76d7b67e06848884d20a8c426b2995167fa5"
     },
     {
       "festival": {
@@ -12171,7 +12171,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial%2C+Albacete&ll=38.998443%2C-1.871439",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+Albacete&ll=38.997191%2C-1.870421",
             "systemImage": "location"
           }
         ],
@@ -12312,7 +12312,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "86e87f847244fdecbff0669db4eed1cb88cf61e3"
+      "revision": "26c1b5b1f07c28daa4c62d4245c40f02932adec0"
     },
     {
       "festival": {
@@ -12347,7 +12347,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Playa+del+Arenal%2C+Burriana&ll=39.869774%2C-0.061024",
+            "url": "https://www.google.com/maps/search/?api=1&query=Puerto+de+Burriana&ll=39.864253%2C-0.069191",
             "systemImage": "location"
           }
         ],
@@ -12464,7 +12464,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "b361edb1eb19da6bc84c3ed668f097b76d339129"
+      "revision": "378bb51442094f1bd7ce1f9d0f718610c7c48b09"
     },
     {
       "festival": {
@@ -12499,7 +12499,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Complejo+Polideportivo+Municipal%2C+Alc%C3%A1zar+de+San+Juan&ll=39.386500%2C-3.219500",
+            "url": "https://www.google.com/maps/search/?api=1&query=Complejo+Polideportivo+Municipal%2C+Alc%C3%A1zar+de+San+Juan&ll=39.387040%2C-3.221230",
             "systemImage": "location"
           }
         ],
@@ -12672,7 +12672,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "88573d7780206fd4cd1209f66fc96120fe7fe979"
+      "revision": "8f55cda8abfecfa085333c4102dde5fd0b0ceb90"
     },
     {
       "festival": {
@@ -12707,7 +12707,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Es+Bosq+%28antiguo+Aquapark%29%2C+Calvi%C3%A0&ll=39.504791%2C2.521107",
+            "url": "https://www.google.com/maps/search/?api=1&query=Es+Jard%C3%AD+Mallorca+Live&ll=39.504966%2C2.521046",
             "systemImage": "location"
           }
         ],
@@ -12872,7 +12872,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "7a686a925fb150fd83268e03fddf3c71b530488b"
+      "revision": "a09083f5118dc143ba1c04d238be589e69d36d76"
     },
     {
       "festival": {
@@ -12907,7 +12907,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Zona+Fun%2C+Zarat%C3%A1n&ll=41.660500%2C-4.779500",
+            "url": "https://www.google.com/maps/search/?api=1&query=Zona+Fun%2C+Zarat%C3%A1n&ll=41.660867%2C-4.778879",
             "systemImage": "location"
           }
         ],
@@ -13040,7 +13040,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "2a085e7edf26b5f6542d24ec27bff83391da8cae"
+      "revision": "0c70dcd05103b7a3181111813f1693be3572b9fb"
     },
     {
       "festival": {
@@ -13075,7 +13075,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Caja+M%C3%A1gica%2C+Madrid&ll=40.369500%2C-3.683800",
+            "url": "https://www.google.com/maps/search/?api=1&query=Caja+M%C3%A1gica%2C+Madrid&ll=40.368816%2C-3.684433",
             "systemImage": "location"
           }
         ],
@@ -13242,7 +13242,7 @@
           "escenario": "FASCINADO CLUB"
         }
       ],
-      "revision": "a2ed5faac1a97bd78cbc73796865fd8faf99309c"
+      "revision": "c33a1fe84b77575f1bdb4f16556e15e5f45eec75"
     },
     {
       "festival": {
@@ -13826,7 +13826,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+IFEZA%2C+Zamora&ll=41.519975%2C-5.715688",
+            "url": "https://www.google.com/maps/search/?api=1&query=Instituci%C3%B3n+Ferial+de+Zamora&ll=41.519975%2C-5.715688",
             "systemImage": "location"
           }
         ],
@@ -13993,7 +13993,7 @@
           "escenario": "Z! PRO"
         }
       ],
-      "revision": "705629691bb60888a605ea70c4edea481079b26b"
+      "revision": "ac7bbae86502b9c9b8f51f0bb93195caf74b6f2b"
     },
     {
       "festival": {
@@ -14028,7 +14028,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial%2C+Torremolinos&ll=36.618000%2C-4.508000",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+Torremolinos&ll=36.620455%2C-4.513514",
             "systemImage": "location"
           }
         ],
@@ -14210,7 +14210,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "560cfa2c9c6848b6fbb8c68c6c47d98c89c24172"
+      "revision": "1f00c1cac4bd2b29903f04adc3a56fbdb1d84b7d"
     },
     {
       "festival": {
@@ -14245,7 +14245,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Salas+de+Madrid&ll=40.416775%2C-3.703790",
+            "url": "https://www.google.com/maps/search/?api=1&query=Salas+de+Madrid",
             "systemImage": "location"
           }
         ],
@@ -14939,7 +14939,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "a396adfaeb5d2fc62c8af0e5ec4aeed186854b45"
+      "revision": "00585cc5229b2e29090b52966d86f7a3e18237e7"
     },
     {
       "festival": {
@@ -14974,7 +14974,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Feiral%2C+Pontevedra&ll=42.435957%2C-8.639619",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Feiral+de+Pontevedra&ll=42.435957%2C-8.639619",
             "systemImage": "location"
           }
         ],
@@ -15044,7 +15044,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "48eb49a6e412bb2ff99385c4a18f15af2ae93088"
+      "revision": "22c484c7d07331518d001e75e2ac4df69bbab21b"
     },
     {
       "festival": {
@@ -15160,7 +15160,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Municipal+de+Anduva%2C+Miranda+de+Ebro&ll=42.680813%2C-2.935398",
+            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Municipal+de+Anduva%2C+Miranda+de+Ebro&ll=42.680796%2C-2.935410",
             "systemImage": "location"
           }
         ],
@@ -15366,7 +15366,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "b51acfb64f7feeb36588f5fe40d0b7eed7c690d7"
+      "revision": "73629e9ecf2ccaf1b934189f340a594f2a4c942b"
     },
     {
       "festival": {
@@ -15401,7 +15401,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Paseo+del+Ocio%2C+Guadalajara&ll=40.620709%2C-3.163750",
+            "url": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Paseo+del+Ocio%2C+Guadalajara&ll=40.620702%2C-3.163640",
             "systemImage": "location"
           }
         ],
@@ -15583,7 +15583,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "78f7c973582229716d6323e834beddb277c34ed0"
+      "revision": "b2a5f630d33f1e93e45bbd1d54255ae801f9586b"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
