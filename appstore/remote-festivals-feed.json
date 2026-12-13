@@ -15584,6 +15584,511 @@
         }
       ],
       "revision": "b2a5f630d33f1e93e45bbd1d54255ae801f9586b"
+    },
+    {
+      "festival": {
+        "id": "polifonik-sound-2027",
+        "chatChannelID": "polifonik-sound-2027",
+        "legacyIDs": [],
+        "name": "Polifonik Sound",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-06-24"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://polifoniksound.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://polifoniksound.com/entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Polifonik+Sound%2C+Barbastro&ll=42.028015%2C0.13314",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "polifonik-sound-2027-events",
+        "stageColorsFile": "polifonik-sound-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/polifonik_sound_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/polifonik-sound-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#F2D59A",
+        "BODEGA LAUS": "#E36FA8",
+        "POLIFONIK KIDS": "#F29B6B"
+      },
+      "events": [
+        {
+          "id": "polifonik-sound-2027-cartel-viva-suecia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIVA SUECIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-la-moda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA M.O.D.A.",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-los-punsetes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS PUNSETES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-rata",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RATA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-spangled",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SPANGLED",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-long-island",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LONG ISLAND",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-innmir",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "INNMIR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-la-126",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA 126",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-perfecto-miserable",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PERFECTO MISERABLE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-delacueva",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DELACUEVA",
+          "escenario": "BODEGA LAUS"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-nuevos-vicios",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NUEVOS VICIOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-david-van-bylen",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DAVID VAN BYLEN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-for-your-information",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FOR YOUR INFORMATION",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-carrera-blanca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARRERA BLANCA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-nepal-nepal",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NEPAL NEPAL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-the-surroyal",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE SURROYAL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-go-cactus",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GO CACTUS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-los-indecisos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS INDECISOS",
+          "escenario": "POLIFONIK KIDS"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-onda-larga",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ONDA LARGA",
+          "escenario": "POLIFONIK KIDS"
+        },
+        {
+          "id": "polifonik-sound-2027-cartel-vertice",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VÉRTICE",
+          "escenario": "POLIFONIK KIDS"
+        }
+      ],
+      "revision": "fcc4963a44dad94af935f47d5cf820b9f1fb3a7d"
+    },
+    {
+      "festival": {
+        "id": "ouren-sound-fest-2027",
+        "chatChannelID": "ouren-sound-fest-2027",
+        "legacyIDs": [],
+        "name": "Ouren Sound Fest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "viernes",
+            "displayName": "Vie 21",
+            "calendarDate": "2027-05-21"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 22",
+            "calendarDate": "2027-05-22"
+          }
+        ],
+        "defaultDayID": "viernes",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "viernes": "noche",
+          "sabado": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://ourensoundfest.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://ourensoundfest.com/entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Campo+de+F%C3%BAtbol+Parque+Tecnol%C3%B3xico%2C+San+Cibrao+das+Vi%C3%B1as&ll=42.291431%2C-7.806565",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "ouren-sound-fest-2027-events",
+        "stageColorsFile": "ouren-sound-fest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/ouren_sound_fest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/ouren-sound-fest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#C8323A"
+      },
+      "events": [
+        {
+          "id": "ouren-sound-fest-2027-viernes-la-moda",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA M.O.D.A.",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-viernes-sidonie",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDONIE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-viernes-marlena",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARLENA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-viernes-tu-otra-bonita",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TU OTRA BONITA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-viernes-fillas-de-cassandra",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FILLAS DE CASSANDRA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-viernes-9louro",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "9LOURO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-viernes-mr-kitos",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MR.KITOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-viernes-duendeneta-dilleis",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DUENDENETA DILLEIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-vetusta-morla",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VETUSTA MORLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-ariel-rot",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ARIEL ROT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-xoel-lopez",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "XOEL LOPEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-veintiuno",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VEINTIUNO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-modelo",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MODELO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-capros",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CAPROS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-amaramar",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AMARAMAR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-mr-kitos",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MR.KITOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ouren-sound-fest-2027-sabado-duendeneta-dilleis",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DUENDENETA DILLEIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "31cd3763e8c1b44bc371e7b68e8da46871dd8405"
+    },
+    {
+      "festival": {
+        "id": "en-vivo-festival-2027",
+        "chatChannelID": "en-vivo-festival-2027",
+        "legacyIDs": [],
+        "name": "En Vivo Festival",
+        "year": 2027,
+        "days": [
+          {
+            "id": "viernes",
+            "displayName": "Vie 04",
+            "calendarDate": "2027-06-04"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 05",
+            "calendarDate": "2027-06-05"
+          }
+        ],
+        "defaultDayID": "viernes",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "viernes": "noche",
+          "sabado": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://envivo-festival.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://envivo-festival.com/tickets/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Ciudadela+de+Pamplona&ll=42.81211%2C-1.649125",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "en-vivo-festival-2027-events",
+        "stageColorsFile": "en-vivo-festival-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/en_vivo_festival_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/en-vivo-festival-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#F4D97A"
+      },
+      "events": [
+        {
+          "id": "en-vivo-festival-2027-viernes-carolina-durante",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CAROLINA DURANTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "en-vivo-festival-2027-viernes-barry-b",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BARRY B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "en-vivo-festival-2027-viernes-maitequiero",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAITEQUIERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "en-vivo-festival-2027-sabado-los-delinquentes",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS DELINQÜENTES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "en-vivo-festival-2027-sabado-cervatana",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CERVATANA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "en-vivo-festival-2027-sabado-tremenda-jauria",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TREMENDA JAURÍA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "984fdeb95a6545839703a1eaaab99a258ed9a907"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
