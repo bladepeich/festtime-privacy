@@ -16089,6 +16089,545 @@
         }
       ],
       "revision": "984fdeb95a6545839703a1eaaab99a258ed9a907"
+    },
+    {
+      "festival": {
+        "id": "aquasella-2027",
+        "chatChannelID": "aquasella-2027",
+        "legacyIDs": [],
+        "name": "Aquasella",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-12"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.aquasella.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.aquasella.com/taquilla",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Aquasella%2C+Arriondas&ll=43.394844%2C-5.178135",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "aquasella-2027-events",
+        "stageColorsFile": "aquasella-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/aquasella_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/aquasella-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#F26A3D"
+      },
+      "events": [
+        {
+          "id": "aquasella-2027-cartel-adrian-mills",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ADRIÁN MILLS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-afem-syko",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AFEM SYKO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-alarico",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALARICO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-ben-klock",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BEN KLOCK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-chelina-manuhutu",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CHELINA MANUHUTU",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-cleopard2000",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CLEOPARD2000",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-dj-rush",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ RUSH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-fernanda-martins",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FERNANDA MARTINS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-fjaak-x-kink",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FJAAK x KiNK (LIVE)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-freddy-k",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FREDDY K",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-hector-oaks",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HÉCTOR OAKS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-isabel-soto",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ISABEL SOTO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-johannes-schuster",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JOHANNES SCHUSTER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-jowi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JOWI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-julya-karma",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JULYA KARMA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-lsd-luke-slater-steve-bicknell-function",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LSD (LIVE) (LUKE SLATER, STEVE BICKNELL & FUNCTION)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-natte-visstick",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NATTE VISSTICK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-nikolina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIKOLINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-oscar-mulero",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OSCAR MULERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-relajadita",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RELAJADITA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-shdw",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHDW",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-surgeon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SURGEON",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-tiga",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TIGA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-uberkikz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ÜBERKIKZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "aquasella-2027-cartel-vendex",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VENDEX",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "b5814f406d333d14b6909e0ea22242da9ec4ba1f"
+    },
+    {
+      "festival": {
+        "id": "love-to-rock-2027",
+        "chatChannelID": "love-to-rock-2027",
+        "legacyIDs": [],
+        "name": "Love to Rock",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-10-01"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://lovetorockfestival.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://lovetorockfestival.es/tickets/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Eventos+Marina+Norte%2C+Val%C3%A8ncia&ll=39.462024%2C-0.320768",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "love-to-rock-2027-events",
+        "stageColorsFile": "love-to-rock-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/love_to_rock_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/love-to-rock-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#4FB3CF"
+      },
+      "events": [
+        {
+          "id": "love-to-rock-2027-cartel-carolina-durante",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CAROLINA DURANTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "love-to-rock-2027-cartel-ivan-ferreiro",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "IVÁN FERREIRO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "love-to-rock-2027-cartel-shinova",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHINOVA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "love-to-rock-2027-cartel-ladilla-rusa",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LADILLA RUSA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "love-to-rock-2027-cartel-comandante-twin",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "COMANDANTE TWIN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "love-to-rock-2027-cartel-nuevos-vicios",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NUEVOS VICIOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "love-to-rock-2027-cartel-camellos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CAMELLOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "1d6c302d837cc0b57cba58ed00e8869ff9e6a2f5"
+    },
+    {
+      "festival": {
+        "id": "muwi-la-rioja-music-fest-2027",
+        "chatChannelID": "muwi-la-rioja-music-fest-2027",
+        "legacyIDs": [],
+        "name": "MUWI La Rioja Music Fest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-07-15"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.muwi.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.muwi.es/entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=MUWI+La+Rioja+Music+Fest%2C+Logro%C3%B1o&ll=42.467138%2C-2.450789",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "muwi-la-rioja-music-fest-2027-events",
+        "stageColorsFile": "muwi-la-rioja-music-fest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/muwi_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/muwi-la-rioja-music-fest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E58FC9"
+      },
+      "events": [
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-los-planetas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS PLANETAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-alcala-norte",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALCALÁ NORTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-sexy-zebras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEXY ZEBRAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-shego",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHEGO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-parquesvr",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PARQUESVR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-carlangas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARLANGAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-sienna",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIENNA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-viva-belgrado",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIVA BELGRADO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-el-diablo-de-shanghai",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL DIABLO DE SHANGHAI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-oslo-ovnies",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OSLO OVNIES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-las-dianas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LAS DIANAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-denorte",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DENORTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-la-linea-roja",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA LÍNEA ROJA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-smile",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SMILE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-marcu",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARCÚ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-pin-pan-pum",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PIN PAN PUM",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muwi-la-rioja-music-fest-2027-cartel-amadeus-muwi-band",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AMADEUS MUWI BAND",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "47d1ee81a6172921c5cb5c4ff77fd3971e0be3b4"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
