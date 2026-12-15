@@ -1386,722 +1386,6 @@
     },
     {
       "festival": {
-        "id": "cooltural-fest-2026",
-        "chatChannelID": "cooltural-fest-2026",
-        "name": "Cooltural Fest",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/cooltural_fest_logo.png",
-        "year": 2026,
-        "days": [
-          {
-            "id": "jueves",
-            "displayName": "Jue 20",
-            "calendarDate": "2026-08-20"
-          },
-          {
-            "id": "viernes",
-            "displayName": "Vie 21",
-            "calendarDate": "2026-08-21"
-          },
-          {
-            "id": "sabado",
-            "displayName": "Sab 22",
-            "calendarDate": "2026-08-22"
-          },
-          {
-            "id": "domingo",
-            "displayName": "Dom 23",
-            "calendarDate": "2026-08-23"
-          },
-          {
-            "id": "clausura",
-            "displayName": "Sab 29",
-            "calendarDate": "2026-08-29"
-          }
-        ],
-        "defaultDayID": "jueves",
-        "defaultShift": "noche",
-        "forcedShiftByDay": {
-          "jueves": "noche",
-          "viernes": "noche",
-          "sabado": "noche",
-          "domingo": "noche",
-          "clausura": "dia"
-        },
-        "favoriteIDAliases": {},
-        "menuOptions": [
-          {
-            "title": "Web Oficial",
-            "url": "https://coolturalfest.com/",
-            "systemImage": "safari"
-          },
-          {
-            "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Cooltural+Fest%2C+Almer%C3%ADa&ll=36.836017%2C-2.430711",
-            "systemImage": "location"
-          },
-          {
-            "title": "Entradas",
-            "url": "https://coolturalfest.com/entradas",
-            "systemImage": "ticket"
-          }
-        ],
-        "eventsFile": "cooltural-fest-2026-events",
-        "stageColorsFile": "cooltural-fest-2026-stage-colors"
-      },
-      "stageColors": {
-        "Cooltural DJs": "#F6D74A",
-        "Escenario Cupra": "#FF8A00",
-        "Escenario Estrella": "#E6006F",
-        "Escenario Music For All": "#FFB703",
-        "Faluca Almariya": "#FB5607",
-        "Parque de las Almadrabillas": "#4CC9F0"
-      },
-      "events": [
-        {
-          "id": "cooltural-fest-2026-jue-1830-lamartumind",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "18:30",
-          "artista": "LAMARTUMIND",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-jue-1930-comandante-twin",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "19:30",
-          "artista": "COMANDANTE TWIN",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-jue-2045-melifluo",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "20:45",
-          "artista": "MELIFLUO",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-jue-2205-paula-mattheus",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "22:05",
-          "artista": "PAULA MATTHEUS",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-jue-2330-carlangas",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "23:30",
-          "artista": "CARLANGAS",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-jue-0055-juanca-pope",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "00:55",
-          "artista": "JUANCA&POPE (SUPERSUB DJ SET)",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-jue-0145-madbel",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "01:45",
-          "artista": "MADBEL",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-jue-0230-eddie-mizake",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "02:30",
-          "artista": "EDDIE MIZAKE",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-jue-0345-juanporelmundo",
-          "dia": "jueves",
-          "turno": "noche",
-          "hora": "03:45",
-          "artista": "JUANPORELMUNDO",
-          "escenario": "Parque de las Almadrabillas"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-1810-hey-kid",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "18:10",
-          "artista": "HEY KID",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-1955-samurai",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:55",
-          "artista": "SAMURAÏ",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2210-lori-meyers",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "22:10",
-          "artista": "LORI MEYERS",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-0110-la-plazuela",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "01:10",
-          "artista": "LA PLAZUELA",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-0320-mind-enterprises",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "03:20",
-          "artista": "MIND ENTERPRISES (DJ SET)",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-1900-depresion-sonora",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "DEPRESION SONORA",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2105-rusowsky",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:05",
-          "artista": "RUSOWSKY",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2345-la-moda",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:45",
-          "artista": "LA M.O.D.A.",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-0220-leon-benavente",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "02:20",
-          "artista": "LEON BENAVENTE",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-1810-rbt",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "18:10",
-          "artista": "RBT!",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-1910-extranos-pasajeros",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:10",
-          "artista": "EXTRANOS PASAJEROS",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2020-gara-duran",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "20:20",
-          "artista": "GARA DURAN",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2140-xavibo",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:40",
-          "artista": "XAVIBO",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2300-bala",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:00",
-          "artista": "BALA",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-0020-las-petunias",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:20",
-          "artista": "LAS PETUNIAS",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-0140-maximiliano-calvo",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "01:40",
-          "artista": "MAXIMILIANO CALVO",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-0300-rata",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "03:00",
-          "artista": "RATA",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-1810-javi-mattel",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "18:10",
-          "artista": "JAVI MATTEL",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-1935-miriam-amat",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:35",
-          "artista": "MIRIAM AMAT",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2100-fru",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:00",
-          "artista": "FRU",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2225-popi-sito",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "22:25",
-          "artista": "POPI&SITO",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-2350-don-gonzalo",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:50",
-          "artista": "DON GONZALO",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-0115-rojonesta",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "01:15",
-          "artista": "ROJONESTA",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-vie-0235-eme-dj",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "02:35",
-          "artista": "EME DJ",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-1810-la-paloma",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "18:10",
-          "artista": "LA PALOMA",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2005-ana-torroja",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "20:05",
-          "artista": "ANA TORROJA",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2225-hombres-g",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "22:25",
-          "artista": "HOMBRES G",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0115-la-pegatina",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "01:15",
-          "artista": "LA PEGATINA",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0330-kakkmaddafakka",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "03:30",
-          "artista": "KAKKMADDAFAKKA",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-1900-sidecars",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "SIDECARS",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2110-rigoberta-bandini",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:10",
-          "artista": "RIGOBERTA BANDINI",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0000-ultraligera",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:00",
-          "artista": "ULTRALIGERA",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0225-sexy-zebras",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "02:25",
-          "artista": "SEXY ZEBRAS",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-1810-laura-diepstraten",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "18:10",
-          "artista": "LAURA DIEPSTRATEN",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-1910-karlan",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:10",
-          "artista": "KARLAN",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2020-sobrezero",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "20:20",
-          "artista": "SOBREZERO",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2140-sienna",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:40",
-          "artista": "SIENNA",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2300-puno-dragon",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:00",
-          "artista": "PUNO DRAGON",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0020-la-milagrosa",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:20",
-          "artista": "LA MILAGROSA",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0140-elfos-del-rocio",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "01:40",
-          "artista": "ELFOS DEL ROCIO",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0300-vvv-trippin-you",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "03:00",
-          "artista": "VVV [TRIPPIN' YOU]",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-1810-fake-dj",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "18:10",
-          "artista": "FAKE DJ",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-1935-angel-garcia",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:35",
-          "artista": "ANGEL GARCIA",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2100-lian-faz",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:00",
-          "artista": "LIAN FAZ",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2225-oscar-gil",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "22:25",
-          "artista": "OSCAR GIL",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-2350-raffael-los-domingos",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:50",
-          "artista": "RAFFAEL LOS DOMINGOS",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0115-clyde-los-domingos",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "01:15",
-          "artista": "CLYDE LOS DOMINGOS",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-sab-0235-don-fluor",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "02:35",
-          "artista": "DON FLUOR",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-1840-melon-diesel",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "18:40",
-          "artista": "MELON DIESEL",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-2050-vera-grv",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "20:50",
-          "artista": "VERA GRV",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-2315-david-bisbal",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "23:15",
-          "artista": "DAVID BISBAL",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-0135-fascinado-club",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "01:35",
-          "artista": "FASCINADO CLUB",
-          "escenario": "Escenario Estrella"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-1940-salistre",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "19:40",
-          "artista": "SALISTRE",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-2205-ginebras",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "22:05",
-          "artista": "GINEBRAS",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-0035-marlena",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "00:35",
-          "artista": "MARLENA",
-          "escenario": "Escenario Music For All"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-1840-pilu",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "18:40",
-          "artista": "PILU",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-1940-nixon",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "19:40",
-          "artista": "NIXON",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-2110-bicicleta",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "21:10",
-          "artista": "BICICLETA",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-2235-sarria",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "22:35",
-          "artista": "SARRIA",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-0000-cientocero",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "00:00",
-          "artista": "CIENTOCERO (TRIBUTO SUPERSUBMARINA)",
-          "escenario": "Escenario Cupra"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-1840-john-b",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "18:40",
-          "artista": "JOHN B",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-2005-bita",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "20:05",
-          "artista": "BITA",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-2130-rocio-saiz",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "21:30",
-          "artista": "ROCIO SAIZ",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-2255-neoverbeneo",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "22:55",
-          "artista": "NEOVERBENEO",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-dom-0020-algora",
-          "dia": "domingo",
-          "turno": "noche",
-          "hora": "00:20",
-          "artista": "ALGORA (DJ SET)",
-          "escenario": "Cooltural DJs"
-        },
-        {
-          "id": "cooltural-fest-2026-clausura-1700-sao",
-          "dia": "clausura",
-          "turno": "dia",
-          "hora": "17:00",
-          "artista": "SAO",
-          "escenario": "Faluca Almariya"
-        },
-        {
-          "id": "cooltural-fest-2026-clausura-1800-profesor-popsnuggle",
-          "dia": "clausura",
-          "turno": "dia",
-          "hora": "18:00",
-          "artista": "PROFESOR POPSNUGGLE",
-          "escenario": "Faluca Almariya"
-        },
-        {
-          "id": "cooltural-fest-2026-clausura-1910-las-dianas",
-          "dia": "clausura",
-          "turno": "dia",
-          "hora": "19:10",
-          "artista": "LAS DIANAS",
-          "escenario": "Faluca Almariya"
-        },
-        {
-          "id": "cooltural-fest-2026-clausura-2020-victorias",
-          "dia": "clausura",
-          "turno": "dia",
-          "hora": "20:20",
-          "artista": "VICTORIAS",
-          "escenario": "Faluca Almariya"
-        },
-        {
-          "id": "cooltural-fest-2026-clausura-2140-extasis",
-          "dia": "clausura",
-          "turno": "dia",
-          "hora": "21:40",
-          "artista": "EXTASIS",
-          "escenario": "Faluca Almariya"
-        },
-        {
-          "id": "cooltural-fest-2026-clausura-2250-los-punsetes",
-          "dia": "clausura",
-          "turno": "dia",
-          "hora": "22:50",
-          "artista": "LOS PUNSETES",
-          "escenario": "Faluca Almariya"
-        }
-      ],
-      "revision": "43e935e979020fce960591bc7ff25eb48aed3850"
-    },
-    {
-      "festival": {
         "id": "cosquin-rock-valladolid-2026",
         "chatChannelID": "cosquin-rock-valladolid-2026",
         "name": "Cosquin Rock Valladolid",
@@ -4825,286 +4109,6 @@
         }
       ],
       "revision": "344371c09b64e3b2f93d3f9e074d9177c8dd0e4b"
-    },
-    {
-      "festival": {
-        "id": "madrid-salvaje-2026",
-        "chatChannelID": "madrid-salvaje-2026",
-        "name": "Madrid Salvaje",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/madrid_salvaje_logo.png",
-        "year": 2026,
-        "days": [
-          {
-            "id": "viernes",
-            "displayName": "Vie 25",
-            "calendarDate": "2026-09-25"
-          },
-          {
-            "id": "sabado",
-            "displayName": "Sab 26",
-            "calendarDate": "2026-09-26"
-          }
-        ],
-        "defaultDayID": "viernes",
-        "defaultShift": "noche",
-        "forcedShiftByDay": {
-          "viernes": "noche",
-          "sabado": "noche"
-        },
-        "favoriteIDAliases": {},
-        "menuOptions": [
-          {
-            "title": "Web Oficial",
-            "url": "https://madridsalvaje.com",
-            "systemImage": "safari"
-          },
-          {
-            "title": "Entradas",
-            "url": "https://www.enterticket.es/eventos/madrid-salvaje-2026-733328",
-            "systemImage": "ticket"
-          },
-          {
-            "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Municipal+de+Butarque%2C+Legan%C3%A9s&ll=40.340562%2C-3.760643",
-            "systemImage": "location"
-          }
-        ],
-        "eventsFile": "madrid-salvaje-2026-events",
-        "stageColorsFile": "madrid-salvaje-2026-stage-colors"
-      },
-      "stageColors": {
-        "Escenario Cutty Sark": "#F6C23E",
-        "Escenario Salvaje": "#4C6FFF",
-        "El Ring by Plata o Plomo": "#F44336",
-        "Urban Park": "#F41FEA"
-      },
-      "events": [
-        {
-          "id": "madrid-salvaje-2026-viernes-17:00-iban",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "17:00",
-          "artista": "IBAN",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-17:30-mayo214",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "17:30",
-          "artista": "MAYO214",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-18:20-damorte",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "18:20",
-          "artista": "DAMORTE",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-sin-hora-pgj",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "",
-          "artista": "PGJ",
-          "escenario": "El Ring by Plata o Plomo"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-19:00-nikone",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "NIKONE",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-sin-hora-doble-o",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "",
-          "artista": "DOBLE O",
-          "escenario": "El Ring by Plata o Plomo"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-20:00-jime",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "20:00",
-          "artista": "JIME",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-sin-hora-boxeo-ink83",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "",
-          "artista": "BOXEO + INK83",
-          "escenario": "El Ring by Plata o Plomo"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-20:50-kidd-keo",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "20:50",
-          "artista": "KIDD KEO",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-21:50-rade",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "21:50",
-          "artista": "RADE",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-sin-hora-khea-showcase",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "",
-          "artista": "KHEA (Showcase)",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-sin-hora-jorge-quel",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "",
-          "artista": "JORGE QUEL",
-          "escenario": "El Ring by Plata o Plomo"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-23:00-fernandocosta",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:00",
-          "artista": "FERNANDOCOSTA",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-viernes-23:30-matasvandals",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "23:30",
-          "artista": "MATASVANDALS",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-16:15-doni",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "16:15",
-          "artista": "DONI",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-17:00-lndc",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "17:00",
-          "artista": "LNDC",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-17:30-ardo440",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "17:30",
-          "artista": "ARDO440",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-sin-hora-kaene",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "",
-          "artista": "KAENE",
-          "escenario": "El Ring by Plata o Plomo"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-18:20-dollar-selmouni",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "18:20",
-          "artista": "DOLLAR SELMOUNI",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-sin-hora-bdlc",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "",
-          "artista": "BDLC",
-          "escenario": "El Ring by Plata o Plomo"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-19:00-foyone",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "19:00",
-          "artista": "FOYONE",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-sin-hora-boxeo-jorge-quel",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "",
-          "artista": "BOXEO + JORGE QUEL",
-          "escenario": "El Ring by Plata o Plomo"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-20:00-l0rna",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "20:00",
-          "artista": "L0RNA",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-20:50-nadal015",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "20:50",
-          "artista": "NADAL015",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-21:50-krisan",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "21:50",
-          "artista": "KRISAN",
-          "escenario": "Escenario Salvaje"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-sin-hora-ink83",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "",
-          "artista": "INK83",
-          "escenario": "El Ring by Plata o Plomo"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-23:00-delaossa",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:00",
-          "artista": "DELAOSSA",
-          "escenario": "Escenario Cutty Sark"
-        },
-        {
-          "id": "madrid-salvaje-2026-sabado-23:30-anier",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "23:30",
-          "artista": "ANIER",
-          "escenario": "Escenario Salvaje"
-        }
-      ],
-      "revision": "e723557be1a334fc583332e24df6ad73ca182029"
     },
     {
       "festival": {
@@ -12678,22 +11682,54 @@
       "festival": {
         "id": "mallorca-live-2027",
         "chatChannelID": "mallorca-live-2027",
+        "legacyIDs": [],
         "name": "Mallorca Live Occident",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/mallorca_live_logo.png",
         "year": 2027,
         "days": [
           {
-            "id": "cartel",
-            "displayName": "Cartel",
+            "id": "viernes",
+            "displayName": "Vie 11",
             "calendarDate": "2027-06-11"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 12",
+            "calendarDate": "2027-06-12"
+          },
+          {
+            "id": "domingo",
+            "displayName": "Dom 13",
+            "calendarDate": "2027-06-13"
           }
         ],
-        "defaultDayID": "cartel",
+        "defaultDayID": "viernes",
         "defaultShift": "noche",
         "forcedShiftByDay": {
-          "cartel": "noche"
+          "viernes": "noche",
+          "sabado": "noche",
+          "domingo": "noche"
         },
-        "favoriteIDAliases": {},
+        "favoriteIDAliases": {
+          "mallorca-live-2027-kygo": "mallorca-live-2027-sabado-kygo",
+          "mallorca-live-2027-morat": "mallorca-live-2027-viernes-morat",
+          "mallorca-live-2027-la-oreja-de-van-gogh": "mallorca-live-2027-sabado-la-oreja-de-van-gogh",
+          "mallorca-live-2027-vetusta-morla": "mallorca-live-2027-viernes-vetusta-morla",
+          "mallorca-live-2027-foals": "mallorca-live-2027-sabado-foals",
+          "mallorca-live-2027-hot-chip": "mallorca-live-2027-viernes-hot-chip",
+          "mallorca-live-2027-sfdk": "mallorca-live-2027-viernes-sfdk",
+          "mallorca-live-2027-the-fratellis": "mallorca-live-2027-viernes-the-fratellis",
+          "mallorca-live-2027-sanguijuelas-del-guadiana": "mallorca-live-2027-viernes-sanguijuelas-del-guadiana",
+          "mallorca-live-2027-marina-reche": "mallorca-live-2027-sabado-marina-reche",
+          "mallorca-live-2027-veintiuno": "mallorca-live-2027-viernes-veintiuno",
+          "mallorca-live-2027-the-royston-club": "mallorca-live-2027-sabado-the-royston-club",
+          "mallorca-live-2027-cala-vento": "mallorca-live-2027-viernes-cala-vento",
+          "mallorca-live-2027-gara-duran": "mallorca-live-2027-viernes-gara-duran",
+          "mallorca-live-2027-supercremalleras": "mallorca-live-2027-viernes-supercremalleras",
+          "mallorca-live-2027-tiburona": "mallorca-live-2027-sabado-tiburona",
+          "mallorca-live-2027-nepal-nepal": "mallorca-live-2027-sabado-nepal-nepal",
+          "mallorca-live-2027-paco-te-quiero": "mallorca-live-2027-sabado-paco-te-quiero",
+          "mallorca-live-2027-pau-vizcaino": "mallorca-live-2027-sabado-pau-vizcaino"
+        },
         "menuOptions": [
           {
             "title": "Web Oficial",
@@ -12713,166 +11749,216 @@
         ],
         "eventsFile": "mallorca-live-2027-events",
         "stageColorsFile": "mallorca-live-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mallorca-live-2027.webp"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/mallorca_live_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mallorca-live-2027.webp?v=20261216"
       },
       "stageColors": {
-        "ESCENARIO POR CONFIRMAR": "#C9A44C"
+        "ESCENARIO POR CONFIRMAR": "#C9A44C",
+        "La Plaza Occident": "#4FB3CF"
       },
       "events": [
         {
-          "id": "mallorca-live-2027-kygo",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "KYGO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "mallorca-live-2027-morat",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-morat",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "MORAT",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-la-oreja-de-van-gogh",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LA OREJA DE VAN GOGH",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "mallorca-live-2027-vetusta-morla",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-vetusta-morla",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "VETUSTA MORLA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-foals",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "FOALS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "mallorca-live-2027-hot-chip",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-hot-chip",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "HOT CHIP",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-sfdk",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-sfdk",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "SFDK",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-the-fratellis",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-the-fratellis",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "THE FRATELLIS",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-sanguijuelas-del-guadiana",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-sanguijuelas-del-guadiana",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "SANGUIJUELAS DEL GUADIANA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-marina-reche",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "MARINA RECHE",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "mallorca-live-2027-veintiuno",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-veintiuno",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "VEINTIUNO",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-the-royston-club",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "THE ROYSTON CLUB",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "mallorca-live-2027-cala-vento",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-cala-vento",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "CALA VENTO",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-gara-duran",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-gara-duran",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "GARA DURÁN",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-supercremalleras",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-supercremalleras",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "SUPERCREMALLERAS",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-tiburona",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-viernes-serralta-players",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SERRALTA PLAYERS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-viernes-dixon",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DIXON",
+          "escenario": "La Plaza Occident"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-kygo",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KYGO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-la-oreja-de-van-gogh",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA OREJA DE VAN GOGH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-foals",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FOALS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-carlos-ares",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARLOS ARES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-the-royston-club",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE ROYSTON CLUB",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-l0rna",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "L0RNA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-marina-reche",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARINA RECHE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-tiburona",
+          "dia": "sabado",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "TIBURONA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-nepal-nepal",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-sabado-nepal-nepal",
+          "dia": "sabado",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "NEPAL NEPAL",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-paco-te-quiero",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-sabado-paco-te-quiero",
+          "dia": "sabado",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "PACO TE QUIERO",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "mallorca-live-2027-pau-vizcaino",
-          "dia": "cartel",
+          "id": "mallorca-live-2027-sabado-pau-vizcaino",
+          "dia": "sabado",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "PAU VIZCAINO",
           "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mallorca-live-2027-sabado-honey-dijon",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HONEY DIJON",
+          "escenario": "La Plaza Occident"
+        },
+        {
+          "id": "mallorca-live-2027-domingo-calvin-harris",
+          "dia": "domingo",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CALVIN HARRIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "a09083f5118dc143ba1c04d238be589e69d36d76"
+      "revision": "377f5e208ba881c6c72fa9a82d3c86b2176b9174"
     },
     {
       "festival": {
@@ -16628,6 +15714,1457 @@
         }
       ],
       "revision": "47d1ee81a6172921c5cb5c4ff77fd3971e0be3b4"
+    },
+    {
+      "festival": {
+        "id": "mar-de-javea-2027",
+        "chatChannelID": "mar-de-javea-2027",
+        "legacyIDs": [],
+        "name": "Mar de Jávea",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-03-26"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://mardejavea.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://entradas.mardejavea.es/45e3a258390b4669b79f9e71e108f899",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Carrer+de+Flor%C3%A8ncia%2C+X%C3%A0bia&ll=38.778509%2C0.183557",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "mar-de-javea-2027-events",
+        "stageColorsFile": "mar-de-javea-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/mar_de_javea_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mar-de-javea-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#2F3E7A"
+      },
+      "events": [
+        {
+          "id": "mar-de-javea-2027-cartel-lori-meyers",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LORI MEYERS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-taburete",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TABURETE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-los-secretos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS SECRETOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-marlon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARLON",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-walls",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "WALLS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-nina-polaca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑA POLACA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-marlena",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARLENA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-malmo-040",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALMÖ 040",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-depol",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DEPOL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-paula-koops",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PAULA KOOPS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-extasis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ÉXTASIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-avenida",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AVENIDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-fuzzz-by-dj-nano",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FUZZZ by DJ NANO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "mar-de-javea-2027-cartel-dani-del-lio",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DANI DEL LÍO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "09aa4556be7a3889ee2fbe583254c1c4cac00e49"
+    },
+    {
+      "festival": {
+        "id": "madrid-salvaje-2027",
+        "chatChannelID": "madrid-salvaje-2027",
+        "legacyIDs": [],
+        "name": "Madrid Salvaje",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-09-24"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://madridsalvaje.com",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://madridsalvaje.com/abonos/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Municipal+de+Butarque%2C+Legan%C3%A9s&ll=40.340562%2C-3.760643",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "madrid-salvaje-2027-events",
+        "stageColorsFile": "madrid-salvaje-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/madrid_salvaje_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/madrid-salvaje-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#F6C23E"
+      },
+      "events": [
+        {
+          "id": "madrid-salvaje-2027-cartel-al-safir",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AL SAFIR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "madrid-salvaje-2027-cartel-hard-gz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HARD GZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "madrid-salvaje-2027-cartel-albany",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALBANY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "madrid-salvaje-2027-cartel-los-ninos-de-la-conce",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS NIÑOS DE LA CONCE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "madrid-salvaje-2027-cartel-midas-alonso",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MIDAS ALONSO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "madrid-salvaje-2027-cartel-miranda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MIRANDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "madrid-salvaje-2027-cartel-nasta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NASTA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "madrid-salvaje-2027-cartel-reality",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REALITY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "madrid-salvaje-2027-cartel-sosad-97",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOSAD.97",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "7232100e3e86c0aa299da137d0157c8509a765b2"
+    },
+    {
+      "festival": {
+        "id": "sonorica-2027",
+        "chatChannelID": "sonorica-2027",
+        "legacyIDs": [],
+        "name": "Sonórica",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-07-16"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.sonorica.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://tickets.sonorica.es/es/sonorica-2027/entradas",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Riomar%2C+Castro-Urdiales&ll=43.370735%2C-3.209797",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "sonorica-2027-events",
+        "stageColorsFile": "sonorica-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/sonorica_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sonorica-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#3FA34D"
+      },
+      "events": [
+        {
+          "id": "sonorica-2027-cartel-la-oreja-de-van-gogh",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA OREJA DE VAN GOGH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-siloe",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SILOÉ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-carlos-ares",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARLOS ARES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-pignoise",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PIGNOISE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-nina-polaca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑA POLACA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-sidonie",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDONIE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-sidecars",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDECARS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-veintiuno",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VEINTIUNO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-mafalda-cardenal",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAFALDA CARDENAL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-los-punsetes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS PUNSETES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-rata",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RATA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-candela-gomez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CANDELA GÓMEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-jaguayano",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JAGUAYANO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-coolnenas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "COOLNENAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-nuevos-vicios",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NUEVOS VICIOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-oslo-ovnies",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OSLO OVNIES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-pierre-may",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PIERRE MAY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonorica-2027-cartel-supercremalleras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SUPERCREMALLERAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "fd8c8da5ddc0bdf25c9ce7d39a2c5c49ad88fa3f"
+    },
+    {
+      "festival": {
+        "id": "ezcaray-fest-2027",
+        "chatChannelID": "ezcaray-fest-2027",
+        "legacyIDs": [],
+        "name": "Ezcaray Fest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "viernes",
+            "displayName": "Vie 20",
+            "calendarDate": "2027-08-20"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 21",
+            "calendarDate": "2027-08-21"
+          },
+          {
+            "id": "domingo",
+            "displayName": "Dom 22",
+            "calendarDate": "2027-08-22"
+          }
+        ],
+        "defaultDayID": "viernes",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "viernes": "noche",
+          "sabado": "noche",
+          "domingo": "dia"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.ezcarayfest.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.ezcarayfest.com/entradas2026",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Real+F%C3%A1brica%2C+Ezcaray&ll=42.327654%2C-3.013",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "ezcaray-fest-2027-events",
+        "stageColorsFile": "ezcaray-fest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/ezcaray_fest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/ezcaray-fest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#C8323C",
+        "Vermú Gómez Cruzado": "#E8A33D"
+      },
+      "events": [
+        {
+          "id": "ezcaray-fest-2027-viernes-taburete",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TABURETE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-viernes-marlena",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARLENA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-viernes-paula-koops",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PAULA KOOPS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-viernes-cesar-gallard",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CÉSAR GALLARD (DJ SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-sabado-leire-martinez",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LEIRE MARTINEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-sabado-sidecars",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDECARS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-sabado-mala-gestion",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALA GESTIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-sabado-modelo",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MODELO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-sabado-cesar-gallard",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CÉSAR GALLARD (DJ SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "ezcaray-fest-2027-sabado-sobrezero",
+          "dia": "sabado",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOBREZERO",
+          "escenario": "Vermú Gómez Cruzado"
+        },
+        {
+          "id": "ezcaray-fest-2027-domingo-noan",
+          "dia": "domingo",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NOAN",
+          "escenario": "Vermú Gómez Cruzado"
+        }
+      ],
+      "revision": "cfd6b064bbaf58baee5033794012f921190f4ba5"
+    },
+    {
+      "festival": {
+        "id": "cooltural-fest-2027",
+        "chatChannelID": "cooltural-fest-2027",
+        "legacyIDs": [],
+        "name": "Cooltural Fest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-19"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://coolturalfest.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Cooltural+Fest%2C+Almer%C3%ADa&ll=36.836017%2C-2.430711",
+            "systemImage": "location"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://coolturalfest.com/entradas",
+            "systemImage": "ticket"
+          }
+        ],
+        "eventsFile": "cooltural-fest-2027-events",
+        "stageColorsFile": "cooltural-fest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/cooltural_fest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/cooltural-fest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#FF8A00"
+      },
+      "events": [
+        {
+          "id": "cooltural-fest-2027-cartel-a-mares",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "A Mares",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-airbag",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Airbag",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-anabel-lee",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Anabel Lee",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-antony-z",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Antony Z",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-barry-b",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Barry B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-bita",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Bita",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-black-eyed-peas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Black Eyed Peas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-carlos-ares",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Carlos Ares",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-chinches-dj",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Chinches DJ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-clyde",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Clyde",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-compro-oro",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Compro Oro",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-depresion-sonora",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Depresión Sonora",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-dj-pcr",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ PCR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-don-fluor",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Don Fluor",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-don-gonzalo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Don Gonzalo",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-eddie-mizake",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Eddie Mizake",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-eme-dj",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EME DJ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-fake-dj",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Fake DJ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-fru",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Fru",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-go-cactus",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Go Cactus",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-grumpys",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Grumpys",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-hoonine",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Hoonine",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-ivan-ferreiro-desde-piratas-hasta-hoy",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Iván Ferreiro (DESDE PIRATAS HASTA HOY)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-jatabo-mzc",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Jatabo MZC",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-javi-mattel",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Javi Mattel",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-javi-medina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Javi Medina",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-john-baeza",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "John Baeza",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-juanca-pope-supersub-dj-set",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Juanca & Pope Supersub (DJ SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-juanporelmundo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Juanporelmundo",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-juventude",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Juventude",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-la-126",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La 126",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-la-la-love-you",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La La Love You",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-los-delinquentes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Los Delinqüentes",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-los-reptiles",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Los Reptiles",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-los-vinilos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Los Vinilos",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-mala-gestion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Mala Gestión",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-martin",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Martin",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-merino",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Merino",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-miriam-amat",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Miriam Amat",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-mondongo-boy-b2b-raffael",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Mondongo Boy B2B Raffael",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-montxo-lautrec",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Montxo Lautrec",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-ninos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Niños",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-nuevos-vicios",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Nuevos Vicios",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-ona-mafalda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Ona Mafalda",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-oscar-gil",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Óscar Gil",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-oslo-ovnies",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Oslo Ovnies",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-palo-domado",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Palo Domado",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-perfecto-miserable",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Perfecto Miserable",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-popi-sito",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Popi&Sito",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-repion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Repion",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-rocio-saiz-dj-set",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Rocío Saiz (DJ SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-rodrigo-cuevas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Rodrigo Cuevas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-rojonesta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Rojonesta",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-san-tosielo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "San Tosielo",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-sanguijuelas-del-guadiana",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Sanguijuelas del Guadiana",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-santas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Santas",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-serial-killerz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Serial Killerz",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-serko",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Serko",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-shinova",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Shinova",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-silode",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Silode",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-siloe",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Siloé",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-taburete",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Taburete",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-tenda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Tenda",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-triangulo-de-amor-bizarro",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Triángulo de Amor Bizarro",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-uxiax",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "uxiax",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-vangoura",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Vangoura",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-varry-brava",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Varry Brava",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-venga-bea",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Venga, Bea",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-vetusta-morla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Vetusta Morla",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-viva-suecia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Viva Suecia",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-walls",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Walls",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-xoel-lopez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Xoél López",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "cooltural-fest-2027-cartel-zaharave",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Zaharave",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "1dffaca3b99c99e50d3286d52fcac026e440c656"
+    },
+    {
+      "festival": {
+        "id": "portamerica-2027",
+        "chatChannelID": "portamerica-2027",
+        "legacyIDs": [],
+        "name": "PortAmérica",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-07-08"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://portamerica.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://portamerica.es/abonos-y-entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=PortAm%C3%A9rica%2C+Portas&ll=42.590526%2C-8.655748",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "portamerica-2027-events",
+        "stageColorsFile": "portamerica-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/portamerica_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/portamerica-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#5B8FC9"
+      },
+      "events": [
+        {
+          "id": "portamerica-2027-cartel-barry-b",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BARRY B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-carlos-ares",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARLOS ARES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-carlos-sadness",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARLOS SADNESS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-carolina-durante",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CAROLINA DURANTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-daniela-spalla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DANIELA SPALLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-depedro",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DEPEDRO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-igloo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "IGLOO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-la-paloma",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PALOMA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-mala-gestion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALA GESTIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-mamasuncion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAMASUNCIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-milo-j",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MILO J",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-rata",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RATA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-rusowsky",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RUSOWSKY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-sarria",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SARRIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-siloe",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SILOÉ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-tanxugueiras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TANXUGUEIRAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-vetusta-morla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VETUSTA MORLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "portamerica-2027-cartel-viva-suecia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIVA SUECIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "20ae7314160b15592147ac6133e183ed4fdbd091"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
