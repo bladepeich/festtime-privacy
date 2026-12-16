@@ -14209,9 +14209,17 @@
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "CARIÑO",
           "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-puno-dragon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PUÑO DRAGÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "99ec1700a727333e8344f774708a6da374031a1b"
+      "revision": "9bb164844fc4b0ea7aa9ea345625d77735817a17"
     },
     {
       "festival": {
