@@ -15756,14 +15756,14 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Carrer+de+Flor%C3%A8ncia%2C+X%C3%A0bia&ll=38.778509%2C0.183557",
+            "url": "https://www.google.com/maps/search/?api=1&query=Carrer+de+Flor%C3%A8ncia%2C+X%C3%A0bia&ll=38.7785091%2C0.1835571",
             "systemImage": "location"
           }
         ],
         "eventsFile": "mar-de-javea-2027-events",
         "stageColorsFile": "mar-de-javea-2027-stage-colors",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/mar_de_javea_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mar-de-javea-2027.webp"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/mar_de_javea_logo.png?v=20261216",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/mar-de-javea-2027.webp?v=20261216b"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#2F3E7A"
@@ -15882,7 +15882,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "09aa4556be7a3889ee2fbe583254c1c4cac00e49"
+      "revision": "47e54481be5c1c7c6cd65d759f6e570003f05b63"
     },
     {
       "festival": {
@@ -15917,14 +15917,14 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Municipal+de+Butarque%2C+Legan%C3%A9s&ll=40.340562%2C-3.760643",
+            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Municipal+de+Butarque%2C+Legan%C3%A9s&ll=40.3405621%2C-3.7606431",
             "systemImage": "location"
           }
         ],
         "eventsFile": "madrid-salvaje-2027-events",
         "stageColorsFile": "madrid-salvaje-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/madrid_salvaje_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/madrid-salvaje-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/madrid-salvaje-2027.webp?v=20261216b"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#F6C23E"
@@ -16003,7 +16003,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "7232100e3e86c0aa299da137d0157c8509a765b2"
+      "revision": "24335fedb677dac5464f70c1660e1433d1710cf4"
     },
     {
       "festival": {
@@ -16038,14 +16038,14 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Riomar%2C+Castro-Urdiales&ll=43.370735%2C-3.209797",
+            "url": "https://www.google.com/maps/search/?api=1&query=Estadio+Riomar%2C+Castro-Urdiales&ll=43.3707351%2C-3.2097971",
             "systemImage": "location"
           }
         ],
         "eventsFile": "sonorica-2027-events",
         "stageColorsFile": "sonorica-2027-stage-colors",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/sonorica_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sonorica-2027.webp"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/sonorica_logo.png?v=20261216",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sonorica-2027.webp?v=20261216b"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#3FA34D"
@@ -16196,7 +16196,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "fd8c8da5ddc0bdf25c9ce7d39a2c5c49ad88fa3f"
+      "revision": "1e3a4ebc30048c823d3781f1a07e41fe7022d92e"
     },
     {
       "festival": {
@@ -16243,14 +16243,14 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Real+F%C3%A1brica%2C+Ezcaray&ll=42.327654%2C-3.013",
+            "url": "https://www.google.com/maps/search/?api=1&query=Real+F%C3%A1brica%2C+Ezcaray&ll=42.3276541%2C-3.0131",
             "systemImage": "location"
           }
         ],
         "eventsFile": "ezcaray-fest-2027-events",
         "stageColorsFile": "ezcaray-fest-2027-stage-colors",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/ezcaray_fest_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/ezcaray-fest-2027.webp"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/ezcaray_fest_logo.png?v=20261216",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/ezcaray-fest-2027.webp?v=20261216b"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C8323C",
@@ -16346,7 +16346,7 @@
           "escenario": "Vermú Gómez Cruzado"
         }
       ],
-      "revision": "cfd6b064bbaf58baee5033794012f921190f4ba5"
+      "revision": "2c5bf2d3bcce18a7247417a2239bc1577d538a99"
     },
     {
       "festival": {
@@ -16376,7 +16376,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Cooltural+Fest%2C+Almer%C3%ADa&ll=36.836017%2C-2.430711",
+            "url": "https://www.google.com/maps/search/?api=1&query=Cooltural+Fest%2C+Almer%C3%ADa&ll=36.8360171%2C-2.4307111",
             "systemImage": "location"
           },
           {
@@ -16388,7 +16388,7 @@
         "eventsFile": "cooltural-fest-2027-events",
         "stageColorsFile": "cooltural-fest-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/cooltural_fest_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/cooltural-fest-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/cooltural-fest-2027.webp?v=20261216b"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#FF8A00"
@@ -16979,7 +16979,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "1dffaca3b99c99e50d3286d52fcac026e440c656"
+      "revision": "76ee17f336ebc74f1392c626388745944d5db52f"
     },
     {
       "festival": {
@@ -17014,14 +17014,14 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=PortAm%C3%A9rica%2C+Portas&ll=42.590526%2C-8.655748",
+            "url": "https://www.google.com/maps/search/?api=1&query=PortAm%C3%A9rica%2C+Portas&ll=42.5905261%2C-8.6557481",
             "systemImage": "location"
           }
         ],
         "eventsFile": "portamerica-2027-events",
         "stageColorsFile": "portamerica-2027-stage-colors",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/portamerica_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/portamerica-2027.webp"
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/portamerica_logo.png?v=20261216",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/portamerica-2027.webp?v=20261216b"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#5B8FC9"
@@ -17172,7 +17172,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "20ae7314160b15592147ac6133e183ed4fdbd091"
+      "revision": "bf386c6706a0f487392c4b6af9e948953043db14"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
