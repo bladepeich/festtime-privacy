@@ -14,6 +14,13 @@
       "message": "Si quiere disponer de todas las funcionalidades, actualice la aplicacion."
     }
   },
+  "artistAliases": {
+    "ANNI B SWEET (Acústico)": "ANNI B SWEET",
+    "DJ TALO (RESIDENTE)": "DJ TALO",
+    "IVÁN FERREIRO (DESDE PIRATAS HASTA HOY)": "IVÁN FERREIRO",
+    "IVÁN FERREIRO (HOY X AYER)": "IVÁN FERREIRO",
+    "LA HABITACIÓN ROJA [30 ANIVERSARIO]": "LA HABITACIÓN ROJA"
+  },
   "festivals": [
     {
       "festival": {
