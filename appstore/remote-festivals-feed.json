@@ -18048,6 +18048,458 @@
         }
       ],
       "revision": "2cd1a09417f184f2f2dbfcfb5a290d3d8094ac8d"
+    },
+    {
+      "festival": {
+        "id": "florafest-2027",
+        "chatChannelID": "florafest-2027",
+        "legacyIDs": [],
+        "name": "Florafest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-02-20"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://flipcard.es/florafest/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://site.fourvenues.com/es/florafest-cieza/events/florafest2027-20-02-2027-4SEZ",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Plaza+Mayor%2C+Cieza&ll=38.236759%2C-1.427728",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "florafest-2027-events",
+        "stageColorsFile": "florafest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/florafest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/florafest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#2B5597"
+      },
+      "events": [
+        {
+          "id": "florafest-2027-cartel-el-kanka",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL KANKA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "florafest-2027-cartel-poncho-k",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PONCHO K",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "florafest-2027-cartel-julia-cry",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JULIA CRY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "florafest-2027-cartel-violet",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIOLET",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "florafest-2027-cartel-dj-trapella",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ TRAPELLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "9b0349ea33f35b7ee77523a325aedcd3e8295856"
+    },
+    {
+      "festival": {
+        "id": "osa-do-mar-2027",
+        "chatChannelID": "osa-do-mar-2027",
+        "legacyIDs": [],
+        "name": "Osa do Mar",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-09-01"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://osadomar.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://osadomar.com/pages/entradas-2027",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Praza+do+Concello%2C+Burela&ll=43.659428%2C-7.358093",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "osa-do-mar-2027-events",
+        "stageColorsFile": "osa-do-mar-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/osa_do_mar_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/osa-do-mar-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#D9472B"
+      },
+      "events": [
+        {
+          "id": "osa-do-mar-2027-cartel-alddara",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALDDARA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-begut",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BEGUT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-cala-vento",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CALA VENTO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-cora-yako",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CORA YAKO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-el-nido",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL NIDO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-grande-osso",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GRANDE OSSO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-juventude",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JUVENTUDE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-la-126",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA 126",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-nico",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NICO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-ortiga",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ORTIGA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-perfecto-miserable",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PERFECTO MISERABLE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-tapa-d-orella",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TAPA D’ORELLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-the-son-of-wood",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE SON OF WOOD",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-victorias",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VICTORIAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "osa-do-mar-2027-cartel-xmaseda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "XMASEDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "5692f1d4c535e041ec6786b051950a52119e3ad2"
+    },
+    {
+      "festival": {
+        "id": "laguna-fest-2027",
+        "chatChannelID": "laguna-fest-2027",
+        "legacyIDs": [],
+        "name": "Laguna Fest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-03-20"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://tickeate.com/tickets/es/entradas-musica-laguna-festival",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://tickeate.com/tickets/es/entradas-musica-laguna-festival",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Multiusos%2C+Calle+Miguelturra+1%2C+Pozuelo+de+Calatrava&ll=38.915589%2C-3.836409",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "laguna-fest-2027-events",
+        "stageColorsFile": "laguna-fest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/laguna_fest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/laguna-fest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#3E8FC7"
+      },
+      "events": [
+        {
+          "id": "laguna-fest-2027-cartel-saurom",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SAUROM",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "laguna-fest-2027-cartel-agua-bendita",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AGUA BENDITA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "laguna-fest-2027-cartel-fe-de-ratas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FE DE RATAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "laguna-fest-2027-cartel-maldito-matas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALDITO MATAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "laguna-fest-2027-cartel-tiempos-de-ira",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TIEMPOS DE IRA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "laguna-fest-2027-cartel-dj-lokura-selecta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ LOKURA SELECTA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "ef240e5ae70a94eec10c2023738a77f2f1076bca"
+    },
+    {
+      "festival": {
+        "id": "festival-jaleo-2027",
+        "chatChannelID": "festival-jaleo-2027",
+        "legacyIDs": [],
+        "name": "Festival Jaleo!",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-04-10"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://festivaljaleo.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://entradas.ataquilla.com/es/ventaentradas/festivales/410-multiusos-fontes-do-sar/x3amprcp-festival-jaleo21-2027",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Multiusos+Fontes+do+Sar%2C+Santiago+de+Compostela&ll=42.876162%2C-8.53073",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "festival-jaleo-2027-events",
+        "stageColorsFile": "festival-jaleo-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/festival_jaleo_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/festival-jaleo-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E03C31"
+      },
+      "events": [
+        {
+          "id": "festival-jaleo-2027-cartel-shinova",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHINOVA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festival-jaleo-2027-cartel-barry-b",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BARRY B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festival-jaleo-2027-cartel-sidecars",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDECARS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festival-jaleo-2027-cartel-nina-polaca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑA POLACA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festival-jaleo-2027-cartel-leria",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LERIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "festival-jaleo-2027-cartel-david-van-bylen-dj",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DAVID VAN BYLEN DJ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "18313b8d9048d16a4bb9a8c107544981235bdb17"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
