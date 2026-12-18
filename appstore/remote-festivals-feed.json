@@ -2854,155 +2854,6 @@
     },
     {
       "festival": {
-        "id": "muralla-indie-2026",
-        "chatChannelID": "muralla-indie-2026",
-        "name": "Muralla Indie",
-        "festivalLogoURL": "https://festtime.app/media/festivals/logos/muralla_indie_logo.png",
-        "year": 2026,
-        "days": [
-          {
-            "id": "viernes",
-            "displayName": "Vie 25",
-            "calendarDate": "2026-09-25"
-          },
-          {
-            "id": "sabado",
-            "displayName": "Sab 26",
-            "calendarDate": "2026-09-26"
-          }
-        ],
-        "defaultDayID": "viernes",
-        "defaultShift": "noche",
-        "forcedShiftByDay": {
-          "viernes": "noche",
-          "sabado": "noche"
-        },
-        "favoriteIDAliases": {},
-        "menuOptions": [
-          {
-            "title": "Web Oficial",
-            "url": "https://murallaindie.com",
-            "systemImage": "safari"
-          },
-          {
-            "title": "Entradas",
-            "url": "https://murallaindie.com",
-            "systemImage": "ticket"
-          },
-          {
-            "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Huerta+del+Obispo%2C+Alcal%C3%A1+de+Henares&ll=40.482110%2C-3.372220",
-            "systemImage": "location"
-          }
-        ],
-        "eventsFile": "muralla-indie-2026-events",
-        "stageColorsFile": "muralla-indie-2026-stage-colors"
-      },
-      "stageColors": {
-        "Escenario Principal": "#1E4FC4"
-      },
-      "events": [
-        {
-          "id": "muralla-indie-2026-vie-1600-apertura-de-puertas",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "16:00",
-          "artista": "APERTURA DE PUERTAS",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-vie-1700-extasis",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "17:00",
-          "artista": "EXTASIS",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-vie-1830-xoel-lopez",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "18:30",
-          "artista": "XOEL LOPEZ",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-vie-2030-pignoise",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "20:30",
-          "artista": "PIGNOISE",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-vie-2230-love-of-lesbian",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "22:30",
-          "artista": "LOVE OF LESBIAN",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-vie-0030-sanguijuelas-del-guadiana",
-          "dia": "viernes",
-          "turno": "noche",
-          "hora": "00:30",
-          "artista": "SANGUIJUELAS DEL GUADIANA",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-sab-1600-apertura-de-puertas",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "16:00",
-          "artista": "APERTURA DE PUERTAS",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-sab-1700-anni-b-sweet",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "17:00",
-          "artista": "ANNI B SWEET",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-sab-1830-samurai",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "18:30",
-          "artista": "SAMURAÏ",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-sab-2030-sexy-zebras",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "20:30",
-          "artista": "SEXY ZEBRAS",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-sab-2230-lori-meyers",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "22:30",
-          "artista": "LORI MEYERS",
-          "escenario": "Escenario Principal"
-        },
-        {
-          "id": "muralla-indie-2026-sab-0030-la-la-love-you",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "00:30",
-          "artista": "LA LA LOVE YOU",
-          "escenario": "Escenario Principal"
-        }
-      ],
-      "revision": "5095d73f77f2ef80b10a5362434745621cedf3e1"
-    },
-    {
-      "festival": {
         "id": "vive-latino-2026",
         "chatChannelID": "vive-latino-2026",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/vivelatino_logo.png",
@@ -17173,6 +17024,1023 @@
         }
       ],
       "revision": "bf386c6706a0f487392c4b6af9e948953043db14"
+    },
+    {
+      "festival": {
+        "id": "conexion-valladolid-2027",
+        "chatChannelID": "conexion-valladolid-2027",
+        "legacyIDs": [],
+        "name": "Conexión Valladolid",
+        "year": 2027,
+        "days": [
+          {
+            "id": "viernes",
+            "displayName": "Vie 25",
+            "calendarDate": "2027-06-25"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 26",
+            "calendarDate": "2027-06-26"
+          },
+          {
+            "id": "domingo",
+            "displayName": "Dom 27",
+            "calendarDate": "2027-06-27"
+          }
+        ],
+        "defaultDayID": "viernes",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "viernes": "noche",
+          "sabado": "noche",
+          "domingo": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.conexionvalladolid.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.conexionvalladolid.es/entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Ping%C3%BCinos+Arena%2C+Valladolid&ll=41.595229%2C-4.755069",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "conexion-valladolid-2027-events",
+        "stageColorsFile": "conexion-valladolid-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/conexion_valladolid_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/conexion-valladolid-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#D9488A"
+      },
+      "events": [
+        {
+          "id": "conexion-valladolid-2027-viernes-la-la-love-you",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA LA LOVE YOU",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-viernes-taburete",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TABURETE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-viernes-juancasupersub",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JUANCASUPERSUB (DJ SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-viernes-noan",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NOAN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-viernes-palo-domado",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PALO DOMADO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-viernes-repion",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REPION",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-viernes-vangoura",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VANGOURA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-sabado-barry-b",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BARRY B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-sabado-carlos-ares",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARLOS ARES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-sabado-leire-martinez",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LEIRE MARTÍNEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-sabado-la-sonrisa-de-julia",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA SONRISA DE JULIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-sabado-sobrezero",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOBREZERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-sabado-victorias",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VICTORIAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "conexion-valladolid-2027-domingo-super-cristongo-xxl",
+          "dia": "domingo",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SUPER CRISTONGO XXL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "52276f2172c1fd618f7a3280a054dd942d7b40da"
+    },
+    {
+      "festival": {
+        "id": "maror-festival-2027",
+        "chatChannelID": "maror-festival-2027",
+        "legacyIDs": [],
+        "name": "Maror Festival",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-06-25"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.marorfest.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.marorfest.com/#entradas",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Avinguda+de+l%27Antoneta%2C+la+Vila+Joiosa&ll=38.502053%2C-0.235773",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "maror-festival-2027-events",
+        "stageColorsFile": "maror-festival-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/maror_festival_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/maror-festival-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#F08A3C"
+      },
+      "events": [
+        {
+          "id": "maror-festival-2027-cartel-abril",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ABRIL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "maror-festival-2027-cartel-auxili",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AUXILI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "maror-festival-2027-cartel-la-pegatina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PEGATINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "maror-festival-2027-cartel-malifeta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALIFETA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "maror-festival-2027-cartel-rulo-y-la-contrabanda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RULO Y LA CONTRABANDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "maror-festival-2027-cartel-valira",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VALIRA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "22c0ab4551b8badf563fc63e2789a2357f7ea687"
+    },
+    {
+      "festival": {
+        "id": "muralla-indie-2027",
+        "chatChannelID": "muralla-indie-2027",
+        "legacyIDs": [],
+        "name": "Muralla Indie",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-09-24"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://murallaindie.com",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://murallaindie.com/abonos",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Huerta+del+Obispo%2C+Alcal%C3%A1+de+Henares&ll=40.482110%2C-3.372220",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "muralla-indie-2027-events",
+        "stageColorsFile": "muralla-indie-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/muralla_indie_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/muralla-indie-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#1E4FC4"
+      },
+      "events": [
+        {
+          "id": "muralla-indie-2027-cartel-shinova",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHINOVA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muralla-indie-2027-cartel-nina-polaca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑA POLACA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muralla-indie-2027-cartel-mala-gestion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALA GESTIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "a0f7dff84e79df71fdc588cc084c03b2aea40b9e"
+    },
+    {
+      "festival": {
+        "id": "extremusika-2027",
+        "chatChannelID": "extremusika-2027",
+        "legacyIDs": [],
+        "name": "Extremúsika",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-04-29"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://extremusika.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://extremusika.es/entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+C%C3%A1ceres&ll=39.441936%2C-6.37195",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "extremusika-2027-events",
+        "stageColorsFile": "extremusika-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/extremusika_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/extremusika-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E5532D"
+      },
+      "events": [
+        {
+          "id": "extremusika-2027-cartel-alberto-gambino",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALBERTO GAMBINO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-alfredo-piedrafita",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALFREDO PIEDRAFITA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-ardo440",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ARDO440",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-awakate",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AWAKATE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-bala",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BALA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-bihotza",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BIHOTZA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-blake",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BLAKE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-boikot",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BOIKOT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-cache",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CACHÉ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-degolla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DEGOLLÁ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-el-bugg",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL BUGG",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-eva-saint",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EVA SAINT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-foyone",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FOYONE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-fusa-nocta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FUSA NOCTA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-gato-lopez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GATO LÓPEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-gato-ventura",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GATO VENTURA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-gatti",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GATTI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-gea",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GEA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-jarfaiter",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JARFAITER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-kaos-urbano",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KAOS URBANO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-kevin-wai",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KEVIN WAI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-kinky-bwoy",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KINKY BWOY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-la-gripe-y-tu",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA GRIPE Y TÚ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-la-pegatina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PEGATINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-laura-dsk",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LAURA DSK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-linaje",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LINAJE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-lorna",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LORNA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-los-restos-del-ebano",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS RESTOS DEL ÉBANO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-makiu",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAKIU",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-mala-reputacion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALA REPUTACIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-mava",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAVA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-mayo214",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAYO 214",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-me-fritos-the-gimme-cheetos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ME FRITOS & THE GIMME CHEETOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-metrika",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "METRIKA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-nerze-nz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NERZE NZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-raul-cabra-y-la-sukyband",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RAÚL CABRA Y LA SUKYBAND",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-reincidentes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REINCIDENTES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-saratoga",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SARATOGA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-sho-hai",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHO-HAI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-sinkope",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SÍNKOPE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-sober",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SÔBER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-soziedad-alkoholika",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOZIEDAD ALKOHOLIKA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-tk-mami",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TK MAMI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "extremusika-2027-cartel-tribade",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TRIBADE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "2463d501de04810e21407c9026047d93fcfa161a"
+    },
+    {
+      "festival": {
+        "id": "brisa-festival-2027",
+        "chatChannelID": "brisa-festival-2027",
+        "legacyIDs": [],
+        "name": "Brisa Festival",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-07-22"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.brisafestival.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.ingresse.com/brisa-festival-2027/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Dique+de+Levante%2C+Puerto+de+M%C3%A1laga&ll=36.711036%2C-4.414364",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "brisa-festival-2027-events",
+        "stageColorsFile": "brisa-festival-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/brisa_festival_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/brisa-festival-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#3FA7C9"
+      },
+      "events": [
+        {
+          "id": "brisa-festival-2027-cartel-editors",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EDITORS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-jorge-drexler",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JORGE DREXLER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-orishas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ORISHAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-vetusta-morla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VETUSTA MORLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-viva-suecia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIVA SUECIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-besmaya",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BESMAYA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-carlos-sadness",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARLOS SADNESS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-cycle",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CYCLE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-elyella",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELYELLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-hoonine",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HOONINE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-la-milagrosa",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA MILAGROSA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-los-romeos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS ROMEOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-nita",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NITA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-rata",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RATA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-repion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REPION",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-ruth",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RUTH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-sexy-zebras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEXY ZEBRAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-shinova",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHINOVA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-travis-birds",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TRAVIS BIRDS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-benzu",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BENZÚ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-calle-victoria",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CALLE VICTORIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-desorden",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DESORDEN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-ella-ray",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELLA RAY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-gran-premio",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GRAN PREMIO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-lavanda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LAVANDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-lucy-may",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUCY MAY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-reyes-santa",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REYES SANTA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brisa-festival-2027-cartel-yolan-postigo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "YOLAN POSTIGO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "2cd1a09417f184f2f2dbfcfb5a290d3d8094ac8d"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
