@@ -5155,7 +5155,7 @@
           "dia": "miercoles",
           "turno": "noche",
           "hora": "23:45",
-          "artista": "Zahara presenta ZAHARAVE: LITE",
+          "artista": "Zaharave",
           "escenario": "CRYSTAL"
         },
         {
@@ -5415,7 +5415,7 @@
           "escenario": "OMODA 1"
         }
       ],
-      "revision": "e49520b43cc3212ebc07cf87d137655a54432393"
+      "revision": "939c32c5afe5ccbe6c28560c5dc92cc6f0d4e09b"
     },
     {
       "festival": {
@@ -7312,7 +7312,7 @@
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ZAHARAVE",
+          "artista": "Zaharave",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
@@ -7676,7 +7676,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "73931afcfccdd24859c3aeadb864e03f3649282e"
+      "revision": "7b566f0dee29fbd3f6ab2d52d728dc979f2d8d8c"
     },
     {
       "festival": {
@@ -10161,7 +10161,7 @@
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ZAHARAVE",
+          "artista": "Zaharave",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
@@ -10173,7 +10173,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "03490513fb727ac72b641c9cfa7514207faf746c"
+      "revision": "922a128aea0cccbfb65de7e60755fb0f1df696fe"
     },
     {
       "festival": {
@@ -18500,6 +18500,1581 @@
         }
       ],
       "revision": "18313b8d9048d16a4bb9a8c107544981235bdb17"
+    },
+    {
+      "festival": {
+        "id": "spring-festival-2027",
+        "chatChannelID": "spring-festival-2027",
+        "legacyIDs": [],
+        "name": "Spring Festival",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-05-28"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://springalicante.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://springalicante.es/abonos/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Multiespacio+Rabasa%2C+Alicante&ll=38.377875%2C-0.507796",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "spring-festival-2027-events",
+        "stageColorsFile": "spring-festival-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/spring_festival_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/spring-festival-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E0605A"
+      },
+      "events": [
+        {
+          "id": "spring-festival-2027-cartel-viva-suecia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Viva Suecia",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-la-oreja-de-van-gogh",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La Oreja de Van Gogh",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-ivan-ferreiro",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Iván Ferreiro",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-zaharave",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Zaharave",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-veintiuno",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Veintiuno",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-mala-gestion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Mala Gestión",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-sean-frutos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Sean Frutos",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-hey-kid",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Hey Kid",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-denisdenis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Denisdenis",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "spring-festival-2027-cartel-carlos-ares",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Carlos Ares",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "87d7cd30ff50d8298246a613889736f0a2625617"
+    },
+    {
+      "festival": {
+        "id": "boombastic-asturias-2027",
+        "chatChannelID": "boombastic-asturias-2027",
+        "legacyIDs": [],
+        "name": "Boombastic Asturias",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-07-15"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://boombasticfestival.com/es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://enterticket.net/boombasticasturias2027/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Aer%C3%B3dromo+de+La+Morgal%2C+Llanera&ll=43.430859%2C-5.826567",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "boombastic-asturias-2027-events",
+        "stageColorsFile": "boombastic-asturias-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/boombastic_asturias_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/boombastic-asturias-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E8458B"
+      },
+      "events": [
+        {
+          "id": "boombastic-asturias-2027-cartel-amigo-de-artistas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AMIGO DE ARTISTAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-bardero-cro-homer",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BARDERO$ (CRO & HOMER)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-batanero",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BATANERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-blouk",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BLOUK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-bresh",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BRESH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-caro-caxi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CARO CAXI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-casa-pepa",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CASA PEPA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-eladio-carrion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELADIO CARRION",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-exti",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EXTI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-grecas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GRECAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-hecky",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HECKY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-j-abecia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "J ABECIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-javi-crespo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JAVI CRESPO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-john-po",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JOHN PÕ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-khea",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KHEA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-kristina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KRISTINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-lorna",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LORNA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-la-pantera",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PANTERA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-lupsi-dj-set",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUPSI DJ SET",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-lit-killah",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LIT KILLAH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-lucia-reina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUCIA REINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-lucho-rk",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUCHO RK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-lucky-brown",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUCKY BROWN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-metrika",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "METRIKA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-ovy-on-the-drums",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "OVY ON THE DRUMS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-poleg",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "POLEG",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-reality",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REALITY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-rels-b",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RELS B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-tana-donna",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TANA DONNA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-trueno",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TRUENO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-varo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VARO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-vius",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VIUS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-xtina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "XTINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-yapi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "YAPI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "boombastic-asturias-2027-cartel-ysy-a",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "YSY A",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "ee062cf915ed211db3d567e2dea27227bdc94420"
+    },
+    {
+      "festival": {
+        "id": "muac-fest-2027",
+        "chatChannelID": "muac-fest-2027",
+        "legacyIDs": [],
+        "name": "MUAC Fest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-09-03"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://muacfest.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://link.dice.fm/f5edb3379be0",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Cortijo+del+Conde%2C+Granada&ll=37.200008%2C-3.654788",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "muac-fest-2027-events",
+        "stageColorsFile": "muac-fest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/muac_fest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/muac-fest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E53935"
+      },
+      "events": [
+        {
+          "id": "muac-fest-2027-cartel-lucho-rk",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUCHO RK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-los-delinquentes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS DELINQÜENTES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-la-plazuela",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PLAZUELA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-mvrk",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MVRK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-ptazeta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PTAZETA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-sidecars",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDECARS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-nena-daconte",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NENA DACONTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-miss-caffeina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MISS CAFFEINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-varry-brava",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VARRY BRAVA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-polo-nandez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "POLO NÁNDEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-cervatana",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CERVATANA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-sabah",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SABAH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-rodrigo-fenix",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RODRIGO FENIX",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "ed95cfa9c996c5c6fef61f49b0f675cc7aa1489f"
+    },
+    {
+      "festival": {
+        "id": "sonrias-baixas-2027",
+        "chatChannelID": "sonrias-baixas-2027",
+        "legacyIDs": [],
+        "name": "SonRías Baixas",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-05"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.sonriasbaixas.info/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.sonriasbaixas.info/pages/entradas",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Multiusos+da+Estacada%2C+Bueu&ll=42.323967%2C-8.787309",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "sonrias-baixas-2027-events",
+        "stageColorsFile": "sonrias-baixas-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/sonrias_baixas_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sonrias-baixas-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E2574C"
+      },
+      "events": [
+        {
+          "id": "sonrias-baixas-2027-cartel-los-delinquentes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS DELINQÜENTES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonrias-baixas-2027-cartel-fillas-de-cassandra",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FILLAS DE CASSANDRA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonrias-baixas-2027-cartel-nina-polaca",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑA POLACA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sonrias-baixas-2027-cartel-tenda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TENDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "de95f35f7cd3411eb5d8f535e496bb1ae7f0d198"
+    },
+    {
+      "festival": {
+        "id": "planeta-sound-2027",
+        "chatChannelID": "planeta-sound-2027",
+        "legacyIDs": [],
+        "name": "Planeta Sound",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-07-09"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://planetasound.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://planetasound.com/entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Parque+del+Oeste%2C+Ponferrada&ll=42.556924%2C-6.613679",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "planeta-sound-2027-events",
+        "stageColorsFile": "planeta-sound-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/planeta_sound_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/planeta-sound-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#1E88C8"
+      },
+      "events": [
+        {
+          "id": "planeta-sound-2027-cartel-carlos-ares",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Carlos Ares",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-barry-b",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Barry B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-leire-martinez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Leire Martínez",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-alcala-norte",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Alcalá Norte",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-marlena",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Marlena",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-puno-dragon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Puño Dragón",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-rata",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Rata",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-the-rapants",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "The Rapants",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-tenda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Tenda",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-sobrezero",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Sobrezero",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-begut",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Begut",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-javi-chapela",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Javi Chapela",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-la-azotea",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "La Azotea",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-jaguayano",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Jaguayano",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-billman",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Billman",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-gekko",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Gekko",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-dani-del-lio",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Dani del Lío",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-mr-kitos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Mr.Kitos",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-hawkins",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Hawkins",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "planeta-sound-2027-cartel-tusty",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Tusty",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "e69f44b3cedd418e2658e4261b836adb82fbff1b"
+    },
+    {
+      "festival": {
+        "id": "juergas-rock-festival-2027",
+        "chatChannelID": "juergas-rock-festival-2027",
+        "legacyIDs": [],
+        "name": "Juergas Rock Festival",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-04"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://thejuergasrockfestival.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.enterticket.es/eventos/juergas-rock-festival-2027-336482",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Calle+Camino+Ingenio%2C+Adra&ll=36.745689%2C-3.01231",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "juergas-rock-festival-2027-events",
+        "stageColorsFile": "juergas-rock-festival-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/juergas_rock_festival_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/juergas-rock-festival-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#D9472B"
+      },
+      "events": [
+        {
+          "id": "juergas-rock-festival-2027-cartel-sfdk",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SFDK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-fat-dog",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FAT DOG",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-house-of-protection",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HOUSE OF PROTECTION",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-non-servium",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NON SERVIUM",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-bob-vylan",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BOB VYLAN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-la-pegatina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PEGATINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-narco",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NARCO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-lendakaris-muertos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LENDAKARIS MUERTOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-la-elite",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA ÉLITE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-iseo-dodosound",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ISEO & DODOSOUND",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-segis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEGIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-kaos-urbano",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KAOS URBANO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-benito-kamelas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BENITO KAMELAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-def-con-dos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DEF CON DOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-reincidentes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REINCIDENTES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-periferia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PERIFERIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-deekline",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DEEKLINE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-la-perra-blanco",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PERRA BLANCO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "juergas-rock-festival-2027-cartel-vandal",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VANDAL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "75e926332657f1a2649fa9ef2d5b418e0f75eb35"
+    },
+    {
+      "festival": {
+        "id": "rocanrola-2027",
+        "chatChannelID": "rocanrola-2027",
+        "legacyIDs": [],
+        "name": "Rocanrola",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-04-29"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://rocanrola.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://rocanrola.com/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Multiespacio+Rabasa%2C+Alicante&ll=38.377875%2C-0.507796",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "rocanrola-2027-events",
+        "stageColorsFile": "rocanrola-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/rocanrola_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/rocanrola-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E8501E"
+      },
+      "events": [
+        {
+          "id": "rocanrola-2027-cartel-hijos-de-la-ruina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HIJOS DE LA RUINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-kaze",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KAZE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-fernandocosta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FERNANDOCOSTA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-grecas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GRECAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-hoke",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HOKE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-hard-gz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HARD GZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-space-hammu",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SPACE HAMMU",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-blake",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BLAKE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-al-safir",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AL SAFIR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-sho-hai",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHO-HAI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-mucho-muchacho",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MUCHO MUCHACHO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-foyone",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FOYONE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-fyahbwoy",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FYAHBWOY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-reality",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "REALITY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-nikone",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIKONE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-midas-alonso",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MIDAS ALONSO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-nadal015",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NADAL015",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-denom",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DENOM",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-cheb-ruben",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CHEB RUBËN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-sharif",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHARIF",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-matasvandals",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MATASVANDALS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-faenna",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FAENNA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-miranda",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MIRANDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-victor-rutty",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VÍCTOR RUTTY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-falsalarma",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FALSALARMA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-krisan",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KRISAN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-dollar-selmouni",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DOLLAR SELMOUNI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-shotta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHOTTA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-rapsusklei",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RAPSUSKLEI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-piezas-jayder",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PIEZAS & JAYDER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-ambkor",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AMBKOR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-las-ninyas-del-corro",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LAS NINYAS DEL CORRO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-losninosdelaconce",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOSNIÑOSDELACONCE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-rade",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RADE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-jaloner-dabe",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JALONER & DABE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-shoda-monkas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHODA MONKAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-losninosdelcaminito",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOSNIÑOSDELCAMINITO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-zpu",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ZPU",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-sosad",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOSAD",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-sofia-gabanna",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOFÍA GABANNA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-ezvit-810",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EZVIT 810",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-sule-b",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SULE B",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-jime",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JIME",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-zenit",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ZÉNIT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-tribade",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TRIBADE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-lasole",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LASOLE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-darmo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DARMO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-doble0",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DOBLE0",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-javi-bambini",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JAVI BAMBINI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-elane",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELANE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-baron-850",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BARON 850",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-azze",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AZZE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "rocanrola-2027-cartel-varo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VARO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "8a3e8f86a18ffe2d303b3969fe2c42b01ae910d4"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
