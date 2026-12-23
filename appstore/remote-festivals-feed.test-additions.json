@@ -18992,7 +18992,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Cortijo+del+Conde%2C+Granada&ll=37.200008%2C-3.654788",
+            "url": "https://www.google.com/maps/search/?api=1&query=MUAC+Fest%2C+Granada&ll=37.200008%2C-3.654788",
             "systemImage": "location"
           }
         ],
@@ -19110,7 +19110,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "ed95cfa9c996c5c6fef61f49b0f675cc7aa1489f"
+      "revision": "5951bac0340e0259da6dcf604e92034cb42e545c"
     },
     {
       "festival": {
@@ -19145,7 +19145,7 @@
           },
           {
             "title": "Ubicacion del Recinto",
-            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Multiusos+da+Estacada%2C+Bueu&ll=42.323967%2C-8.787309",
+            "url": "https://www.google.com/maps/search/?api=1&query=SonR%C3%ADas+Baixas%2C+Bueu&ll=42.323967%2C-8.787309",
             "systemImage": "location"
           }
         ],
@@ -19191,7 +19191,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "de95f35f7cd3411eb5d8f535e496bb1ae7f0d198"
+      "revision": "01a2a1fcb43f7580bc0f6e67eaa2d6ecb51b1577"
     },
     {
       "festival": {
