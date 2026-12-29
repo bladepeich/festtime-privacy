@@ -14030,7 +14030,7 @@
         "eventsFile": "santander-music-2027-events",
         "stageColorsFile": "santander-music-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/santander_music_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/santander-music-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/santander-music-2027.webp?v=20261229"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C0392B"
@@ -14075,9 +14075,57 @@
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "PUÑO DRAGÓN",
           "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-sexy-zebras",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEXY ZEBRAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-cupido",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CUPIDO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-modelo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MODELO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-chicle",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CHICLE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-ninos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "santander-music-2027-cartel-nico",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NICO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "9bb164844fc4b0ea7aa9ea345625d77735817a17"
+      "revision": "6e9abb4e0fffd67a8c46b2e84b43c62ebdb0b1a0"
     },
     {
       "festival": {
@@ -20075,6 +20123,929 @@
         }
       ],
       "revision": "8a3e8f86a18ffe2d303b3969fe2c42b01ae910d4"
+    },
+    {
+      "festival": {
+        "id": "gran-reserva-festival-2027",
+        "chatChannelID": "gran-reserva-festival-2027",
+        "legacyIDs": [],
+        "name": "Gran Reserva Festival",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-06-25"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://granreservafestival.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://granreservafestival.es/entradas",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Parque+del+Cidacos%2C+Calahorra&ll=42.299101%2C-1.962472",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "gran-reserva-festival-2027-events",
+        "stageColorsFile": "gran-reserva-festival-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/gran_reserva_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/gran-reserva-festival-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E2453C"
+      },
+      "events": [
+        {
+          "id": "gran-reserva-festival-2027-cartel-vetusta-morla",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Vetusta Morla",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gran-reserva-festival-2027-cartel-starsailor",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Starsailor",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gran-reserva-festival-2027-cartel-extasis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Éxtasis",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "gran-reserva-festival-2027-cartel-sarria",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "Sarria",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "eaafc9ca18c6bc1048666bcbf33b293a372f31ed"
+    },
+    {
+      "festival": {
+        "id": "abejarock-2027",
+        "chatChannelID": "abejarock-2027",
+        "legacyIDs": [],
+        "name": "AbejaRock",
+        "year": 2027,
+        "days": [
+          {
+            "id": "jueves",
+            "displayName": "Jue 29",
+            "calendarDate": "2027-07-29"
+          },
+          {
+            "id": "cartel",
+            "displayName": "Vie y Sab",
+            "calendarDate": "2027-07-30"
+          },
+          {
+            "id": "vermu",
+            "displayName": "Vermú Sab",
+            "calendarDate": "2027-07-31"
+          }
+        ],
+        "defaultDayID": "jueves",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "jueves": "noche",
+          "cartel": "noche",
+          "vermu": "dia"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.abejarock.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://woutick.com/es/entradas/abejarock-2027",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+B%C3%A9jar%2C+B%C3%A9jar&ll=40.382848%2C-5.752252",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "abejarock-2027-events",
+        "stageColorsFile": "abejarock-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/abejarock_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/abejarock-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#F2C200",
+        "TERRAZA LOS PINOS": "#7E57C2",
+        "VERMÚ": "#26A69A"
+      },
+      "events": [
+        {
+          "id": "abejarock-2027-jueves-sinaia",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SINAIA",
+          "escenario": "TERRAZA LOS PINOS"
+        },
+        {
+          "id": "abejarock-2027-jueves-asistencia-injustifikada",
+          "dia": "jueves",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ASISTENCIA INJUSTIFIKADA",
+          "escenario": "TERRAZA LOS PINOS"
+        },
+        {
+          "id": "abejarock-2027-cartel-lendakaris-muertos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LENDAKARIS MUERTOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-kaos-urbano",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KAOS URBANO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-sons-of-aguirre-scila",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SONS OF AGUIRRE & SCILA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-segis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEGIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-benito-kamelas",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BENITO KAMELAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-el-ultimo-ke-zierre",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL ÚLTIMO KE ZIERRE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-envidia-kotxina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ENVIDIA KOTXINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-no-konforme",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NO KONFORME",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-mala-reputacion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MALA REPUTACIÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-periferia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PERIFERIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-kamikazes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KAMIKAZES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-catalina-grande-pinon-pequeno",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CATALINA GRANDE PIÑÓN PEQUEÑO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-cartel-campamento-lumbre",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CAMPAMENTO LUMBRE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "abejarock-2027-vermu-chingo-kids",
+          "dia": "vermu",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CHINGO KIDS",
+          "escenario": "VERMÚ"
+        },
+        {
+          "id": "abejarock-2027-vermu-quartet-tarantino",
+          "dia": "vermu",
+          "turno": "dia",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "QUARTET TARANTINO",
+          "escenario": "VERMÚ"
+        }
+      ],
+      "revision": "40a5e3bae7b0f45adfde7bcb38cfa608ba86fcb0"
+    },
+    {
+      "festival": {
+        "id": "musicamino-2027",
+        "chatChannelID": "musicamino-2027",
+        "legacyIDs": [],
+        "name": "Musicamino",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-06-25"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.musicamino.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.musicamino.com/entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Palacio+de+Arganza%2C+Villafranca+del+Bierzo&ll=42.60975%2C-6.806794",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "musicamino-2027-events",
+        "stageColorsFile": "musicamino-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/musicamino_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/musicamino-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#2B6CB0"
+      },
+      "events": [
+        {
+          "id": "musicamino-2027-cartel-sidonie",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDONIE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "musicamino-2027-cartel-extasis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ÉXTASIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "musicamino-2027-cartel-vangoura",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VANGOURA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "musicamino-2027-cartel-palo-domado",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PALO DOMADO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "29db165c0d6074790e19803ffd6fc05a202ea014"
+    },
+    {
+      "festival": {
+        "id": "oh-see-malaga-2027",
+        "chatChannelID": "oh-see-malaga-2027",
+        "legacyIDs": [],
+        "name": "Oh, See! Málaga",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-05-21"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://ohseemalaga.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://ohseemalaga.com/entradas/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Auditorio+Municipal+de+M%C3%A1laga%2C+M%C3%A1laga&ll=36.698681%2C-4.465805",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "oh-see-malaga-2027-events",
+        "stageColorsFile": "oh-see-malaga-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/oh_see_malaga_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/oh-see-malaga-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E5679C",
+        "OH,SEE! CLUB": "#7E57C2"
+      },
+      "events": [
+        {
+          "id": "oh-see-malaga-2027-cartel-091",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "091",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-aiko-el-grupo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AIKO EL GRUPO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-belako",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BELAKO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-elfos-del-rocio",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELFOS DEL ROCÍO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-extasis",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ÉXTASIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-ivan-ferreiro",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "IVÁN FERREIRO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-juancasupersub-dj",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JUANCASUPERSUB DJ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-miss-caffeina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MISS CAFFEINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-puno-dragon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PUÑO DRAGÓN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-sarria",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SARRIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-sean-frutos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEAN FRUTOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-shego",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHEGO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-sobrezero",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOBREZERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-dj-bee",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ BEE",
+          "escenario": "OH,SEE! CLUB"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-dj-coco",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DJ COCO",
+          "escenario": "OH,SEE! CLUB"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-fer-xplosion",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FER XPLOSION",
+          "escenario": "OH,SEE! CLUB"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-hinojo-plata",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "HINOJO PLATA",
+          "escenario": "OH,SEE! CLUB"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-javi-frias",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JAVI FRIAS",
+          "escenario": "OH,SEE! CLUB"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-jil-jilala",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JIL JILALA",
+          "escenario": "OH,SEE! CLUB"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-silvia-zaragoza",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SILVIA ZARAGOZA",
+          "escenario": "OH,SEE! CLUB"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-tone-tunes",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TONE TUNES",
+          "escenario": "OH,SEE! CLUB"
+        },
+        {
+          "id": "oh-see-malaga-2027-cartel-yiuniqa",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "YIUNIQA",
+          "escenario": "OH,SEE! CLUB"
+        }
+      ],
+      "revision": "8846d873d7cc5b879a7d37778f2adc0f69f0bc50"
+    },
+    {
+      "festival": {
+        "id": "brava-madrid-2027",
+        "chatChannelID": "brava-madrid-2027",
+        "legacyIDs": [],
+        "name": "Brava Madrid",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-09-17"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://bravamadrid.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://bravamadrid.com/abonos",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Caja+M%C3%A1gica%2C+Madrid&ll=40.368816%2C-3.684433",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "brava-madrid-2027-events",
+        "stageColorsFile": "brava-madrid-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/brava_madrid_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/brava-madrid-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E040A0"
+      },
+      "events": [
+        {
+          "id": "brava-madrid-2027-cartel-nicole-scherzinger",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NICOLE SCHERZINGER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brava-madrid-2027-cartel-s-club",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "S CLUB",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brava-madrid-2027-cartel-melanie-c-dj-set",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MELANIE C (DJ SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brava-madrid-2027-cartel-the-wanted-2-0",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE WANTED 2.0",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brava-madrid-2027-cartel-marina-satti",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARINA SATTI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "brava-madrid-2027-cartel-nebulossa",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NEBULOSSA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "7bedec0db841d1352d732f3e7d9b16dc9589238d"
+    },
+    {
+      "festival": {
+        "id": "baltimore-live-2027",
+        "chatChannelID": "baltimore-live-2027",
+        "legacyIDs": [],
+        "name": "Baltimore Live",
+        "year": 2027,
+        "days": [
+          {
+            "id": "ene22",
+            "displayName": "22 Ene",
+            "calendarDate": "2027-01-22"
+          },
+          {
+            "id": "ene27",
+            "displayName": "27 Ene",
+            "calendarDate": "2027-01-27"
+          },
+          {
+            "id": "ene29",
+            "displayName": "29 Ene",
+            "calendarDate": "2027-01-29"
+          },
+          {
+            "id": "ene30",
+            "displayName": "30 Ene",
+            "calendarDate": "2027-01-30"
+          },
+          {
+            "id": "feb05",
+            "displayName": "5 Feb",
+            "calendarDate": "2027-02-05"
+          },
+          {
+            "id": "feb11",
+            "displayName": "11 Feb",
+            "calendarDate": "2027-02-11"
+          },
+          {
+            "id": "feb12",
+            "displayName": "12 Feb",
+            "calendarDate": "2027-02-12"
+          },
+          {
+            "id": "feb13",
+            "displayName": "13 Feb",
+            "calendarDate": "2027-02-13"
+          },
+          {
+            "id": "feb19",
+            "displayName": "19 Feb",
+            "calendarDate": "2027-02-19"
+          },
+          {
+            "id": "feb26",
+            "displayName": "26 Feb",
+            "calendarDate": "2027-02-26"
+          },
+          {
+            "id": "feb27",
+            "displayName": "27 Feb",
+            "calendarDate": "2027-02-27"
+          },
+          {
+            "id": "mar12",
+            "displayName": "12 Mar",
+            "calendarDate": "2027-03-12"
+          },
+          {
+            "id": "abr09",
+            "displayName": "9 Abr",
+            "calendarDate": "2027-04-09"
+          },
+          {
+            "id": "abr17",
+            "displayName": "17 Abr",
+            "calendarDate": "2027-04-17"
+          }
+        ],
+        "defaultDayID": "ene22",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "ene22": "noche",
+          "ene27": "noche",
+          "ene29": "noche",
+          "ene30": "noche",
+          "feb05": "noche",
+          "feb11": "noche",
+          "feb12": "noche",
+          "feb13": "noche",
+          "feb19": "noche",
+          "feb26": "noche",
+          "feb27": "noche",
+          "mar12": "noche",
+          "abr09": "noche",
+          "abr17": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://baltimorelivemarmarela.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://baltimorelivemarmarela.es/cartel-2/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Marmarela%2C+Alicante&ll=38.337276%2C-0.478474",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "baltimore-live-2027-events",
+        "stageColorsFile": "baltimore-live-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/baltimore_live_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/baltimore-live-2027.webp"
+      },
+      "stageColors": {
+        "SALA MARMARELA": "#D9577F"
+      },
+      "events": [
+        {
+          "id": "baltimore-live-2027-ene22-nina-polaca",
+          "dia": "ene22",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑA POLACA",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-ene27-siloe",
+          "dia": "ene27",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SILOÉ",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-ene29-siloe",
+          "dia": "ene29",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SILOÉ",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-ene30-siloe",
+          "dia": "ene30",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SILOÉ",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-feb05-barry-b",
+          "dia": "feb05",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BARRY B",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-feb11-metrika",
+          "dia": "feb11",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "METRIKA",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-feb12-xoel-lopez",
+          "dia": "feb12",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "XOEL LÓPEZ",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-feb13-paula-mattheus",
+          "dia": "feb13",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PAULA MATTHEUS",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-feb19-pignoise",
+          "dia": "feb19",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PIGNOISE",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-feb26-alvaro-de-luna",
+          "dia": "feb26",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ÁLVARO DE LUNA",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-feb27-mafalda-cardenal",
+          "dia": "feb27",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MAFALDA CARDENAL",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-mar12-siempre-heroes",
+          "dia": "mar12",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIEMPRE HÉROES",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-abr09-la-perra-blanco",
+          "dia": "abr09",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PERRA BLANCO",
+          "escenario": "SALA MARMARELA"
+        },
+        {
+          "id": "baltimore-live-2027-abr17-albert-pla",
+          "dia": "abr17",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALBERT PLA",
+          "escenario": "SALA MARMARELA"
+        }
+      ],
+      "revision": "d10b8ab76d47c1a947e7fd85e2918bbdb7013ea3"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
