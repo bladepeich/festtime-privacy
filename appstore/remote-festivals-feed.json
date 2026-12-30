@@ -6546,15 +6546,27 @@
         "year": 2027,
         "days": [
           {
-            "id": "cartel",
-            "displayName": "Cartel",
+            "id": "jueves",
+            "displayName": "Jue 25",
             "calendarDate": "2027-03-25"
+          },
+          {
+            "id": "viernes",
+            "displayName": "Vie 26",
+            "calendarDate": "2027-03-26"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 27",
+            "calendarDate": "2027-03-27"
           }
         ],
-        "defaultDayID": "cartel",
+        "defaultDayID": "jueves",
         "defaultShift": "noche",
         "forcedShiftByDay": {
-          "cartel": "noche"
+          "jueves": "noche",
+          "viernes": "noche",
+          "sabado": "noche"
         },
         "favoriteIDAliases": {},
         "menuOptions": [
@@ -6576,383 +6588,127 @@
         ],
         "eventsFile": "sansan-festival-2027-events",
         "stageColorsFile": "sansan-festival-2027-stage-colors",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sansan-festival-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/sansan-festival-2027.webp?v=20261230"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C9A44C"
       },
       "events": [
         {
-          "id": "sansan-festival-2027-vetusta-morla",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "VETUSTA MORLA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-lori-meyers",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LORI MEYERS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-ivan-ferreiro-desde-piratas-hasta-hoy",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "IVÁN FERREIRO (DESDE PIRATAS HASTA HOY)",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-la-pegatina",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LA PEGATINA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-sexy-zebras",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SEXY ZEBRAS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "sansan-festival-2027-shinova",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "SHINOVA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-zaharave",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "Zaharave",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "sansan-festival-2027-alcala-norte",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "ALCALÁ NORTE",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-el-mato-a-un-policia-motorizado",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "EL MATO A UN POLICIA MOTORIZADO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-bestia-bebe",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "BESTIA BEBÉ",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-cala-vento",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "CALA VENTO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-el-zar",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "EL ZAR",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-los-punsetes",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LOS PUNSETES",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-nina-polaca",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "NIÑA POLACA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-parquesvr",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "PARQUESVR",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-rufus-t-firefly",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "RUFUS T. FIREFLY",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "sansan-festival-2027-sidonie",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "SIDONIE",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-sobrezero",
-          "dia": "cartel",
+          "id": "sansan-festival-2027-zaharave",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SOBREZERO",
+          "artista": "Zaharave",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-triangulo-de-amor-bizarro",
-          "dia": "cartel",
+          "id": "sansan-festival-2027-parquesvr",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "TRIÁNGULO DE AMOR BIZARRO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-vera-fauna",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "VERA FAUNA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-aiko-el-grupo",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "AIKO EL GRUPO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-begut",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "BEGUT",
+          "artista": "PARQUESVR",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
           "id": "sansan-festival-2027-el-diablo-de-shanghai",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "EL DIABLO DE SHANGHAI",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-el-nido",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "EL NIDO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-fatal",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "FATAL",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "sansan-festival-2027-la-126",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "LA 126",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-linze",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LINZE",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-los-estanques",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LOS ESTANQUES",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "sansan-festival-2027-mala-gestion",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "MALA GESTIÓN",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-merina-gris",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "MERINA GRIS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-ona-mafalda",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ONA MAFALDA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "sansan-festival-2027-oslo-ovnies",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "OSLO OVNIES",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-paco-pecado",
-          "dia": "cartel",
+          "id": "sansan-festival-2027-rufus-t-firefly",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "PACO PECADO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-perfecto-miserable",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "PERFECTO MISERABLE",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-pipiolas",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "PIPIOLAS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-rata",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "RATA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-shego",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SHEGO",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-tenda",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "TENDA",
+          "artista": "RUFUS T. FIREFLY",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
           "id": "sansan-festival-2027-toldos-verdes",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "TOLDOS VERDES",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-vangoura",
-          "dia": "cartel",
+          "id": "sansan-festival-2027-triangulo-de-amor-bizarro",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "VANGOURA",
+          "artista": "TRIÁNGULO DE AMOR BIZARRO",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
           "id": "sansan-festival-2027-groc-talent-ganador-concurso-2027",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "GROC TALENT (GANADOR CONCURSO 2027)",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-alex-curreya",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ALEX CURREYA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-andy-grey",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ANDY GREY",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "sansan-festival-2027-bita",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "BITA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "sansan-festival-2027-cate",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "CATE",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "sansan-festival-2027-ella-pincha-sola",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ELLA PINCHA SOLA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "sansan-festival-2027-john-core-b2b-qsade",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "JOHN CORE B2B QSADE",
@@ -6960,7 +6716,7 @@
         },
         {
           "id": "sansan-festival-2027-kid-rizzo",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "KID RIZZO",
@@ -6968,15 +6724,143 @@
         },
         {
           "id": "sansan-festival-2027-mr-kitos",
-          "dia": "cartel",
+          "dia": "jueves",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "MR.KITOS",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
+          "id": "sansan-festival-2027-lori-meyers",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LORI MEYERS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-sexy-zebras",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SEXY ZEBRAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-el-mato-a-un-policia-motorizado",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL MATO A UN POLICIA MOTORIZADO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-rata",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RATA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-shego",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SHEGO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-bestia-bebe",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BESTIA BEBÉ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-el-zar",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL ZAR",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-merina-gris",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MERINA GRIS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-ona-mafalda",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ONA MAFALDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-perfecto-miserable",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PERFECTO MISERABLE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-pipiolas",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PIPIOLAS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-sobrezero",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SOBREZERO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-tenda",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TENDA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-vera-fauna",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VERA FAUNA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-andy-grey",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ANDY GREY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-ella-pincha-sola",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELLA PINCHA SOLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
           "id": "sansan-festival-2027-popi-sito",
-          "dia": "cartel",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "POPI&SITO",
@@ -6984,22 +6868,150 @@
         },
         {
           "id": "sansan-festival-2027-ravepop",
-          "dia": "cartel",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "RAVEPOP",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
+          "id": "sansan-festival-2027-vetusta-morla",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VETUSTA MORLA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-ivan-ferreiro-desde-piratas-hasta-hoy",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "IVÁN FERREIRO (DESDE PIRATAS HASTA HOY)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-la-pegatina",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PEGATINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-nina-polaca",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NIÑA POLACA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-cala-vento",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CALA VENTO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-aiko-el-grupo",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "AIKO EL GRUPO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-begut",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BEGUT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-el-nido",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EL NIDO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-fatal",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FATAL",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-linze",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LINZE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-los-estanques",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS ESTANQUES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-los-punsetes",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS PUNSETES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-paco-pecado",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PACO PECADO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-vangoura",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VANGOURA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-alex-curreya",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ALEX CURREYA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "sansan-festival-2027-cate",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CATE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
           "id": "sansan-festival-2027-toxicosmos",
-          "dia": "cartel",
+          "dia": "sabado",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "TOXICOSMOS",
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "7b566f0dee29fbd3f6ab2d52d728dc979f2d8d8c"
+      "revision": "ae90c0745b9ba4f437965d0848e6c23a55f8161c"
     },
     {
       "festival": {
@@ -11382,14 +11394,32 @@
         "year": 2027,
         "days": [
           {
+            "id": "viernes",
+            "displayName": "Vie 09",
+            "calendarDate": "2027-07-09"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 10",
+            "calendarDate": "2027-07-10"
+          },
+          {
+            "id": "domingo",
+            "displayName": "Dom 11",
+            "calendarDate": "2027-07-11"
+          },
+          {
             "id": "cartel",
-            "displayName": "Cartel",
+            "displayName": "Por confirmar",
             "calendarDate": "2027-07-09"
           }
         ],
-        "defaultDayID": "cartel",
+        "defaultDayID": "viernes",
         "defaultShift": "noche",
         "forcedShiftByDay": {
+          "viernes": "noche",
+          "sabado": "noche",
+          "domingo": "dia",
           "cartel": "noche"
         },
         "favoriteIDAliases": {},
@@ -11419,51 +11449,99 @@
       },
       "events": [
         {
-          "id": "el-milanito-2027-puno-dragon",
-          "dia": "cartel",
+          "id": "el-milanito-2027-la-azotea",
+          "dia": "viernes",
           "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
+          "hora": "21:00",
+          "artista": "LA AZOTEA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-puno-dragon",
+          "dia": "viernes",
+          "turno": "noche",
+          "hora": "23:00",
           "artista": "PUÑO DRAGÓN",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
           "id": "el-milanito-2027-modelo",
-          "dia": "cartel",
+          "dia": "viernes",
           "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
+          "hora": "01:00",
           "artista": "MODELO",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "el-milanito-2027-miss-caffeina",
-          "dia": "cartel",
+          "id": "el-milanito-2027-levitants",
+          "dia": "sabado",
           "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "MISS CAFFEINA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "el-milanito-2027-santero-los-muchachos",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SANTERO LOS MUCHACHOS",
+          "hora": "19:00",
+          "artista": "LEVITANTS",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
           "id": "el-milanito-2027-amatria",
-          "dia": "cartel",
+          "dia": "sabado",
           "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
+          "hora": "23:00",
           "artista": "AMATRIA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "el-milanito-2027-la-azotea",
+          "id": "el-milanito-2027-miss-caffeina",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "01:00",
+          "artista": "MISS CAFFEINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-la-liga-rural-pride",
+          "dia": "domingo",
+          "turno": "dia",
+          "hora": "14:30",
+          "artista": "LA LIGA RURAL PRIDE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-chinches-djs",
+          "dia": "domingo",
+          "turno": "dia",
+          "hora": "16:00",
+          "artista": "CHINCHES DJ'S",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-tere",
+          "dia": "domingo",
+          "turno": "dia",
+          "hora": "18:00",
+          "artista": "TERE!",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-santero-los-muchachos",
+          "dia": "domingo",
+          "turno": "dia",
+          "hora": "20:00",
+          "artista": "SANTERO LOS MUCHACHOS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-david-van-bylen",
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LA AZOTEA",
+          "artista": "DAVID VAN BYLEN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "el-milanito-2027-mr-kitos",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MR.KITOS",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
@@ -11483,63 +11561,15 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "el-milanito-2027-levitants",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LEVITANTS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "el-milanito-2027-chinches-djs",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "CHINCHES DJ'S",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "el-milanito-2027-la-liga-rural-pride",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LA LIGA RURAL PRIDE",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "el-milanito-2027-david-van-bylen",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "DAVID VAN BYLEN",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "el-milanito-2027-tere",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "TERE!",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "el-milanito-2027-dj-s-fran-tapias-alberto-villa",
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "DJ'S FRAN TAPIAS & ALBERTO VILLA",
           "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "el-milanito-2027-mr-kitos",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "MR.KITOS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "0c70dcd05103b7a3181111813f1693be3572b9fb"
+      "revision": "9ef279eb35a2398a5173c79bb4fa0ff9011d56c0"
     },
     {
       "festival": {
@@ -14485,7 +14515,7 @@
         "eventsFile": "ouren-sound-fest-2027-events",
         "stageColorsFile": "ouren-sound-fest-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/ouren_sound_fest_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/ouren-sound-fest-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/ouren-sound-fest-2027.webp?v=20261230"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#C8323A"
@@ -14564,19 +14594,19 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
+          "id": "ouren-sound-fest-2027-sabado-xoel-lopez",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "XOEL LÓPEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
           "id": "ouren-sound-fest-2027-sabado-ariel-rot",
           "dia": "sabado",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "ARIEL ROT",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "ouren-sound-fest-2027-sabado-xoel-lopez",
-          "dia": "sabado",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "XOEL LOPEZ",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
@@ -14628,7 +14658,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "31cd3763e8c1b44bc371e7b68e8da46871dd8405"
+      "revision": "b59b8a5abcb381c739f11b71394b3ac67a22d9ed"
     },
     {
       "festival": {
@@ -14676,7 +14706,7 @@
         "eventsFile": "en-vivo-festival-2027-events",
         "stageColorsFile": "en-vivo-festival-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/en_vivo_festival_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/en-vivo-festival-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/en-vivo-festival-2027.webp?v=20261230"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#F4D97A"
@@ -14731,7 +14761,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "984fdeb95a6545839703a1eaaab99a258ed9a907"
+      "revision": "59f13b20cf37771e70033d4d142ba9c74b733e74"
     },
     {
       "festival": {
