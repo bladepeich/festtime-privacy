@@ -18342,7 +18342,7 @@
         "eventsFile": "spring-festival-2027-events",
         "stageColorsFile": "spring-festival-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/spring_festival_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/spring-festival-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/spring-festival-2027.webp?v=20270102"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#E0605A"
@@ -18429,7 +18429,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "87d7cd30ff50d8298246a613889736f0a2625617"
+      "revision": "8ff295dadfe5ef4dc879e2e8d0245cf8ecfea208"
     },
     {
       "festival": {
@@ -20565,6 +20565,14 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
+          "id": "brava-madrid-2027-cartel-la-zowi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA ZOWI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
           "id": "brava-madrid-2027-cartel-nebulossa",
           "dia": "cartel",
           "turno": "noche",
@@ -20573,7 +20581,7 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "7bedec0db841d1352d732f3e7d9b16dc9589238d"
+      "revision": "2ec95b9153c44ca64922f9ee18f16758fc4426df"
     },
     {
       "festival": {
