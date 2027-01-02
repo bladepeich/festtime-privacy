@@ -1087,12 +1087,36 @@
         "eventsFile": "coca-cola-music-experience-2027-events",
         "stageColorsFile": "coca-cola-music-experience-2027-stage-colors",
         "festivalLogoURL": "",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/coca-cola-music-experience-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/coca-cola-music-experience-2027.webp?v=20270102"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#E41E2B"
       },
       "events": [
+        {
+          "id": "coca-cola-music-experience-2027-cartel-benson-boone",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "BENSON BOONE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "coca-cola-music-experience-2027-cartel-anitta",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ANITTA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "coca-cola-music-experience-2027-cartel-rvfv",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RVFV",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
         {
           "id": "coca-cola-music-experience-2027-cartel-delaossa",
           "dia": "cartel",
@@ -1110,23 +1134,23 @@
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "coca-cola-music-experience-2027-cartel-rvfv",
+          "id": "coca-cola-music-experience-2027-cartel-alvama-ice",
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "RVFV",
+          "artista": "ALVAMA ICE",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "coca-cola-music-experience-2027-cartel-anitta",
+          "id": "coca-cola-music-experience-2027-cartel-olivia-bay",
           "dia": "cartel",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "ANITTA",
+          "artista": "OLIVIA BAY",
           "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "c4d675eb846f1fd2c2642364ec05ea81d4742311"
+      "revision": "d0307ab6ad57af246f3c811df8a2c1f6cf83a8c2"
     },
     {
       "festival": {
@@ -18745,15 +18769,21 @@
         "year": 2027,
         "days": [
           {
-            "id": "cartel",
-            "displayName": "Cartel",
+            "id": "viernes",
+            "displayName": "Vie 03",
             "calendarDate": "2027-09-03"
+          },
+          {
+            "id": "sabado",
+            "displayName": "Sab 04",
+            "calendarDate": "2027-09-04"
           }
         ],
-        "defaultDayID": "cartel",
+        "defaultDayID": "viernes",
         "defaultShift": "noche",
         "forcedShiftByDay": {
-          "cartel": "noche"
+          "viernes": "noche",
+          "sabado": "noche"
         },
         "favoriteIDAliases": {},
         "menuOptions": [
@@ -18776,7 +18806,7 @@
         "eventsFile": "muac-fest-2027-events",
         "stageColorsFile": "muac-fest-2027-stage-colors",
         "festivalLogoURL": "https://festtime.app/media/festivals/logos/muac_fest_logo.png",
-        "festivalPosterURL": "https://festtime.app/media/festivals/posters/muac-fest-2027.webp"
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/muac-fest-2027.webp?v=20270102"
       },
       "stageColors": {
         "ESCENARIO POR CONFIRMAR": "#E53935"
@@ -18784,31 +18814,23 @@
       "events": [
         {
           "id": "muac-fest-2027-cartel-lucho-rk",
-          "dia": "cartel",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "LUCHO RK",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "muac-fest-2027-cartel-los-delinquentes",
-          "dia": "cartel",
+          "id": "muac-fest-2027-viernes-la-pantera",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LOS DELINQÜENTES",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "muac-fest-2027-cartel-la-plazuela",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "LA PLAZUELA",
+          "artista": "LA PANTERA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
           "id": "muac-fest-2027-cartel-mvrk",
-          "dia": "cartel",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "MVRK",
@@ -18816,63 +18838,15 @@
         },
         {
           "id": "muac-fest-2027-cartel-ptazeta",
-          "dia": "cartel",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "PTAZETA",
           "escenario": "ESCENARIO POR CONFIRMAR"
         },
         {
-          "id": "muac-fest-2027-cartel-sidecars",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "SIDECARS",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "muac-fest-2027-cartel-nena-daconte",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "NENA DACONTE",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "muac-fest-2027-cartel-miss-caffeina",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "MISS CAFFEINA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "muac-fest-2027-cartel-varry-brava",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "VARRY BRAVA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "muac-fest-2027-cartel-polo-nandez",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "POLO NÁNDEZ",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
-          "id": "muac-fest-2027-cartel-cervatana",
-          "dia": "cartel",
-          "turno": "noche",
-          "hora": "HORARIO NO DISPONIBLE",
-          "artista": "CERVATANA",
-          "escenario": "ESCENARIO POR CONFIRMAR"
-        },
-        {
           "id": "muac-fest-2027-cartel-sabah",
-          "dia": "cartel",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "SABAH",
@@ -18880,14 +18854,78 @@
         },
         {
           "id": "muac-fest-2027-cartel-rodrigo-fenix",
-          "dia": "cartel",
+          "dia": "viernes",
           "turno": "noche",
           "hora": "HORARIO NO DISPONIBLE",
           "artista": "RODRIGO FENIX",
           "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-los-delinquentes",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LOS DELINQÜENTES",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-la-plazuela",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA PLAZUELA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-sidecars",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SIDECARS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-nena-daconte",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NENA DACONTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-miss-caffeina",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MISS CAFFEINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-varry-brava",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "VARRY BRAVA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-polo-nandez",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "POLO NÁNDEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "muac-fest-2027-cartel-cervatana",
+          "dia": "sabado",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CERVATANA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
         }
       ],
-      "revision": "5951bac0340e0259da6dcf604e92034cb42e545c"
+      "revision": "6ccf403be706355ba9a3473309f8b7b9c4b88656"
     },
     {
       "festival": {
@@ -20775,6 +20813,456 @@
         }
       ],
       "revision": "d10b8ab76d47c1a947e7fd85e2918bbdb7013ea3"
+    },
+    {
+      "festival": {
+        "id": "duro-festival-2027",
+        "chatChannelID": "duro-festival-2027",
+        "legacyIDs": [],
+        "name": "Duro Festival",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-03-26"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://durofestival.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://durofestival.com/#entradas",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Duro+Festival%2C+Montmel%C3%B3&ll=41.563987%2C2.251269",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "duro-festival-2027-events",
+        "stageColorsFile": "duro-festival-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/duro_festival_logo.png"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#B0BEC5"
+      },
+      "events": [
+        {
+          "id": "duro-festival-2027-cartel-fantasm-b2b-winson",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FANTASM B2B WINSON",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-onlynumbers-b2b-natte-visstick",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ONLYNUMBERS B2B NATTE VISSTICK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-restricted",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RESTRICTED",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-kruelty-b2b-titi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KRUELTY B2B TITI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-snts",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SNTS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-klofama",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "KLOFAMA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-serafina",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SERAFINA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-paul-elstak",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PAUL ELSTAK",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-dyen-b2b-jowi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "DYEN B2B JOWI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-lukas-b2b-o-b-i-b2b-svetec",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LUKAS B2B O.B.I. B2B SVETEC",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-prada2000",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PRADA2000",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-the-straikerz-b2b-exproz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE STRAIKERZ B2B EXPROZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-raxeller",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RAXELLER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "duro-festival-2027-cartel-ush",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "USH",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "a96859b3a8c513fc57d113ffe6195a8f57c3b3b0"
+    },
+    {
+      "festival": {
+        "id": "dreambeach-2027",
+        "chatChannelID": "dreambeach-2027",
+        "legacyIDs": [],
+        "name": "Dreambeach",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-08-06"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://www.dreambeach.es/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://www.dreambeach.es/tickets/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Recinto+Ferial+de+V%C3%A9lez-M%C3%A1laga%2C+Torre+del+Mar&ll=36.759239%2C-4.099895",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "dreambeach-2027-events",
+        "stageColorsFile": "dreambeach-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/dreambeach_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/dreambeach-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#F28C38"
+      },
+      "events": [
+        {
+          "id": "dreambeach-2027-cartel-pet-shop-boys",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PET SHOP BOYS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-art-no-logia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ART NO LOGIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-crankdat",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CRANKDAT",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-cristian-varela-b2b-horacio-cruz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "CRISTIAN VARELA B2B HORACIO CRUZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-east-end-dubs",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "EAST END DUBS",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-elli-acula",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "ELLI ACULA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-freq-nasty",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FREQ NASTY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-fumi",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "FUMI",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-goncalo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "GONÇALO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-joris-voorn",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "JORIS VOORN",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-la-zowi-b2b-metrika-dj-set",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "LA ZOWI B2B METRIKA (DJ SET)",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-nervo",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NERVO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-nina-kraviz",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NINA KRAVIZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-noisia",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "NOISIA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-ruiz-osc1",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "RUIZ OSC1",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-skryption-b2b-krenon",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "SKRYPTION B2B KRENON",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-the-brainkiller",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "THE BRAINKILLER",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-yanamaste",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "YANAMASTE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "dreambeach-2027-cartel-yo-speed",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "YO SPEED",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "b39a68cd50c286d836e7901c419e3b5d3f0f658a"
+    },
+    {
+      "festival": {
+        "id": "alpaka-fest-2027",
+        "chatChannelID": "alpaka-fest-2027",
+        "legacyIDs": [],
+        "name": "Alpaka Fest",
+        "year": 2027,
+        "days": [
+          {
+            "id": "cartel",
+            "displayName": "Cartel",
+            "calendarDate": "2027-07-30"
+          }
+        ],
+        "defaultDayID": "cartel",
+        "defaultShift": "noche",
+        "forcedShiftByDay": {
+          "cartel": "noche"
+        },
+        "favoriteIDAliases": {},
+        "menuOptions": [
+          {
+            "title": "Web Oficial",
+            "url": "https://alpakafest.com/",
+            "systemImage": "safari"
+          },
+          {
+            "title": "Entradas",
+            "url": "https://entradas.alpakafest.com/",
+            "systemImage": "ticket"
+          },
+          {
+            "title": "Ubicacion del Recinto",
+            "url": "https://www.google.com/maps/search/?api=1&query=Mirador+de+San+Cibri%C3%A1n%2C+Hacinas&ll=41.983823%2C-3.28788",
+            "systemImage": "location"
+          }
+        ],
+        "eventsFile": "alpaka-fest-2027-events",
+        "stageColorsFile": "alpaka-fest-2027-stage-colors",
+        "festivalLogoURL": "https://festtime.app/media/festivals/logos/alpaka_fest_logo.png",
+        "festivalPosterURL": "https://festtime.app/media/festivals/posters/alpaka-fest-2027.webp"
+      },
+      "stageColors": {
+        "ESCENARIO POR CONFIRMAR": "#E86FB0"
+      },
+      "events": [
+        {
+          "id": "alpaka-fest-2027-cartel-marina-dominguez",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "MARINA DOMÍNGUEZ",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "alpaka-fest-2027-cartel-paco-pecado",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "PACO PECADO",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "alpaka-fest-2027-cartel-tu-otra-bonita",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "TU OTRA BONITA",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "alpaka-fest-2027-cartel-una-y-carne",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "UÑA Y CARNE",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        },
+        {
+          "id": "alpaka-fest-2027-cartel-winter-boy",
+          "dia": "cartel",
+          "turno": "noche",
+          "hora": "HORARIO NO DISPONIBLE",
+          "artista": "WINTER BOY",
+          "escenario": "ESCENARIO POR CONFIRMAR"
+        }
+      ],
+      "revision": "9d012b7ec0483bb2bb52401c2d2b0b106d3de4ff"
     }
   ],
   "generatedAt": "2026-11-05T09:41:39.000Z",
